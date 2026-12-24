@@ -1,0 +1,6 @@
+# dmesg | grep dxg, captured 2026-12-18 ~23:50 UTC after the second local eval crash (WSL booted ~23:15 UTC)
+[  744.213809] misc dxg: dxgk: dxgvmb_send_create_allocation: send_create_allocation failed ffffffb5
+[  744.216024] misc dxg: dxgk: dxgkio_create_allocation: Ioctl failed: -75
+[  917.150655] misc dxg: dxgk: dxgkio_make_resident: Ioctl failed: -12
+[ 1610.740088] misc dxg: dxgk: dxgkio_make_resident: Ioctl failed: -12
+[ 2064.872288] misc dxg: dxgk: dxgkio_make_resident: Ioctl failed: -12

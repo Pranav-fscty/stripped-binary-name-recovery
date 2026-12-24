@@ -1,0 +1,84 @@
+{
+  "label": "smoke run",
+  "masked": {
+    "by_variant": {
+      "clang-O0": {
+        "exact_match": 0.0,
+        "f1": 0.063114,
+        "n": 42,
+        "precision": 0.071429,
+        "recall": 0.057143
+      },
+      "clang-O2": {
+        "exact_match": 0.0,
+        "f1": 0.017094,
+        "n": 13,
+        "precision": 0.019231,
+        "recall": 0.015385
+      },
+      "gcc-O0": {
+        "exact_match": 0.0,
+        "f1": 0.051081,
+        "n": 47,
+        "precision": 0.060284,
+        "recall": 0.044681
+      },
+      "gcc-O2": {
+        "exact_match": 0.0,
+        "f1": 0.012346,
+        "n": 18,
+        "precision": 0.013889,
+        "recall": 0.011111
+      }
+    },
+    "mean_confidence": -0.9258,
+    "overall": {
+      "exact_match": 0.0,
+      "f1": 0.0458,
+      "n": 120,
+      "precision": 0.052778,
+      "recall": 0.040833
+    }
+  },
+  "model": "Qwen/Qwen2.5-Coder-0.5B-Instruct + LoRA",
+  "raw": {
+    "by_variant": {
+      "clang-O0": {
+        "exact_match": 0.0,
+        "f1": 0.063114,
+        "n": 42,
+        "precision": 0.071429,
+        "recall": 0.057143
+      },
+      "clang-O2": {
+        "exact_match": 0.0,
+        "f1": 0.017094,
+        "n": 13,
+        "precision": 0.019231,
+        "recall": 0.015385
+      },
+      "gcc-O0": {
+        "exact_match": 0.0,
+        "f1": 0.051081,
+        "n": 47,
+        "precision": 0.060284,
+        "recall": 0.044681
+      },
+      "gcc-O2": {
+        "exact_match": 0.0,
+        "f1": 0.012346,
+        "n": 18,
+        "precision": 0.013889,
+        "recall": 0.011111
+      }
+    },
+    "mean_confidence": -0.9247,
+    "overall": {
+      "exact_match": 0.0,
+      "f1": 0.0458,
+      "n": 120,
+      "precision": 0.052778,
+      "recall": 0.040833
+    }
+  }
+}

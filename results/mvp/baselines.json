@@ -1,0 +1,245 @@
+{
+  "bm25": {
+    "masked": {
+      "by_variant": {
+        "clang-O0": {
+          "exact_match": 0.007143,
+          "f1": 0.033554,
+          "n": 280,
+          "precision": 0.03381,
+          "recall": 0.035833
+        },
+        "clang-O2": {
+          "exact_match": 0.00813,
+          "f1": 0.041599,
+          "n": 123,
+          "precision": 0.038618,
+          "recall": 0.047425
+        },
+        "gcc-O0": {
+          "exact_match": 0.018587,
+          "f1": 0.044185,
+          "n": 269,
+          "precision": 0.04399,
+          "recall": 0.047398
+        },
+        "gcc-O2": {
+          "exact_match": 0.013986,
+          "f1": 0.037429,
+          "n": 143,
+          "precision": 0.037879,
+          "recall": 0.037879
+        }
+      },
+      "overall": {
+        "exact_match": 0.01227,
+        "f1": 0.038957,
+        "n": 815,
+        "precision": 0.038609,
+        "recall": 0.041759
+      }
+    },
+    "raw": {
+      "by_variant": {
+        "clang-O0": {
+          "exact_match": 0.017857,
+          "f1": 0.046293,
+          "n": 280,
+          "precision": 0.045714,
+          "recall": 0.050119
+        },
+        "clang-O2": {
+          "exact_match": 0.01626,
+          "f1": 0.057859,
+          "n": 123,
+          "precision": 0.053523,
+          "recall": 0.067751
+        },
+        "gcc-O0": {
+          "exact_match": 0.033457,
+          "f1": 0.061533,
+          "n": 269,
+          "precision": 0.060409,
+          "recall": 0.065985
+        },
+        "gcc-O2": {
+          "exact_match": 0.027972,
+          "f1": 0.054212,
+          "n": 143,
+          "precision": 0.054196,
+          "recall": 0.055361
+        }
+      },
+      "overall": {
+        "exact_match": 0.02454,
+        "f1": 0.054458,
+        "n": 815,
+        "precision": 0.053231,
+        "recall": 0.058937
+      }
+    }
+  },
+  "most_frequent": {
+    "masked": {
+      "by_variant": {
+        "clang-O0": {
+          "exact_match": 0.0,
+          "f1": 0.010357,
+          "n": 280,
+          "precision": 0.010714,
+          "recall": 0.010119
+        },
+        "clang-O2": {
+          "exact_match": 0.0,
+          "f1": 0.007317,
+          "n": 123,
+          "precision": 0.00813,
+          "recall": 0.006775
+        },
+        "gcc-O0": {
+          "exact_match": 0.0,
+          "f1": 0.010781,
+          "n": 269,
+          "precision": 0.011152,
+          "recall": 0.010533
+        },
+        "gcc-O2": {
+          "exact_match": 0.0,
+          "f1": 0.003497,
+          "n": 143,
+          "precision": 0.003497,
+          "recall": 0.003497
+        }
+      },
+      "overall": {
+        "exact_match": 0.0,
+        "f1": 0.008834,
+        "n": 815,
+        "precision": 0.009202,
+        "recall": 0.008589
+      }
+    },
+    "name": "next_token",
+    "raw": {
+      "by_variant": {
+        "clang-O0": {
+          "exact_match": 0.0,
+          "f1": 0.010357,
+          "n": 280,
+          "precision": 0.010714,
+          "recall": 0.010119
+        },
+        "clang-O2": {
+          "exact_match": 0.0,
+          "f1": 0.007317,
+          "n": 123,
+          "precision": 0.00813,
+          "recall": 0.006775
+        },
+        "gcc-O0": {
+          "exact_match": 0.0,
+          "f1": 0.010781,
+          "n": 269,
+          "precision": 0.011152,
+          "recall": 0.010533
+        },
+        "gcc-O2": {
+          "exact_match": 0.0,
+          "f1": 0.003497,
+          "n": 143,
+          "precision": 0.003497,
+          "recall": 0.003497
+        }
+      },
+      "overall": {
+        "exact_match": 0.0,
+        "f1": 0.008834,
+        "n": 815,
+        "precision": 0.009202,
+        "recall": 0.008589
+      }
+    }
+  },
+  "zero_shot": {
+    "device": "cuda",
+    "masked": {
+      "by_variant": {
+        "clang-O0": {
+          "exact_match": 0.0,
+          "f1": 0.0,
+          "n": 110,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "clang-O2": {
+          "exact_match": 0.0,
+          "f1": 0.0,
+          "n": 53,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "gcc-O0": {
+          "exact_match": 0.0,
+          "f1": 0.0,
+          "n": 83,
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "gcc-O2": {
+          "exact_match": 0.0,
+          "f1": 0.0,
+          "n": 54,
+          "precision": 0.0,
+          "recall": 0.0
+        }
+      },
+      "overall": {
+        "exact_match": 0.0,
+        "f1": 0.0,
+        "n": 300,
+        "precision": 0.0,
+        "recall": 0.0
+      }
+    },
+    "model": "Qwen/Qwen2.5-Coder-0.5B-Instruct",
+    "raw": {
+      "by_variant": {
+        "clang-O0": {
+          "exact_match": 0.1,
+          "f1": 0.104545,
+          "n": 110,
+          "precision": 0.104545,
+          "recall": 0.104545
+        },
+        "clang-O2": {
+          "exact_match": 0.113208,
+          "f1": 0.138365,
+          "n": 53,
+          "precision": 0.138365,
+          "recall": 0.138365
+        },
+        "gcc-O0": {
+          "exact_match": 0.120482,
+          "f1": 0.151463,
+          "n": 83,
+          "precision": 0.150602,
+          "recall": 0.153614
+        },
+        "gcc-O2": {
+          "exact_match": 0.055556,
+          "f1": 0.055556,
+          "n": 54,
+          "precision": 0.055556,
+          "recall": 0.055556
+        }
+      },
+      "overall": {
+        "exact_match": 0.1,
+        "f1": 0.114683,
+        "n": 300,
+        "precision": 0.114444,
+        "recall": 0.115278
+      }
+    }
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "run": "mvp run (single 6 GB laptop GPU, time-capped)",
+  "base_model": "Qwen/Qwen2.5-Coder-0.5B-Instruct",
+  "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "quantization": "4-bit nf4",
+  "lora_targets": [
+    "q_proj",
+    "k_proj",
+    "v_proj",
+    "o_proj"
+  ],
+  "lora_r": 16,
+  "batch_size": 4,
+  "grad_accum": 2,
+  "effective_batch": 8,
+  "n_train": 8325,
+  "steps_per_epoch": 1041,
+  "steps_completed": 1223,
+  "steps_planned": 2082,
+  "epochs_completed": 1.175,
+  "epochs_planned": 2.0,
+  "train_examples_seen": 9784,
+  "stopped_by": "time_cap",
+  "train_minutes": 30.33,
+  "loss_curve": [
+    {
+      "step": 1,
+      "loss": 6.4369,
+      "source": "results/mvp/train.json first_loss"
+    },
+    {
+      "step": 20,
+      "loss_mean_last20": 6.023,
+      "minutes": 0.6,
+      "logged_at": "2026-11-11T15:39:43.299Z",
+      "source": "stdout line in session transcript"
+    },
+    {
+      "step": 40,
+      "loss_mean_last20": 5.3186,
+      "minutes": 1.1,
+      "logged_at": "2026-11-11T15:39:43.299Z",
+      "source": "stdout line in session transcript"
+    },
+    {
+      "step": 1220,
+      "loss_mean_last20": 2.2804,
+      "minutes": 29.9,
+      "logged_at": "2026-11-11T16:19:39.084Z",
+      "source": "stdout line in session transcript"
+    },
+    {
+      "step": 1223,
+      "loss_mean_last20": 2.2739,
+      "source": "results/mvp/train.json final_loss_mean20"
+    }
+  ],
+  "loss_curve_note": "The trainer printed a 20-step running mean to stdout and did not save it; the console log was not kept. Only these points survive.",
+  "val_loss": {
+    "value": 5.7372,
+    "when": "once, after training stopped",
+    "n_val_functions": 200
+  },
+  "peak_vram": {
+    "measured_during_run": null,
+    "note": "the capped run did not record GPU memory",
+    "probe_same_config_synthetic_batches": {
+      "B4_T600": {
+        "batch": 4,
+        "seq_len": 600,
+        "seconds_per_microbatch": 0.617,
+        "peak_allocated_gb": 1.49,
+        "measured_at": "2026-11-11T15:31:04.905Z"
+      },
+      "B4_T1200": {
+        "batch": 4,
+        "seq_len": 1200,
+        "seconds_per_microbatch": 1.341,
+        "peak_allocated_gb": 2.0,
+        "measured_at": "2026-11-11T15:31:04.905Z"
+      },
+      "B8_T1200": {
+        "batch": 8,
+        "seq_len": 1200,
+        "seconds_per_microbatch": 2.795,
+        "peak_allocated_gb": 3.07,
+        "measured_at": "2026-11-11T15:31:04.905Z"
+      }
+    },
+    "replay_on_real_batches": {
+      "config": "configs/mvp.yaml",
+      "steps_replayed": 40,
+      "batch_size": 4,
+      "grad_accum": 2,
+      "longest_sequence_tokens": 1253,
+      "longest_sequence_in_train_set": 1264,
+      "peak_allocated_gb_replay": 1.92,
+      "peak_allocated_gb": 1.948,
+      "peak_allocated_note": "max over the replay and one worst-case micro-batch of the longest examples",
+      "peak_reserved_gb": 2.236,
+      "allocated_after_model_load_gb": 1.003,
+      "peak_allocated_gb_after_each_step": [
+        1.92,
+        1.92,
+        1.92,
+        1.92,
+        1.92,
+        1.92,
+        1.92,
+        1.92,
+        1.92,
+        1.92,
+        1.92,
+        1.92,
+        1.92,
+        1.92,
+        1.92,
+        1.92,
+        1.92,
+        1.92,
+        1.92,
+        1.92,
+        1.92,
+        1.92,
+        1.92,
+        1.92,
+        1.92,
+        1.92,
+        1.92,
+        1.92,
+        1.92,
+        1.92,
+        1.92,
+        1.92,
+        1.92,
+        1.92,
+        1.92,
+        1.92,
+        1.92,
+        1.92,
+        1.92,
+        1.92
+      ],
+      "seconds_per_step": 4.158,
+      "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+      "compute_dtype": "bfloat16",
+      "method": "same config/seed/batch order as the run; torch.cuda.max_memory_allocated"
+    }
+  },
+  "sources": {
+    "train_json": "results/mvp/train.json",
+    "transcript": "/home/pranav/.claude/projects/-home-pranav-stripped-name-recovery/e340bd83-614c-471e-9bde-1b553b677df0.jsonl"
+  }
+}

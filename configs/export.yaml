@@ -1,0 +1,91 @@
+# Agent B: GGUF export + llama.cpp CPU serving. All paths are relative to this repo's root unless absolute.
+# Another adapter: add it under source.models and run with GGUF_TAG=<tag> (or GGUF_ADAPTER=/abs/path GGUF_TAG=<new tag>).
+
+# Pipeline config whose `model:` section (base model, prompt limits, max_new_tokens) the export and
+# the server use. Must be the config the adapter was trained with.
+pipeline_config: configs/mvp.yaml
+
+source:
+  # Checkout that holds the dataset, builds and the trained adapters. "." = this repo.
+  data_root: .
+  tag: large_full          # model exported / served / benchmarked by default (best adapter so far, DECISIONS #77)
+  # One entry per adapter. reference_*: the original transformers + LoRA evaluation of that adapter
+  # (GPU, 4-bit NF4 base) that gguf-eval and gguf-parity compare the exported model against.
+  models:
+    large_full:            # 200-project corpus, best of 2 epochs by val masked F1 (results/large_full/)
+      adapter: models/large_full/adapter
+      reference_eval: results/large_full/eval_mvp_test.json
+      reference_predictions: results/large_full/mvp_test
+    kaggle_1p5b_large:     # Kaggle T4 1.5B run (configs/kaggle_1p5b_large.yaml), once its adapter is downloaded
+      adapter: models/kaggle_1p5b_large/adapter
+      model: {base: Qwen/Qwen2.5-Coder-1.5B-Instruct}   # overrides pipeline_config's model.base
+      repetition_penalty: 1.1    # generation_config of Qwen2.5-Coder-1.5B-Instruct (0.5B: 1.05)
+    mvp_full:              # full MVP run, best epoch (2 of 3) by val masked F1 (results/agent-a/full_vs_capped.json)
+      adapter: models/mvp_full/adapter
+      reference_eval: results/agent-a/eval_full.json
+      reference_predictions: results/agent-a/full
+    mvp:                   # the 30-minute capped MVP run
+      adapter: models/mvp/adapter
+      reference_eval: results/mvp/eval.json
+      reference_predictions: results/mvp
+
+llama_cpp:
+  repo: https://github.com/ggml-org/llama.cpp
+  tag: b12651            # = commit f5e6915c2, the llama.cpp vendored by llama-cpp-python 0.3.38
+  dir: ~/tools/llama.cpp
+  build_jobs: 4
+
+export:
+  out_dir: models/agent-b             # gitignored; merged HF model + GGUF files
+  merged_dtype: float16
+  quants: [Q8_0, Q4_K_M]
+  quantize_threads: 4
+
+# Greedy decoding settings for the llama.cpp backend. They reproduce what transformers' generate()
+# does in namerec.model.Predictor: greedy, the base model's generation_config repetition_penalty
+# (1.05 for Qwen2.5-Coder-0.5B-Instruct; checked against generation_config in `make gguf-parity`),
+# stop at <|im_end|> / <|endoftext|>. max_new_tokens comes from the pipeline config.
+generation:
+  repetition_penalty: 1.05
+
+serve:
+  backend: llama_cpp       # llama_cpp | transformers (the original FastAPI + transformers + LoRA backend)
+  quant: Q8_0              # which GGUF the llama_cpp backend serves
+  gguf: null               # explicit .gguf path; overrides out_dir + quant when set
+  n_threads: 4
+  n_ctx: 4096
+  n_batch: 512
+
+eval:
+  quants: [Q8_0, Q4_K_M]
+  n_threads: 4
+  parity_samples: 50       # task 3: fixed sample of test functions (namerec.model.fixed_sample, pipeline seed)
+
+bench:
+  quants: [Q8_0, Q4_K_M]
+  threads: [4, 1]
+  n_functions: 100
+  warmup: 2
+  label: "machine idle: no other jobs running"
+
+# Rename threshold of the Ghidra plugin on this backend. Tuned on a validation split by
+# `make gguf-threshold` (rule: src/namerec/export/threshold.py); thresholds.<tag> holds the chosen value and
+# gguf-plugin-test uses it. A tag without an entry uses the pipeline config's plugin.confidence_threshold.
+plugin:
+  target_precision: 0.5    # mean subtoken precision of the renamed functions
+  min_coverage: 0.05
+  thresholds:
+    large_full: -0.778     # target met on val (results/agent-b/rename_threshold_large_full.json)
+
+# Published files, fetched by `make download-model` (scripts/download_model.py) into the path `make serve-cpu` reads.
+release:
+  hf_repo: YOUR_HF_USERNAME/stripped-binary-name-recovery-0.5b   # placeholder until the model is published
+  revision: main
+  models:
+    large_full:
+      file: namerec-large_full-q8_0.gguf
+      quant: Q8_0
+      bytes: 531067872
+      sha256: 1e1efab4ebf77a094109f866ef38fa985baa7816ec4c41a86d6bc5c98227903a
+
+results_dir: results/agent-b

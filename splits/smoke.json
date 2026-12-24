@@ -1,0 +1,12 @@
+{
+  "seed": 1234,
+  "test": [
+    "parson"
+  ],
+  "train": [
+    "kilo"
+  ],
+  "val": [
+    "cjson"
+  ]
+}

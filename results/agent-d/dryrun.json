@@ -1,0 +1,175 @@
+{
+  "branch": "main",
+  "budget_minutes": 25.0,
+  "checks": {
+    "results_zip_has_adapter_and_eval": true,
+    "session1_executed": true,
+    "session1_stopped_at_step_2": true,
+    "session1_used_bundled_code": true,
+    "session2_continued_to_step_3": true,
+    "session2_executed": true,
+    "session2_resumed_from_step_2": true,
+    "session2_used_git_clone": true,
+    "session3_eval_only_executed": true,
+    "session3_skipped_training": true,
+    "session3_used_uploaded_adapter": true,
+    "session3_zip_has_adapter_and_eval": true,
+    "within_budget": true
+  },
+  "code_commit": "27147f1a6772dfce1b86974be2c31c9d43bab178",
+  "notebook": "notebooks/train_kaggle.ipynb",
+  "package": {
+    "n_records": {
+      "test": 205,
+      "test_masked": 205,
+      "train": 102,
+      "val": 246
+    },
+    "zip_bytes": 3489307,
+    "zip_sha256": "38202ebed9380a71999748c7dbbb1337129e1c2925a902e3f36a8008732f0496"
+  },
+  "passed": true,
+  "session1": {
+    "eval": {
+      "masked": {
+        "exact_match": 0.0,
+        "f1": 0.0,
+        "n": 4
+      },
+      "raw": {
+        "exact_match": 0.0,
+        "f1": 0.0,
+        "n": 4
+      }
+    },
+    "ok": true,
+    "results_zip": {
+      "bytes": 1007653,
+      "has_adapter": true,
+      "has_eval": true,
+      "n_files": 14
+    },
+    "run_info": {
+      "adapter_source": null,
+      "code": "code bundled in the dataset @ 27147f1a6772dfce1b86974be2c31c9d43bab178",
+      "config": "configs/kaggle_smoke.yaml",
+      "eval_only": null,
+      "notebook_minutes": 1.7,
+      "resumed_from_step": 0,
+      "stopped_by": "max_steps"
+    },
+    "seconds": 104.8,
+    "train": {
+      "compute_dtype": "float32",
+      "device": "cpu",
+      "epochs_completed": 0.667,
+      "planned_steps": 2,
+      "resumed_from_steps": [],
+      "selected": {
+        "by": "val_masked_f1",
+        "epoch": 0.667,
+        "peak_vram_train_gb": null,
+        "step": 2,
+        "train_loss_mean_epoch": 6.5757,
+        "val_loss": 6.5515,
+        "val_masked_em": 0.0,
+        "val_masked_f1": 0.071429,
+        "val_raw_em": 0.0,
+        "val_raw_f1": 0.071429
+      },
+      "steps": 2,
+      "stopped_by": "max_steps"
+    }
+  },
+  "session2": {
+    "eval": {
+      "masked": {
+        "exact_match": 0.0,
+        "f1": 0.0,
+        "n": 4
+      },
+      "raw": {
+        "exact_match": 0.0,
+        "f1": 0.0,
+        "n": 4
+      }
+    },
+    "ok": true,
+    "results_zip": {
+      "bytes": 1007811,
+      "has_adapter": true,
+      "has_eval": true,
+      "n_files": 14
+    },
+    "run_info": {
+      "adapter_source": null,
+      "code": "git clone of main @ 27147f1a6772dfce1b86974be2c31c9d43bab178",
+      "config": "configs/kaggle_smoke.yaml",
+      "eval_only": null,
+      "notebook_minutes": 1.6,
+      "resumed_from_step": 2,
+      "stopped_by": "max_steps"
+    },
+    "seconds": 95.0,
+    "train": {
+      "compute_dtype": "float32",
+      "device": "cpu",
+      "epochs_completed": 1.0,
+      "planned_steps": 3,
+      "resumed_from_steps": [
+        2
+      ],
+      "selected": {
+        "by": "val_masked_f1",
+        "epoch": 0.667,
+        "peak_vram_train_gb": null,
+        "step": 2,
+        "train_loss_mean_epoch": 6.5757,
+        "val_loss": 6.5515,
+        "val_masked_em": 0.0,
+        "val_masked_f1": 0.071429,
+        "val_raw_em": 0.0,
+        "val_raw_f1": 0.071429
+      },
+      "steps": 3,
+      "stopped_by": "max_steps"
+    }
+  },
+  "session3": {
+    "adapter_identical_to_session2": true,
+    "adapter_zip_sha256": "c81b6e4f481d5a9c933117fd757bdeecbd4d7aff19eb09756138853ef65b0580",
+    "eval": {
+      "masked": {
+        "exact_match": 0.0,
+        "f1": 0.0,
+        "n": 4
+      },
+      "raw": {
+        "exact_match": 0.0,
+        "f1": 0.0,
+        "n": 4
+      }
+    },
+    "ok": true,
+    "results_zip": {
+      "bytes": 1006354,
+      "has_adapter": true,
+      "has_eval": true,
+      "n_files": 11
+    },
+    "run_info": {
+      "adapter_source": "/home/pranav/stripped-name-recovery/data/kaggle_dryrun/input/snr-adapter-kaggle-smoke/models/kaggle_smoke/adapter",
+      "code": "git clone of main @ 27147f1a6772dfce1b86974be2c31c9d43bab178",
+      "config": "configs/kaggle_smoke_eval_only.yaml",
+      "eval_only": {
+        "adapter_from": "kaggle_smoke"
+      },
+      "notebook_minutes": 0.7,
+      "resumed_from_step": 0,
+      "stopped_by": "eval_only"
+    },
+    "seconds": 41.4
+  },
+  "total_seconds": 242.6,
+  "working_tree_dirty": false
+}

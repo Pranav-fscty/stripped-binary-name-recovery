@@ -1,0 +1,287 @@
+{
+  "ci": "95% percentile bootstrap, 2000 resamples, seed 0; ci95 resamples functions, ci95_projects whole projects",
+  "complete": true,
+  "label": "preliminary",
+  "method": "block 12 output at the last prompt token (prompt pass only) replaced by the SAE reconstruction (models/large_full/sae_copy/sae.pt, the SAE of results/large_full/sae_copy.json, width 4096, k 32), the SAE error term dropped; same 1000 + 1000 sample as the SAE ablation, paired against a clean rerun",
+  "model": "Qwen/Qwen2.5-Coder-0.5B-Instruct + LoRA (large_full)",
+  "results": {
+    "masked/name_visible": {
+      "clean": {
+        "exact_match": 0.001,
+        "exact_match_ci95": [
+          0.0,
+          0.003
+        ],
+        "exact_match_ci95_projects": [
+          0.0,
+          0.008586
+        ],
+        "f1": 0.04154,
+        "f1_ci95": [
+          0.034421,
+          0.049319
+        ],
+        "f1_ci95_projects": [
+          0.021735,
+          0.059788
+        ],
+        "n": 1000
+      },
+      "minus_clean": {
+        "exact_match": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "ci95_projects": [
+            0.0,
+            0.0
+          ],
+          "diff": 0.0
+        },
+        "f1": {
+          "ci95": [
+            -0.004371,
+            0.000617
+          ],
+          "ci95_projects": [
+            -0.002976,
+            0.002176
+          ],
+          "diff": -0.001788
+        },
+        "predictions_changed": 0.133
+      },
+      "sae_reconstruction": {
+        "exact_match": 0.001,
+        "exact_match_ci95": [
+          0.0,
+          0.003
+        ],
+        "exact_match_ci95_projects": [
+          0.0,
+          0.008586
+        ],
+        "f1": 0.039752,
+        "f1_ci95": [
+          0.032843,
+          0.047266
+        ],
+        "f1_ci95_projects": [
+          0.021578,
+          0.058682
+        ],
+        "n": 1000
+      }
+    },
+    "masked/not_visible": {
+      "clean": {
+        "exact_match": 0.002,
+        "exact_match_ci95": [
+          0.0,
+          0.005
+        ],
+        "exact_match_ci95_projects": [
+          0.0,
+          0.008458
+        ],
+        "f1": 0.057468,
+        "f1_ci95": [
+          0.048856,
+          0.066573
+        ],
+        "f1_ci95_projects": [
+          0.034109,
+          0.080861
+        ],
+        "n": 1000
+      },
+      "minus_clean": {
+        "exact_match": {
+          "ci95": [
+            -0.004,
+            0.0
+          ],
+          "ci95_projects": [
+            -0.004229,
+            0.0
+          ],
+          "diff": -0.001
+        },
+        "f1": {
+          "ci95": [
+            -0.005069,
+            0.001209
+          ],
+          "ci95_projects": [
+            -0.005251,
+            0.001201
+          ],
+          "diff": -0.001796
+        },
+        "predictions_changed": 0.129
+      },
+      "sae_reconstruction": {
+        "exact_match": 0.001,
+        "exact_match_ci95": [
+          0.0,
+          0.004
+        ],
+        "exact_match_ci95_projects": [
+          0.0,
+          0.004229
+        ],
+        "f1": 0.055672,
+        "f1_ci95": [
+          0.047351,
+          0.064195
+        ],
+        "f1_ci95_projects": [
+          0.034365,
+          0.076452
+        ],
+        "n": 1000
+      }
+    },
+    "raw/name_visible": {
+      "clean": {
+        "exact_match": 0.71,
+        "exact_match_ci95": [
+          0.683,
+          0.737
+        ],
+        "exact_match_ci95_projects": [
+          0.659104,
+          0.895265
+        ],
+        "f1": 0.836455,
+        "f1_ci95": [
+          0.817441,
+          0.856205
+        ],
+        "f1_ci95_projects": [
+          0.808427,
+          0.939399
+        ],
+        "n": 1000
+      },
+      "minus_clean": {
+        "exact_match": {
+          "ci95": [
+            -0.024,
+            -0.005
+          ],
+          "ci95_projects": [
+            -0.017712,
+            0.00369
+          ],
+          "diff": -0.014
+        },
+        "f1": {
+          "ci95": [
+            -0.015275,
+            -0.002094
+          ],
+          "ci95_projects": [
+            -0.011536,
+            0.003919
+          ],
+          "diff": -0.008527
+        },
+        "predictions_changed": 0.053
+      },
+      "sae_reconstruction": {
+        "exact_match": 0.696,
+        "exact_match_ci95": [
+          0.669,
+          0.723
+        ],
+        "exact_match_ci95_projects": [
+          0.642255,
+          0.896808
+        ],
+        "f1": 0.827928,
+        "f1_ci95": [
+          0.808559,
+          0.847953
+        ],
+        "f1_ci95_projects": [
+          0.797486,
+          0.942547
+        ],
+        "n": 1000
+      }
+    },
+    "raw/not_visible": {
+      "clean": {
+        "exact_match": 0.002,
+        "exact_match_ci95": [
+          0.0,
+          0.005
+        ],
+        "exact_match_ci95_projects": [
+          0.0,
+          0.008458
+        ],
+        "f1": 0.075831,
+        "f1_ci95": [
+          0.065245,
+          0.086307
+        ],
+        "f1_ci95_projects": [
+          0.043538,
+          0.102472
+        ],
+        "n": 1000
+      },
+      "minus_clean": {
+        "exact_match": {
+          "ci95": [
+            -0.004,
+            0.0
+          ],
+          "ci95_projects": [
+            -0.004229,
+            0.0
+          ],
+          "diff": -0.001
+        },
+        "f1": {
+          "ci95": [
+            -0.007591,
+            -0.000547
+          ],
+          "ci95_projects": [
+            -0.009014,
+            0.000531
+          ],
+          "diff": -0.003913
+        },
+        "predictions_changed": 0.117
+      },
+      "sae_reconstruction": {
+        "exact_match": 0.001,
+        "exact_match_ci95": [
+          0.0,
+          0.004
+        ],
+        "exact_match_ci95_projects": [
+          0.0,
+          0.004229
+        ],
+        "f1": 0.071919,
+        "f1_ci95": [
+          0.061993,
+          0.082065
+        ],
+        "f1_ci95_projects": [
+          0.041414,
+          0.098137
+        ],
+        "n": 1000
+      }
+    }
+  },
+  "step": "sae (SAE reconstruction spliced in)",
+  "test_set": "unseen projects of the large test set (9176 functions, 1704 name_visible)"
+}

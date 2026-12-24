@@ -1,0 +1,40 @@
+{
+  "adapter_source": "/kaggle/input/datasets/<kaggle-user>/snr-adapter-large-full/models/large_full/adapter",
+  "code": "git clone of main @ f50a71fc858c836cfa048b7897f238befefa629d",
+  "config": "configs/kaggle_large_full_t4.yaml",
+  "dataset": {
+    "data_name": "large",
+    "name": "snr-dataset-large",
+    "sha256": {
+      "dataset/test.jsonl": "825c9038fa231265c2a8577a4bfa759d6c63174339f63a2a31c640ba2aa9e19d",
+      "dataset/test_masked.jsonl": "115635a83db7e15e0abf64c3d8f80c12e80f38daf928009713e72fac4a2a1d27",
+      "dataset/train.jsonl": "3d73917b89a5cccf5b6eb09222a9045b53fd066608b055bcfc07f33e1295311f",
+      "dataset/val.jsonl": "2b565a22d4be4549726462c79898e9ed5a6ec13c42950a34394301a132f80df0"
+    }
+  },
+  "eval_only": {
+    "adapter_from": "large_full"
+  },
+  "gpu": {
+    "capability": [
+      7,
+      5
+    ],
+    "cuda": true,
+    "memory_gb": 15.6,
+    "name": "Tesla T4",
+    "torch": "2.11.0+cu130"
+  },
+  "notebook_minutes": 55.3,
+  "resumed_from": null,
+  "resumed_from_step": 0,
+  "session_config": "configs/_session_kaggle_large_full_t4.yaml",
+  "stopped_by": "eval_only",
+  "versions": {
+    "accelerate": "1.15.0",
+    "bitsandbytes": "0.50.2",
+    "peft": "0.21.2",
+    "torch": "2.11.0+cu130",
+    "transformers": "5.22.2"
+  }
+}

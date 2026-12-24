@@ -1,0 +1,26 @@
+# Settings this model needs at inference time. Excerpt of configs/export.yaml, plus the prompt limits from
+# configs/mvp.yaml, in https://github.com/Pranav-fscty/stripped-binary-name-recovery
+model:
+  base: Qwen/Qwen2.5-Coder-0.5B-Instruct
+  max_code_tokens: 1024      # longer pseudocode is cut
+  max_imports: 20
+  max_strings: 10
+  max_string_chars: 80
+  max_new_tokens: 16
+
+generation:                  # greedy decoding; stop at <|im_end|> or <|endoftext|>
+  repetition_penalty: 1.05
+
+serve:
+  backend: llama_cpp
+  quant: Q8_0
+  n_threads: 4
+  n_ctx: 4096
+  n_batch: 512
+
+plugin:
+  thresholds:
+    large_full: -0.778       # mean log-prob of the name tokens; tuned on validation with the Q8_0 GGUF
+
+llama_cpp:
+  tag: b12651                # the llama.cpp vendored by llama-cpp-python 0.3.38

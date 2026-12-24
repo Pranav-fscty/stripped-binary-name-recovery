@@ -1,0 +1,227 @@
+# Project catalog. Every project is pinned to a commit hash and compiled directly
+# (no project build system). `stub_main: true` links a generated empty main() for libraries.
+projects:
+  - name: kilo
+    repo: https://github.com/antirez/kilo
+    commit: 323d93b29bd89a2cb446de90c4ed4fea1764176e
+    license: BSD-2-Clause
+    targets: [{name: kilo, sources: [kilo.c]}]
+  - name: cjson
+    repo: https://github.com/DaveGamble/cJSON
+    commit: 6d9f2443ab071f86e5d9b43025a40929ec41c46c
+    license: MIT
+    targets: [{name: cjson, sources: [cJSON.c, cJSON_Utils.c], libs: [m], stub_main: true}]
+  - name: parson
+    repo: https://github.com/kgabis/parson
+    commit: ec53fb6528b45811df9db0db22cab96a94a96a11
+    license: MIT
+    targets: [{name: parson, sources: [parson.c], libs: [m], stub_main: true}]
+  - name: zlib
+    repo: https://github.com/madler/zlib
+    commit: 99623ef7097352da7993ba614161fd6a311e046e
+    license: zlib
+    targets:
+      - name: minigzip
+        sources: [adler32.c, compress.c, crc32.c, deflate.c, gzclose.c, gzlib.c, gzread.c, gzwrite.c,
+                  infback.c, inffast.c, inflate.c, inftrees.c, trees.c, uncompr.c, zutil.c, test/minigzip.c]
+        include_dirs: ["."]
+  - name: lz4
+    repo: https://github.com/lz4/lz4
+    commit: 19e510de1fe3921e26681342feb1ae0b3b68e144
+    license: BSD-2-Clause
+    targets: [{name: lz4, sources: ["lib/*.c"], include_dirs: [lib], stub_main: true}]
+  - name: lua
+    repo: https://github.com/lua/lua
+    commit: 8cb93bada561977eb370819e39d7d644e5fd0a3f
+    license: MIT
+    targets: [{name: lua, sources: ["*.c"], exclude: [onelua.c, ltests.c], defines: [LUA_USE_POSIX], libs: [m, dl]}]
+  - name: linenoise
+    repo: https://github.com/antirez/linenoise
+    commit: a473823d74b93eab2ba83480df16ed37617493f2
+    license: BSD-2-Clause
+    targets: [{name: linenoise, sources: [linenoise.c, example.c]}]
+  - name: sds
+    repo: https://github.com/antirez/sds
+    commit: 5347739b1581fcba74fd5cab1fc21d2aef317d71
+    license: BSD-2-Clause
+    targets: [{name: sds, sources: [sds.c], stub_main: true}]
+  - name: libtommath
+    repo: https://github.com/libtom/libtommath
+    commit: ae40a87a920099a7d9d00979570e0c8d917a1fd7
+    license: Unlicense
+    targets:
+      - name: tommath
+        sources: ["*.c"]
+        stub_main: true
+        # clang -O0 keeps references to platform RNG back-ends that are not built on Linux
+        stub_code: "int s_read_arc4random(void *p, unsigned long n) { return -1; }\nint s_read_wincsp(void *p, unsigned long n) { return -1; }"
+  - name: crypto-algorithms
+    repo: https://github.com/B-Con/crypto-algorithms
+    commit: cfbde48414baacf51fc7c74f275190881f037d32
+    license: Public-Domain
+    targets: [{name: crypto, sources: ["*.c"], exclude: ["*_test.c"], stub_main: true}]
+  - name: tiny-regex-c
+    repo: https://github.com/kokke/tiny-regex-c
+    commit: f2632c6d9ed25272987471cdb8b70395c2460bdb
+    license: Unlicense
+    targets: [{name: re, sources: [re.c], stub_main: true}]
+  - name: btree
+    repo: https://github.com/tidwall/btree.c
+    commit: 48634e841e32c7c1e91d5319002bab4f5f8842f0
+    license: MIT
+    targets: [{name: btree, sources: [btree.c], stub_main: true}]
+  - name: hashmap
+    repo: https://github.com/tidwall/hashmap.c
+    commit: ad4dfbc9e13ba3beb8863b9cbd511f0f7e517723
+    license: MIT
+    targets: [{name: hashmap, sources: [hashmap.c], stub_main: true}]
+  - name: brotli
+    repo: https://github.com/google/brotli
+    commit: d89c4b1c52e25ddafe047bc78bbee5c1e24b1809
+    license: MIT
+    targets: [{name: brotli, sources: ["c/common/*.c", "c/dec/*.c", "c/enc/*.c", c/tools/brotli.c], include_dirs: [c/include], libs: [m]}]
+  - name: http-parser
+    repo: https://github.com/nodejs/http-parser
+    commit: ec8b5ee63f0e51191ea43bb0c6eac7bfbff3141d
+    license: MIT
+    targets: [{name: http_parser, sources: [http_parser.c], stub_main: true}]
+  - name: clox
+    repo: https://github.com/munificent/craftinginterpreters
+    commit: 4a840f70f69c6ddd17cfef4f6964f8e1bcd8c3d4
+    license: MIT
+    targets: [{name: clox, sources: ["c/*.c"]}]
+  - name: chibicc
+    repo: https://github.com/rui314/chibicc
+    commit: 90d1f7f199cc55b13c7fdb5839d1409806633fdb
+    license: MIT
+    targets: [{name: chibicc, sources: ["*.c"]}]
+  - name: yyjson
+    repo: https://github.com/ibireme/yyjson
+    commit: ebb8d7e5aaa51bea4edefb39ee73a235066b0023
+    license: MIT
+    targets: [{name: yyjson, sources: [src/yyjson.c], libs: [m], stub_main: true}]
+  - name: genann
+    repo: https://github.com/codeplea/genann
+    commit: 8dcd1db031c53176cffcbe4a7530ce040bb59b1d
+    license: zlib
+    targets: [{name: genann, sources: [genann.c, example1.c], libs: [m]}]
+  - name: tinyexpr
+    repo: https://github.com/codeplea/tinyexpr
+    commit: ba2e32bbcc2d1e644a7e132d24c2f542821cabe0
+    license: zlib
+    targets: [{name: tinyexpr, sources: [tinyexpr.c], libs: [m], stub_main: true}]
+  - name: qrcodegen
+    repo: https://github.com/nayuki/QR-Code-generator
+    commit: bcfe1b018cec5f1f91b5705eca5bb4cdd34e9f8d
+    license: MIT
+    targets: [{name: qrcodegen, sources: [c/qrcodegen.c, c/qrcodegen-demo.c]}]
+  - name: quirc
+    repo: https://github.com/dlbeer/quirc
+    commit: f2e4271ae43a15d9263704e07bc86cba5697d74d
+    license: ISC
+    targets: [{name: quirc, sources: ["lib/*.c"], libs: [m], stub_main: true}]
+  - name: monocypher
+    repo: https://github.com/LoupVaillant/Monocypher
+    commit: 907e90ddd4c78f02e0d49e90384e4197f7dcdf26
+    license: BSD-2-Clause
+    targets: [{name: monocypher, sources: [src/monocypher.c, src/optional/monocypher-ed25519.c], include_dirs: [src], stub_main: true}]
+  - name: lzfse
+    repo: https://github.com/lzfse/lzfse
+    commit: e634ca58b4821d9f3d560cdc6df5dec02ffc93fd
+    license: BSD-3-Clause
+    targets: [{name: lzfse, sources: ["src/*.c"]}]
+  - name: kcp
+    repo: https://github.com/skywind3000/kcp
+    commit: b1a7a2101dcbb96017681a500d6b82bbe5a88766
+    license: MIT
+    targets: [{name: kcp, sources: [ikcp.c], stub_main: true}]
+  - name: utf8proc
+    repo: https://github.com/JuliaStrings/utf8proc
+    commit: f72a4023617e2d879f2ca93086fd02bc7e3149fe
+    license: MIT
+    targets: [{name: utf8proc, sources: [utf8proc.c], stub_main: true}]
+  - name: md4c
+    repo: https://github.com/mity/md4c
+    commit: f9e5eb232b95b737373ae706648cb75bd259ed1a
+    license: MIT
+    targets: [{name: md4c, sources: [src/md4c.c, src/md4c-html.c, src/entity.c], stub_main: true}]
+  - name: hoedown
+    repo: https://github.com/hoedown/hoedown
+    commit: 980b9c549b4348d50b683ecee6abee470b98acda
+    license: ISC
+    targets: [{name: hoedown, sources: ["src/*.c", bin/hoedown.c], include_dirs: [src]}]
+  - name: tomlc99
+    repo: https://github.com/cktan/tomlc99
+    commit: 62ce93ceb713dc49909d0fef1411f9d37bef83f2
+    license: MIT
+    targets: [{name: toml, sources: [toml.c, toml_cat.c]}]
+  - name: rax
+    repo: https://github.com/antirez/rax
+    commit: 1927550cb218ec3c3dda8b39d82d1d019bf0476d
+    license: BSD-2-Clause
+    targets: [{name: rax, sources: [rax.c, rc4rand.c], libs: [m], stub_main: true}]
+  - name: hiredis
+    repo: https://github.com/redis/hiredis
+    commit: 5bb7f030f6631b243438cf0fdd3be84352b905bb
+    license: BSD-3-Clause
+    targets: [{name: hiredis, sources: ["*.c"], exclude: [ssl.c, test.c, dict.c], stub_main: true}]
+  - name: minilisp
+    repo: https://github.com/rui314/minilisp
+    commit: 71d591419cbd62336e2a4506d03608ed1d4c9a95
+    license: Public-Domain
+    targets: [{name: minilisp, sources: [minilisp.c]}]
+  - name: wasm3
+    repo: https://github.com/wasm3/wasm3
+    commit: 28ecb9af6d2040e474a70f7cb7f43666740141fb
+    license: MIT
+    targets: [{name: wasm3, sources: ["source/*.c", platforms/app/main.c], include_dirs: [source], libs: [m]}]
+  - name: kissfft
+    repo: https://github.com/mborgerding/kissfft
+    commit: f3fd3a58f1b98972d0f06a1db775a984198cb788
+    license: BSD-3-Clause
+    targets: [{name: kissfft, sources: [kiss_fft.c, kiss_fftr.c, kiss_fftnd.c, kiss_fftndr.c], libs: [m], stub_main: true}]
+  - name: chipmunk
+    repo: https://github.com/slembcke/Chipmunk2D
+    commit: f2f3d66220b8bb1568b8402c6d194d73d4e477d1
+    license: MIT
+    targets: [{name: chipmunk, sources: ["src/*.c"], include_dirs: [include], libs: [m, pthread], stub_main: true}]
+  - name: mpack
+    repo: https://github.com/ludocode/mpack
+    commit: 9eacca4d31271f46b2593bf48947dd0776d5e5d2
+    license: MIT
+    targets: [{name: mpack, sources: ["src/mpack/*.c"], stub_main: true}]
+  - name: cmp
+    repo: https://github.com/camgunz/cmp
+    commit: e564b7a06bd39e7ab2f19f9a616a3d268638a88d
+    license: MIT
+    targets: [{name: cmp, sources: [cmp.c], stub_main: true}]
+  - name: gumbo
+    repo: https://github.com/google/gumbo-parser
+    commit: 6fd66040a8eecdb1359a6de221f3f9325cf52ba6
+    license: Apache-2.0
+    targets: [{name: gumbo, sources: ["src/*.c"], include_dirs: [src], stub_main: true}]
+  - name: lmdb
+    repo: https://github.com/LMDB/lmdb
+    commit: ba47717cc87753f86f24135c17bfaaa82d5daf53
+    license: OpenLDAP
+    targets: [{name: lmdb, sources: [libraries/liblmdb/mdb.c, libraries/liblmdb/midl.c], libs: [pthread], stub_main: true}]
+  - name: libyaml
+    repo: https://github.com/yaml/libyaml
+    commit: 90a56d4500aa1a1798514c5cb55c3ad4cb095f94
+    license: MIT
+    targets:
+      - name: yaml
+        sources: ["src/*.c"]
+        include_dirs: [include, src]
+        defines: [YAML_VERSION_MAJOR=0, YAML_VERSION_MINOR=2, YAML_VERSION_PATCH=5, 'YAML_VERSION_STRING="0.2.5"']
+        stub_main: true
+  - name: argparse
+    repo: https://github.com/cofyc/argparse
+    commit: 4e30aba50340af7f2d3932492c4bffdef7669db8
+    license: MIT
+    targets: [{name: argparse, sources: [argparse.c], libs: [m], stub_main: true}]
+  - name: wren
+    repo: https://github.com/wren-lang/wren
+    commit: 99d2f0b8fc2686134b32b18166e037639f7e9f2c
+    license: MIT
+    targets: [{name: wren, sources: ["src/vm/*.c", "src/optional/*.c"], include_dirs: [src/include, src/vm, src/optional], libs: [m], stub_main: true}]

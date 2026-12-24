@@ -1,0 +1,101 @@
+{
+  "data_from": "large",
+  "label": "large corpus run (RTX 4050 6 GB, 2 epochs, best epoch by val masked F1)",
+  "masked": {
+    "by_variant": {
+      "clang-O0": {
+        "exact_match": 0.001191,
+        "f1": 0.047701,
+        "n": 3359,
+        "precision": 0.054865,
+        "recall": 0.04588
+      },
+      "clang-O2": {
+        "exact_match": 0.0,
+        "f1": 0.056836,
+        "n": 1513,
+        "precision": 0.064504,
+        "recall": 0.055237
+      },
+      "gcc-O0": {
+        "exact_match": 0.003672,
+        "f1": 0.049973,
+        "n": 3540,
+        "precision": 0.058038,
+        "recall": 0.047119
+      },
+      "gcc-O2": {
+        "exact_match": 0.001161,
+        "f1": 0.048332,
+        "n": 1723,
+        "precision": 0.054886,
+        "recall": 0.04649
+      }
+    },
+    "mean_confidence": -1.3304,
+    "overall": {
+      "exact_match": 0.001875,
+      "exact_match_ci95": [
+        0.001085,
+        0.002763
+      ],
+      "f1": 0.049966,
+      "f1_ci95": [
+        0.047388,
+        0.052536
+      ],
+      "n": 10135,
+      "precision": 0.057416,
+      "recall": 0.047813
+    }
+  },
+  "model": "Qwen/Qwen2.5-Coder-0.5B-Instruct + LoRA",
+  "raw": {
+    "by_variant": {
+      "clang-O0": {
+        "exact_match": 0.113427,
+        "f1": 0.183993,
+        "n": 3359,
+        "precision": 0.193968,
+        "recall": 0.181109
+      },
+      "clang-O2": {
+        "exact_match": 0.122935,
+        "f1": 0.214778,
+        "n": 1513,
+        "precision": 0.224021,
+        "recall": 0.212344
+      },
+      "gcc-O0": {
+        "exact_match": 0.124859,
+        "f1": 0.193335,
+        "n": 3540,
+        "precision": 0.203199,
+        "recall": 0.189946
+      },
+      "gcc-O2": {
+        "exact_match": 0.133488,
+        "f1": 0.216468,
+        "n": 1723,
+        "precision": 0.225402,
+        "recall": 0.213636
+      }
+    },
+    "mean_confidence": -1.1266,
+    "overall": {
+      "exact_match": 0.12225,
+      "exact_match_ci95": [
+        0.11613,
+        0.12886
+      ],
+      "f1": 0.197373,
+      "f1_ci95": [
+        0.190762,
+        0.204163
+      ],
+      "n": 10135,
+      "precision": 0.207023,
+      "recall": 0.194388
+    }
+  }
+}

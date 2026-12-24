@@ -1,0 +1,11 @@
+{
+  "baselines": 40.2,
+  "build": 1.8,
+  "corpus": 5.1,
+  "dataset": 0.3,
+  "decompile": 82.4,
+  "eval": 30.7,
+  "interp": 40.2,
+  "plugin_test": 45.4,
+  "train": 60.4
+}

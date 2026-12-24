@@ -1,0 +1,25 @@
+{
+  "base_model": "Qwen/Qwen2.5-Coder-0.5B-Instruct",
+  "batch_size": 4,
+  "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "final_loss_mean20": 1.2645,
+  "first_loss": 7.757,
+  "grad_accum": 1,
+  "label": "smoke run",
+  "lora_r": 8,
+  "lora_targets": [
+    "q_proj",
+    "k_proj",
+    "v_proj",
+    "o_proj"
+  ],
+  "max_code_tokens": 384,
+  "n_train": 102,
+  "planned_steps": 78,
+  "quantization": "4-bit nf4",
+  "steps": 78,
+  "stopped_by": "max_steps",
+  "train_minutes": 0.93,
+  "trainable_params": 1081344,
+  "val_loss": 6.2003
+}

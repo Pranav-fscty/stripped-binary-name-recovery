@@ -1,0 +1,1284 @@
+{
+  "bootstrap": {
+    "resamples": 2000,
+    "seed": 0
+  },
+  "decision_rule": {
+    "masked_condition_passed": false,
+    "masked_f1_ci95_projects": [
+      0.006514,
+      0.01412
+    ],
+    "masked_f1_diff": 0.009779,
+    "passed": false,
+    "raw_condition_passed": true,
+    "raw_f1_ci95_projects": [
+      -0.015004,
+      0.007058
+    ],
+    "raw_f1_diff": -0.003789,
+    "rule": "adopt large_dropout if unseen masked F1 diff >= +0.02 with the project-bootstrap 95% CI excluding 0 AND unseen raw F1 diff >= -0.02 (DECISIONS #82)"
+  },
+  "definition": "subtoken F1 / exact match, mean over functions, unseen projects of the large test set; ci95 = function bootstrap, ci95_projects = project bootstrap",
+  "excluded_from_unseen": [
+    "libtommath",
+    "monocypher",
+    "yyjson"
+  ],
+  "large_test_unseen": {
+    "masked": {
+      "by_project_f1": {
+        "8cc": {
+          "large_dropout": 0.12881,
+          "large_full": 0.161667,
+          "n": 40
+        },
+        "aocla": {
+          "large_dropout": 0.111003,
+          "large_full": 0.123625,
+          "n": 103
+        },
+        "clhash": {
+          "large_dropout": 0.009852,
+          "large_full": 0.0,
+          "n": 29
+        },
+        "clox": {
+          "large_dropout": 0.129826,
+          "large_full": 0.112315,
+          "n": 348
+        },
+        "cmp": {
+          "large_dropout": 0.041911,
+          "large_full": 0.049318,
+          "n": 234
+        },
+        "cwalk": {
+          "large_dropout": 0.052067,
+          "large_full": 0.029042,
+          "n": 91
+        },
+        "enet": {
+          "large_dropout": 0.058887,
+          "large_full": 0.061119,
+          "n": 203
+        },
+        "genann": {
+          "large_dropout": 0.085884,
+          "large_full": 0.088776,
+          "n": 28
+        },
+        "gifdec": {
+          "large_dropout": 0.183929,
+          "large_full": 0.160251,
+          "n": 36
+        },
+        "hoedown": {
+          "large_dropout": 0.10153,
+          "large_full": 0.089704,
+          "n": 330
+        },
+        "i8080": {
+          "large_dropout": 0.014286,
+          "large_full": 0.035714,
+          "n": 84
+        },
+        "kuba-zip": {
+          "large_dropout": 0.059882,
+          "large_full": 0.042279,
+          "n": 458
+        },
+        "libforth": {
+          "large_dropout": 0.099675,
+          "large_full": 0.072822,
+          "n": 205
+        },
+        "libfvad": {
+          "large_dropout": 0.05435,
+          "large_full": 0.042001,
+          "n": 97
+        },
+        "lightweight-crypto": {
+          "large_dropout": 0.021575,
+          "large_full": 0.009922,
+          "n": 1450
+        },
+        "littlefs": {
+          "large_dropout": 0.014764,
+          "large_full": 0.008124,
+          "n": 279
+        },
+        "lz4": {
+          "large_dropout": 0.042978,
+          "large_full": 0.040521,
+          "n": 514
+        },
+        "mimalloc": {
+          "large_dropout": 0.05584,
+          "large_full": 0.049488,
+          "n": 2587
+        },
+        "qrcodegen": {
+          "large_dropout": 0.084961,
+          "large_full": 0.043457,
+          "n": 119
+        },
+        "seq-align": {
+          "large_dropout": 0.08156,
+          "large_full": 0.085106,
+          "n": 47
+        },
+        "sfmt": {
+          "large_dropout": 0.063095,
+          "large_full": 0.0625,
+          "n": 32
+        },
+        "sxml": {
+          "large_dropout": 0.181834,
+          "large_full": 0.075309,
+          "n": 54
+        },
+        "tinyvm": {
+          "large_dropout": 0.064307,
+          "large_full": 0.075432,
+          "n": 113
+        },
+        "tlsf": {
+          "large_dropout": 0.021739,
+          "large_full": 0.0147,
+          "n": 92
+        },
+        "ttt-rl": {
+          "large_dropout": 0.146159,
+          "large_full": 0.053333,
+          "n": 50
+        },
+        "wasm3": {
+          "large_dropout": 0.087931,
+          "large_full": 0.076464,
+          "n": 1517
+        },
+        "yxml": {
+          "large_dropout": 0.02037,
+          "large_full": 0.02037,
+          "n": 36
+        }
+      },
+      "dropout_minus_full": {
+        "by_variant": {
+          "clang-O0": {
+            "exact_match": {
+              "ci95": [
+                -0.000646,
+                0.002593
+              ],
+              "ci95_projects": [
+                0.0,
+                0.003033
+              ],
+              "diff": 0.000969
+            },
+            "f1": {
+              "ci95": [
+                0.005458,
+                0.014383
+              ],
+              "ci95_projects": [
+                0.004539,
+                0.013734
+              ],
+              "diff": 0.009772
+            }
+          },
+          "clang-O2": {
+            "exact_match": {
+              "ci95": [
+                0.0,
+                0.002266
+              ],
+              "ci95_projects": [
+                0.0,
+                0.003093
+              ],
+              "diff": 0.000755
+            },
+            "f1": {
+              "ci95": [
+                0.005389,
+                0.019929
+              ],
+              "ci95_projects": [
+                0.006599,
+                0.02239
+              ],
+              "diff": 0.012891
+            }
+          },
+          "gcc-O0": {
+            "exact_match": {
+              "ci95": [
+                -0.001238,
+                0.001238
+              ],
+              "ci95_projects": [
+                -0.000782,
+                0.00133
+              ],
+              "diff": 0.0
+            },
+            "f1": {
+              "ci95": [
+                0.004593,
+                0.013473
+              ],
+              "ci95_projects": [
+                0.00279,
+                0.01534
+              ],
+              "diff": 0.009074
+            }
+          },
+          "gcc-O2": {
+            "exact_match": {
+              "ci95": [
+                0.0,
+                0.003279
+              ],
+              "ci95_projects": [
+                0.0,
+                0.00453
+              ],
+              "diff": 0.001311
+            },
+            "f1": {
+              "ci95": [
+                0.001719,
+                0.015584
+              ],
+              "ci95_projects": [
+                0.002108,
+                0.021413
+              ],
+              "diff": 0.008584
+            }
+          }
+        },
+        "overall": {
+          "exact_match": {
+            "ci95": [
+              -0.000109,
+              0.001417
+            ],
+            "ci95_projects": [
+              -0.000116,
+              0.002453
+            ],
+            "diff": 0.000654
+          },
+          "f1": {
+            "ci95": [
+              0.00697,
+              0.012488
+            ],
+            "ci95_projects": [
+              0.006514,
+              0.01412
+            ],
+            "diff": 0.009779
+          }
+        }
+      },
+      "large_dropout": {
+        "by_variant": {
+          "clang-O0": {
+            "ci95": {
+              "exact_match": [
+                0.000646,
+                0.0042
+              ],
+              "f1": [
+                0.053859,
+                0.063906
+              ],
+              "precision": [
+                0.062891,
+                0.075026
+              ],
+              "recall": [
+                0.050706,
+                0.060431
+              ]
+            },
+            "ci95_projects": {
+              "exact_match": [
+                0.000278,
+                0.006784
+              ],
+              "f1": [
+                0.043391,
+                0.078767
+              ]
+            },
+            "exact_match": 0.002262,
+            "f1": 0.05876,
+            "n": 3095,
+            "precision": 0.068884,
+            "recall": 0.055467
+          },
+          "clang-O2": {
+            "ci95": {
+              "exact_match": [
+                0.0,
+                0.002266
+              ],
+              "f1": [
+                0.066968,
+                0.083014
+              ],
+              "precision": [
+                0.077135,
+                0.096441
+              ],
+              "recall": [
+                0.063318,
+                0.079047
+              ]
+            },
+            "ci95_projects": {
+              "exact_match": [
+                0.0,
+                0.003093
+              ],
+              "f1": [
+                0.046711,
+                0.099027
+              ]
+            },
+            "exact_match": 0.000755,
+            "f1": 0.074735,
+            "n": 1324,
+            "precision": 0.086455,
+            "recall": 0.071072
+          },
+          "gcc-O0": {
+            "ci95": {
+              "exact_match": [
+                0.001856,
+                0.006188
+              ],
+              "f1": [
+                0.05363,
+                0.064103
+              ],
+              "precision": [
+                0.062651,
+                0.075008
+              ],
+              "recall": [
+                0.050595,
+                0.060816
+              ]
+            },
+            "ci95_projects": {
+              "exact_match": [
+                0.001295,
+                0.010786
+              ],
+              "f1": [
+                0.045041,
+                0.077372
+              ]
+            },
+            "exact_match": 0.004022,
+            "f1": 0.058894,
+            "n": 3232,
+            "precision": 0.068815,
+            "recall": 0.055732
+          },
+          "gcc-O2": {
+            "ci95": {
+              "exact_match": [
+                0.000656,
+                0.005246
+              ],
+              "f1": [
+                0.053985,
+                0.068362
+              ],
+              "precision": [
+                0.064551,
+                0.082003
+              ],
+              "recall": [
+                0.049542,
+                0.063265
+              ]
+            },
+            "ci95_projects": {
+              "exact_match": [
+                0.0,
+                0.007273
+              ],
+              "f1": [
+                0.040062,
+                0.083687
+              ]
+            },
+            "exact_match": 0.002623,
+            "f1": 0.06078,
+            "n": 1525,
+            "precision": 0.072939,
+            "recall": 0.056167
+          }
+        },
+        "overall": {
+          "ci95": {
+            "exact_match": [
+              0.001744,
+              0.003814
+            ],
+            "f1": [
+              0.058588,
+              0.064637
+            ],
+            "precision": [
+              0.068548,
+              0.075856
+            ],
+            "recall": [
+              0.055195,
+              0.060956
+            ]
+          },
+          "ci95_projects": {
+            "exact_match": [
+              0.000714,
+              0.007499
+            ],
+            "f1": [
+              0.044585,
+              0.081086
+            ]
+          },
+          "exact_match": 0.002724,
+          "f1": 0.061448,
+          "n": 9176,
+          "precision": 0.072069,
+          "recall": 0.057928
+        }
+      },
+      "large_full": {
+        "by_variant": {
+          "clang-O0": {
+            "ci95": {
+              "exact_match": [
+                0.000323,
+                0.002585
+              ],
+              "f1": [
+                0.044471,
+                0.05346
+              ],
+              "precision": [
+                0.050923,
+                0.061573
+              ],
+              "recall": [
+                0.04257,
+                0.051775
+              ]
+            },
+            "ci95_projects": {
+              "exact_match": [
+                0.0,
+                0.004281
+              ],
+              "f1": [
+                0.033705,
+                0.068948
+              ]
+            },
+            "exact_match": 0.001292,
+            "f1": 0.048987,
+            "n": 3095,
+            "precision": 0.056214,
+            "recall": 0.047185
+          },
+          "clang-O2": {
+            "ci95": {
+              "exact_match": [
+                0.0,
+                0.0
+              ],
+              "f1": [
+                0.054291,
+                0.069417
+              ],
+              "precision": [
+                0.061794,
+                0.079625
+              ],
+              "recall": [
+                0.052628,
+                0.068222
+              ]
+            },
+            "ci95_projects": {
+              "exact_match": [
+                0.0,
+                0.0
+              ],
+              "f1": [
+                0.034019,
+                0.082678
+              ]
+            },
+            "exact_match": 0.0,
+            "f1": 0.061845,
+            "n": 1324,
+            "precision": 0.07051,
+            "recall": 0.060163
+          },
+          "gcc-O0": {
+            "ci95": {
+              "exact_match": [
+                0.001856,
+                0.006498
+              ],
+              "f1": [
+                0.044784,
+                0.05477
+              ],
+              "precision": [
+                0.051945,
+                0.063478
+              ],
+              "recall": [
+                0.042279,
+                0.051898
+              ]
+            },
+            "ci95_projects": {
+              "exact_match": [
+                0.001171,
+                0.010153
+              ],
+              "f1": [
+                0.034382,
+                0.068777
+              ]
+            },
+            "exact_match": 0.004022,
+            "f1": 0.04982,
+            "n": 3232,
+            "precision": 0.057776,
+            "recall": 0.047036
+          },
+          "gcc-O2": {
+            "ci95": {
+              "exact_match": [
+                0.0,
+                0.003279
+              ],
+              "f1": [
+                0.045991,
+                0.059318
+              ],
+              "precision": [
+                0.052084,
+                0.06751
+              ],
+              "recall": [
+                0.04377,
+                0.057139
+              ]
+            },
+            "ci95_projects": {
+              "exact_match": [
+                0.0,
+                0.003527
+              ],
+              "f1": [
+                0.030831,
+                0.070357
+              ]
+            },
+            "exact_match": 0.001311,
+            "f1": 0.052196,
+            "n": 1525,
+            "precision": 0.059312,
+            "recall": 0.049991
+          }
+        },
+        "overall": {
+          "ci95": {
+            "exact_match": [
+              0.001199,
+              0.003051
+            ],
+            "f1": [
+              0.049007,
+              0.054682
+            ],
+            "precision": [
+              0.056106,
+              0.062875
+            ],
+            "recall": [
+              0.046831,
+              0.052506
+            ]
+          },
+          "ci95_projects": {
+            "exact_match": [
+              0.000448,
+              0.005428
+            ],
+            "f1": [
+              0.034471,
+              0.069256
+            ]
+          },
+          "exact_match": 0.002071,
+          "f1": 0.051669,
+          "n": 9176,
+          "precision": 0.059342,
+          "recall": 0.049472
+        }
+      },
+      "n": 9176,
+      "n_projects": 27,
+      "share_predicting_mask_token": {
+        "large_dropout": 0.000327,
+        "large_full": 0.034874
+      }
+    },
+    "raw": {
+      "by_project_f1": {
+        "8cc": {
+          "large_dropout": 0.160476,
+          "large_full": 0.199167,
+          "n": 40
+        },
+        "aocla": {
+          "large_dropout": 0.263107,
+          "large_full": 0.239159,
+          "n": 103
+        },
+        "clhash": {
+          "large_dropout": 0.120197,
+          "large_full": 0.1133,
+          "n": 29
+        },
+        "clox": {
+          "large_dropout": 0.169536,
+          "large_full": 0.156856,
+          "n": 348
+        },
+        "cmp": {
+          "large_dropout": 0.037637,
+          "large_full": 0.052167,
+          "n": 234
+        },
+        "cwalk": {
+          "large_dropout": 0.133065,
+          "large_full": 0.124911,
+          "n": 91
+        },
+        "enet": {
+          "large_dropout": 0.059199,
+          "large_full": 0.062468,
+          "n": 203
+        },
+        "genann": {
+          "large_dropout": 0.432823,
+          "large_full": 0.428061,
+          "n": 28
+        },
+        "gifdec": {
+          "large_dropout": 0.169114,
+          "large_full": 0.155622,
+          "n": 36
+        },
+        "hoedown": {
+          "large_dropout": 0.256154,
+          "large_full": 0.257525,
+          "n": 330
+        },
+        "i8080": {
+          "large_dropout": 0.014286,
+          "large_full": 0.035714,
+          "n": 84
+        },
+        "kuba-zip": {
+          "large_dropout": 0.088724,
+          "large_full": 0.108367,
+          "n": 458
+        },
+        "libforth": {
+          "large_dropout": 0.698223,
+          "large_full": 0.699547,
+          "n": 205
+        },
+        "libfvad": {
+          "large_dropout": 0.232357,
+          "large_full": 0.223626,
+          "n": 97
+        },
+        "lightweight-crypto": {
+          "large_dropout": 0.022581,
+          "large_full": 0.010868,
+          "n": 1450
+        },
+        "littlefs": {
+          "large_dropout": 0.262144,
+          "large_full": 0.269295,
+          "n": 279
+        },
+        "lz4": {
+          "large_dropout": 0.051566,
+          "large_full": 0.043363,
+          "n": 514
+        },
+        "mimalloc": {
+          "large_dropout": 0.380692,
+          "large_full": 0.403227,
+          "n": 2587
+        },
+        "qrcodegen": {
+          "large_dropout": 0.666293,
+          "large_full": 0.646965,
+          "n": 119
+        },
+        "seq-align": {
+          "large_dropout": 0.138298,
+          "large_full": 0.170213,
+          "n": 47
+        },
+        "sfmt": {
+          "large_dropout": 0.188095,
+          "large_full": 0.21875,
+          "n": 32
+        },
+        "sxml": {
+          "large_dropout": 0.696649,
+          "large_full": 0.735802,
+          "n": 54
+        },
+        "tinyvm": {
+          "large_dropout": 0.059882,
+          "large_full": 0.086051,
+          "n": 113
+        },
+        "tlsf": {
+          "large_dropout": 0.674275,
+          "large_full": 0.687526,
+          "n": 92
+        },
+        "ttt-rl": {
+          "large_dropout": 0.180444,
+          "large_full": 0.09619,
+          "n": 50
+        },
+        "wasm3": {
+          "large_dropout": 0.113472,
+          "large_full": 0.103958,
+          "n": 1517
+        },
+        "yxml": {
+          "large_dropout": 0.02037,
+          "large_full": 0.02037,
+          "n": 36
+        }
+      },
+      "dropout_minus_full": {
+        "by_variant": {
+          "clang-O0": {
+            "exact_match": {
+              "ci95": [
+                -0.01454,
+                -0.000646
+              ],
+              "ci95_projects": [
+                -0.013099,
+                -0.001782
+              ],
+              "diff": -0.007754
+            },
+            "f1": {
+              "ci95": [
+                -0.010734,
+                0.002183
+              ],
+              "ci95_projects": [
+                -0.012111,
+                0.005329
+              ],
+              "diff": -0.004099
+            }
+          },
+          "clang-O2": {
+            "exact_match": {
+              "ci95": [
+                -0.027946,
+                -0.008308
+              ],
+              "ci95_projects": [
+                -0.039951,
+                0.003783
+              ],
+              "diff": -0.018127
+            },
+            "f1": {
+              "ci95": [
+                -0.013303,
+                0.008537
+              ],
+              "ci95_projects": [
+                -0.025389,
+                0.020246
+              ],
+              "diff": -0.002206
+            }
+          },
+          "gcc-O0": {
+            "exact_match": {
+              "ci95": [
+                -0.010218,
+                0.002483
+              ],
+              "ci95_projects": [
+                -0.008043,
+                0.0
+              ],
+              "diff": -0.003713
+            },
+            "f1": {
+              "ci95": [
+                -0.009684,
+                0.002368
+              ],
+              "ci95_projects": [
+                -0.014504,
+                0.007888
+              ],
+              "diff": -0.00345
+            }
+          },
+          "gcc-O2": {
+            "exact_match": {
+              "ci95": [
+                -0.015082,
+                0.005246
+              ],
+              "ci95_projects": [
+                -0.012669,
+                0.002771
+              ],
+              "diff": -0.00459
+            },
+            "f1": {
+              "ci95": [
+                -0.015099,
+                0.00494
+              ],
+              "ci95_projects": [
+                -0.018139,
+                0.00914
+              ],
+              "diff": -0.005253
+            }
+          }
+        },
+        "overall": {
+          "exact_match": {
+            "ci95": [
+              -0.011116,
+              -0.003378
+            ],
+            "ci95_projects": [
+              -0.013779,
+              -0.000378
+            ],
+            "diff": -0.007302
+          },
+          "f1": {
+            "ci95": [
+              -0.007668,
+              -8.9e-05
+            ],
+            "ci95_projects": [
+              -0.015004,
+              0.007058
+            ],
+            "diff": -0.003789
+          }
+        }
+      },
+      "large_dropout": {
+        "by_variant": {
+          "clang-O0": {
+            "ci95": {
+              "exact_match": [
+                0.105331,
+                0.127948
+              ],
+              "f1": [
+                0.183067,
+                0.206818
+              ],
+              "precision": [
+                0.1966,
+                0.221652
+              ],
+              "recall": [
+                0.17793,
+                0.201444
+              ]
+            },
+            "ci95_projects": {
+              "exact_match": [
+                0.036522,
+                0.186321
+              ],
+              "f1": [
+                0.099919,
+                0.275456
+              ]
+            },
+            "exact_match": 0.115994,
+            "f1": 0.194289,
+            "n": 3095,
+            "precision": 0.208489,
+            "recall": 0.189
+          },
+          "clang-O2": {
+            "ci95": {
+              "exact_match": [
+                0.104985,
+                0.140483
+              ],
+              "f1": [
+                0.219603,
+                0.257399
+              ],
+              "precision": [
+                0.235195,
+                0.274443
+              ],
+              "recall": [
+                0.214628,
+                0.252464
+              ]
+            },
+            "ci95_projects": {
+              "exact_match": [
+                0.032338,
+                0.235456
+              ],
+              "f1": [
+                0.105704,
+                0.390568
+              ]
+            },
+            "exact_match": 0.122356,
+            "f1": 0.238719,
+            "n": 1324,
+            "precision": 0.254884,
+            "recall": 0.233793
+          },
+          "gcc-O0": {
+            "ci95": {
+              "exact_match": [
+                0.120668,
+                0.144493
+              ],
+              "f1": [
+                0.191706,
+                0.216059
+              ],
+              "precision": [
+                0.20351,
+                0.229268
+              ],
+              "recall": [
+                0.18702,
+                0.211372
+              ]
+            },
+            "ci95_projects": {
+              "exact_match": [
+                0.042725,
+                0.223509
+              ],
+              "f1": [
+                0.102125,
+                0.30506
+              ]
+            },
+            "exact_match": 0.132426,
+            "f1": 0.203657,
+            "n": 3232,
+            "precision": 0.216302,
+            "recall": 0.199001
+          },
+          "gcc-O2": {
+            "ci95": {
+              "exact_match": [
+                0.12918,
+                0.165902
+              ],
+              "f1": [
+                0.218408,
+                0.254745
+              ],
+              "precision": [
+                0.232814,
+                0.270513
+              ],
+              "recall": [
+                0.212822,
+                0.249163
+              ]
+            },
+            "ci95_projects": {
+              "exact_match": [
+                0.039806,
+                0.271771
+              ],
+              "f1": [
+                0.101702,
+                0.391021
+              ]
+            },
+            "exact_match": 0.146885,
+            "f1": 0.236677,
+            "n": 1525,
+            "precision": 0.2516,
+            "recall": 0.230938
+          }
+        },
+        "overall": {
+          "ci95": {
+            "exact_match": [
+              0.120968,
+              0.134808
+            ],
+            "f1": [
+              0.20384,
+              0.218382
+            ],
+            "precision": [
+              0.217432,
+              0.232741
+            ],
+            "recall": [
+              0.198658,
+              0.213154
+            ]
+          },
+          "ci95_projects": {
+            "exact_match": [
+              0.038322,
+              0.21927
+            ],
+            "f1": [
+              0.102703,
+              0.319391
+            ]
+          },
+          "exact_match": 0.127833,
+          "f1": 0.211044,
+          "n": 9176,
+          "precision": 0.2251,
+          "recall": 0.205956
+        }
+      },
+      "large_full": {
+        "by_variant": {
+          "clang-O0": {
+            "ci95": {
+              "exact_match": [
+                0.113086,
+                0.135703
+              ],
+              "f1": [
+                0.187029,
+                0.211059
+              ],
+              "precision": [
+                0.196684,
+                0.221862
+              ],
+              "recall": [
+                0.184042,
+                0.207783
+              ]
+            },
+            "ci95_projects": {
+              "exact_match": [
+                0.040743,
+                0.19728
+              ],
+              "f1": [
+                0.09634,
+                0.286355
+              ]
+            },
+            "exact_match": 0.123748,
+            "f1": 0.198387,
+            "n": 3095,
+            "precision": 0.208589,
+            "recall": 0.195252
+          },
+          "clang-O2": {
+            "ci95": {
+              "exact_match": [
+                0.121601,
+                0.159366
+              ],
+              "f1": [
+                0.22061,
+                0.26071
+              ],
+              "precision": [
+                0.230292,
+                0.271152
+              ],
+              "recall": [
+                0.218236,
+                0.258716
+              ]
+            },
+            "ci95_projects": {
+              "exact_match": [
+                0.037852,
+                0.272841
+              ],
+              "f1": [
+                0.095115,
+                0.411526
+              ]
+            },
+            "exact_match": 0.140483,
+            "f1": 0.240925,
+            "n": 1324,
+            "precision": 0.250869,
+            "recall": 0.238664
+          },
+          "gcc-O0": {
+            "ci95": {
+              "exact_match": [
+                0.124381,
+                0.148515
+              ],
+              "f1": [
+                0.194432,
+                0.219788
+              ],
+              "precision": [
+                0.204087,
+                0.230517
+              ],
+              "recall": [
+                0.190801,
+                0.216259
+              ]
+            },
+            "ci95_projects": {
+              "exact_match": [
+                0.045498,
+                0.228884
+              ],
+              "f1": [
+                0.097523,
+                0.31909
+              ]
+            },
+            "exact_match": 0.136139,
+            "f1": 0.207107,
+            "n": 3232,
+            "precision": 0.217282,
+            "recall": 0.203507
+          },
+          "gcc-O2": {
+            "ci95": {
+              "exact_match": [
+                0.133754,
+                0.169197
+              ],
+              "f1": [
+                0.223404,
+                0.260368
+              ],
+              "precision": [
+                0.232636,
+                0.270526
+              ],
+              "recall": [
+                0.220378,
+                0.257708
+              ]
+            },
+            "ci95_projects": {
+              "exact_match": [
+                0.042342,
+                0.280218
+              ],
+              "f1": [
+                0.100035,
+                0.405798
+              ]
+            },
+            "exact_match": 0.151475,
+            "f1": 0.24193,
+            "n": 1525,
+            "precision": 0.251542,
+            "recall": 0.238817
+          }
+        },
+        "overall": {
+          "ci95": {
+            "exact_match": [
+              0.128269,
+              0.142437
+            ],
+            "f1": [
+              0.207596,
+              0.222149
+            ],
+            "precision": [
+              0.217315,
+              0.232581
+            ],
+            "recall": [
+              0.204393,
+              0.218921
+            ]
+          },
+          "ci95_projects": {
+            "exact_match": [
+              0.042691,
+              0.230255
+            ],
+            "f1": [
+              0.098046,
+              0.332906
+            ]
+          },
+          "exact_match": 0.135135,
+          "f1": 0.214833,
+          "n": 9176,
+          "precision": 0.22489,
+          "recall": 0.211664
+        }
+      },
+      "n": 9176,
+      "n_projects": 27,
+      "share_predicting_mask_token": {
+        "large_dropout": 0.000218,
+        "large_full": 0.0
+      }
+    }
+  }
+}

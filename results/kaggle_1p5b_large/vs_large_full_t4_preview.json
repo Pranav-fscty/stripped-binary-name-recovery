@@ -1,0 +1,1286 @@
+{
+  "label": "preliminary, T4 predictions",
+  "note": "kaggle_1p5b_large predictions from the Kaggle T4 evaluation (fp16, results/kaggle_1p5b_large/kaggle_t4/); the rule (DECISIONS #84, #87) is decided on the local RTX 4050 evaluation in vs_large_full.json",
+  "bootstrap": {
+    "resamples": 2000,
+    "seed": 0
+  },
+  "decision_rule": {
+    "masked_condition_passed": false,
+    "masked_f1_ci95_projects": [
+      0.016509,
+      0.038517
+    ],
+    "masked_f1_diff": 0.026964,
+    "passed": false,
+    "raw_condition_passed": true,
+    "raw_f1_ci95_projects": [
+      -0.003241,
+      0.037991
+    ],
+    "raw_f1_diff": 0.023113,
+    "rule": "adopt kaggle_1p5b_large if unseen masked F1 diff >= +0.03 with the project-bootstrap 95% CI excluding 0 AND unseen raw F1 diff >= -0.02 (DECISIONS #84)"
+  },
+  "definition": "subtoken F1 / exact match, mean over functions, unseen projects of the large test set; ci95 = function bootstrap, ci95_projects = project bootstrap",
+  "excluded_from_unseen": [
+    "libtommath",
+    "monocypher",
+    "yyjson"
+  ],
+  "large_test_unseen": {
+    "masked": {
+      "1p5b_minus_full": {
+        "by_variant": {
+          "clang-O0": {
+            "exact_match": {
+              "ci95": [
+                0.000646,
+                0.00517
+              ],
+              "ci95_projects": [
+                0.000985,
+                0.007281
+              ],
+              "diff": 0.002908
+            },
+            "f1": {
+              "ci95": [
+                0.017539,
+                0.028706
+              ],
+              "ci95_projects": [
+                0.01231,
+                0.03898
+              ],
+              "diff": 0.023042
+            }
+          },
+          "clang-O2": {
+            "exact_match": {
+              "ci95": [
+                0.0,
+                0.005287
+              ],
+              "ci95_projects": [
+                0.0,
+                0.006674
+              ],
+              "diff": 0.002266
+            },
+            "f1": {
+              "ci95": [
+                0.030215,
+                0.048621
+              ],
+              "ci95_projects": [
+                0.013961,
+                0.057631
+              ],
+              "diff": 0.039172
+            }
+          },
+          "gcc-O0": {
+            "exact_match": {
+              "ci95": [
+                -0.000309,
+                0.004022
+              ],
+              "ci95_projects": [
+                0.0,
+                0.00448
+              ],
+              "diff": 0.001856
+            },
+            "f1": {
+              "ci95": [
+                0.018669,
+                0.029162
+              ],
+              "ci95_projects": [
+                0.01314,
+                0.038332
+              ],
+              "diff": 0.023953
+            }
+          },
+          "gcc-O2": {
+            "exact_match": {
+              "ci95": [
+                -0.000656,
+                0.005246
+              ],
+              "ci95_projects": [
+                0.0,
+                0.006261
+              ],
+              "diff": 0.001967
+            },
+            "f1": {
+              "ci95": [
+                0.022354,
+                0.039022
+              ],
+              "ci95_projects": [
+                0.015357,
+                0.044532
+              ],
+              "diff": 0.030708
+            }
+          }
+        },
+        "overall": {
+          "exact_match": {
+            "ci95": [
+              0.00109,
+              0.003487
+            ],
+            "ci95_projects": [
+              0.000957,
+              0.005127
+            ],
+            "diff": 0.002289
+          },
+          "f1": {
+            "ci95": [
+              0.023669,
+              0.030488
+            ],
+            "ci95_projects": [
+              0.016509,
+              0.038517
+            ],
+            "diff": 0.026964
+          }
+        }
+      },
+      "by_project_f1": {
+        "8cc": {
+          "kaggle_1p5b_large": 0.179643,
+          "large_full": 0.161667,
+          "n": 40
+        },
+        "aocla": {
+          "kaggle_1p5b_large": 0.157628,
+          "large_full": 0.123625,
+          "n": 103
+        },
+        "clhash": {
+          "kaggle_1p5b_large": 0.0,
+          "large_full": 0.0,
+          "n": 29
+        },
+        "clox": {
+          "kaggle_1p5b_large": 0.138273,
+          "large_full": 0.112315,
+          "n": 348
+        },
+        "cmp": {
+          "kaggle_1p5b_large": 0.050875,
+          "large_full": 0.049318,
+          "n": 234
+        },
+        "cwalk": {
+          "kaggle_1p5b_large": 0.04236,
+          "large_full": 0.029042,
+          "n": 91
+        },
+        "enet": {
+          "kaggle_1p5b_large": 0.061999,
+          "large_full": 0.061119,
+          "n": 203
+        },
+        "genann": {
+          "kaggle_1p5b_large": 0.045918,
+          "large_full": 0.088776,
+          "n": 28
+        },
+        "gifdec": {
+          "kaggle_1p5b_large": 0.073611,
+          "large_full": 0.160251,
+          "n": 36
+        },
+        "hoedown": {
+          "kaggle_1p5b_large": 0.107131,
+          "large_full": 0.089704,
+          "n": 330
+        },
+        "i8080": {
+          "kaggle_1p5b_large": 0.042063,
+          "large_full": 0.035714,
+          "n": 84
+        },
+        "kuba-zip": {
+          "kaggle_1p5b_large": 0.07626,
+          "large_full": 0.042279,
+          "n": 458
+        },
+        "libforth": {
+          "kaggle_1p5b_large": 0.144785,
+          "large_full": 0.072822,
+          "n": 205
+        },
+        "libfvad": {
+          "kaggle_1p5b_large": 0.089873,
+          "large_full": 0.042001,
+          "n": 97
+        },
+        "lightweight-crypto": {
+          "kaggle_1p5b_large": 0.062141,
+          "large_full": 0.009922,
+          "n": 1450
+        },
+        "littlefs": {
+          "kaggle_1p5b_large": 0.012539,
+          "large_full": 0.008124,
+          "n": 279
+        },
+        "lz4": {
+          "kaggle_1p5b_large": 0.052276,
+          "large_full": 0.040521,
+          "n": 514
+        },
+        "mimalloc": {
+          "kaggle_1p5b_large": 0.075964,
+          "large_full": 0.049488,
+          "n": 2587
+        },
+        "qrcodegen": {
+          "kaggle_1p5b_large": 0.111825,
+          "large_full": 0.043457,
+          "n": 119
+        },
+        "seq-align": {
+          "kaggle_1p5b_large": 0.082979,
+          "large_full": 0.085106,
+          "n": 47
+        },
+        "sfmt": {
+          "kaggle_1p5b_large": 0.065104,
+          "large_full": 0.0625,
+          "n": 32
+        },
+        "sxml": {
+          "kaggle_1p5b_large": 0.174691,
+          "large_full": 0.075309,
+          "n": 54
+        },
+        "tinyvm": {
+          "kaggle_1p5b_large": 0.083228,
+          "large_full": 0.075432,
+          "n": 113
+        },
+        "tlsf": {
+          "kaggle_1p5b_large": 0.095031,
+          "large_full": 0.0147,
+          "n": 92
+        },
+        "ttt-rl": {
+          "kaggle_1p5b_large": 0.189587,
+          "large_full": 0.053333,
+          "n": 50
+        },
+        "wasm3": {
+          "kaggle_1p5b_large": 0.086417,
+          "large_full": 0.076464,
+          "n": 1517
+        },
+        "yxml": {
+          "kaggle_1p5b_large": 0.02963,
+          "large_full": 0.02037,
+          "n": 36
+        }
+      },
+      "kaggle_1p5b_large": {
+        "by_variant": {
+          "clang-O0": {
+            "ci95": {
+              "exact_match": [
+                0.002262,
+                0.00647
+              ],
+              "f1": [
+                0.066626,
+                0.077671
+              ],
+              "precision": [
+                0.07445,
+                0.087043
+              ],
+              "recall": [
+                0.065277,
+                0.076387
+              ]
+            },
+            "ci95_projects": {
+              "exact_match": [
+                0.001289,
+                0.010418
+              ],
+              "f1": [
+                0.05989,
+                0.088095
+              ]
+            },
+            "exact_match": 0.0042,
+            "f1": 0.072029,
+            "n": 3095,
+            "precision": 0.08066,
+            "recall": 0.070634
+          },
+          "clang-O2": {
+            "ci95": {
+              "exact_match": [
+                0.0,
+                0.005287
+              ],
+              "f1": [
+                0.091874,
+                0.110317
+              ],
+              "precision": [
+                0.104053,
+                0.125605
+              ],
+              "recall": [
+                0.088873,
+                0.107568
+              ]
+            },
+            "ci95_projects": {
+              "exact_match": [
+                0.0,
+                0.006674
+              ],
+              "f1": [
+                0.07354,
+                0.130131
+              ]
+            },
+            "exact_match": 0.002266,
+            "f1": 0.101017,
+            "n": 1324,
+            "precision": 0.114735,
+            "recall": 0.098146
+          },
+          "gcc-O0": {
+            "ci95": {
+              "exact_match": [
+                0.003403,
+                0.008663
+              ],
+              "f1": [
+                0.06829,
+                0.079356
+              ],
+              "precision": [
+                0.075606,
+                0.087666
+              ],
+              "recall": [
+                0.067176,
+                0.078429
+              ]
+            },
+            "ci95_projects": {
+              "exact_match": [
+                0.002152,
+                0.01286
+              ],
+              "f1": [
+                0.06264,
+                0.090956
+              ]
+            },
+            "exact_match": 0.005879,
+            "f1": 0.073773,
+            "n": 3232,
+            "precision": 0.081547,
+            "recall": 0.072818
+          },
+          "gcc-O2": {
+            "ci95": {
+              "exact_match": [
+                0.000656,
+                0.006557
+              ],
+              "f1": [
+                0.075121,
+                0.091164
+              ],
+              "precision": [
+                0.082242,
+                0.100377
+              ],
+              "recall": [
+                0.074694,
+                0.091477
+              ]
+            },
+            "ci95_projects": {
+              "exact_match": [
+                0.00059,
+                0.009108
+              ],
+              "f1": [
+                0.062794,
+                0.10336
+              ]
+            },
+            "exact_match": 0.003279,
+            "f1": 0.082904,
+            "n": 1525,
+            "precision": 0.09111,
+            "recall": 0.082824
+          }
+        },
+        "overall": {
+          "ci95": {
+            "exact_match": [
+              0.003051,
+              0.005776
+            ],
+            "f1": [
+              0.075129,
+              0.081864
+            ],
+            "precision": [
+              0.083634,
+              0.091371
+            ],
+            "recall": [
+              0.073906,
+              0.080624
+            ]
+          },
+          "ci95_projects": {
+            "exact_match": [
+              0.001621,
+              0.009852
+            ],
+            "f1": [
+              0.067519,
+              0.091786
+            ]
+          },
+          "exact_match": 0.004359,
+          "f1": 0.078633,
+          "n": 9176,
+          "precision": 0.087626,
+          "recall": 0.077399
+        }
+      },
+      "large_full": {
+        "by_variant": {
+          "clang-O0": {
+            "ci95": {
+              "exact_match": [
+                0.000323,
+                0.002585
+              ],
+              "f1": [
+                0.044471,
+                0.05346
+              ],
+              "precision": [
+                0.050923,
+                0.061573
+              ],
+              "recall": [
+                0.04257,
+                0.051775
+              ]
+            },
+            "ci95_projects": {
+              "exact_match": [
+                0.0,
+                0.004281
+              ],
+              "f1": [
+                0.033705,
+                0.068948
+              ]
+            },
+            "exact_match": 0.001292,
+            "f1": 0.048987,
+            "n": 3095,
+            "precision": 0.056214,
+            "recall": 0.047185
+          },
+          "clang-O2": {
+            "ci95": {
+              "exact_match": [
+                0.0,
+                0.0
+              ],
+              "f1": [
+                0.054291,
+                0.069417
+              ],
+              "precision": [
+                0.061794,
+                0.079625
+              ],
+              "recall": [
+                0.052628,
+                0.068222
+              ]
+            },
+            "ci95_projects": {
+              "exact_match": [
+                0.0,
+                0.0
+              ],
+              "f1": [
+                0.034019,
+                0.082678
+              ]
+            },
+            "exact_match": 0.0,
+            "f1": 0.061845,
+            "n": 1324,
+            "precision": 0.07051,
+            "recall": 0.060163
+          },
+          "gcc-O0": {
+            "ci95": {
+              "exact_match": [
+                0.001856,
+                0.006498
+              ],
+              "f1": [
+                0.044784,
+                0.05477
+              ],
+              "precision": [
+                0.051945,
+                0.063478
+              ],
+              "recall": [
+                0.042279,
+                0.051898
+              ]
+            },
+            "ci95_projects": {
+              "exact_match": [
+                0.001171,
+                0.010153
+              ],
+              "f1": [
+                0.034382,
+                0.068777
+              ]
+            },
+            "exact_match": 0.004022,
+            "f1": 0.04982,
+            "n": 3232,
+            "precision": 0.057776,
+            "recall": 0.047036
+          },
+          "gcc-O2": {
+            "ci95": {
+              "exact_match": [
+                0.0,
+                0.003279
+              ],
+              "f1": [
+                0.045991,
+                0.059318
+              ],
+              "precision": [
+                0.052084,
+                0.06751
+              ],
+              "recall": [
+                0.04377,
+                0.057139
+              ]
+            },
+            "ci95_projects": {
+              "exact_match": [
+                0.0,
+                0.003527
+              ],
+              "f1": [
+                0.030831,
+                0.070357
+              ]
+            },
+            "exact_match": 0.001311,
+            "f1": 0.052196,
+            "n": 1525,
+            "precision": 0.059312,
+            "recall": 0.049991
+          }
+        },
+        "overall": {
+          "ci95": {
+            "exact_match": [
+              0.001199,
+              0.003051
+            ],
+            "f1": [
+              0.049007,
+              0.054682
+            ],
+            "precision": [
+              0.056106,
+              0.062875
+            ],
+            "recall": [
+              0.046831,
+              0.052506
+            ]
+          },
+          "ci95_projects": {
+            "exact_match": [
+              0.000448,
+              0.005428
+            ],
+            "f1": [
+              0.034471,
+              0.069256
+            ]
+          },
+          "exact_match": 0.002071,
+          "f1": 0.051669,
+          "n": 9176,
+          "precision": 0.059342,
+          "recall": 0.049472
+        }
+      },
+      "n": 9176,
+      "n_projects": 27,
+      "share_predicting_mask_token": {
+        "kaggle_1p5b_large": 0.0,
+        "large_full": 0.034874
+      }
+    },
+    "raw": {
+      "1p5b_minus_full": {
+        "by_variant": {
+          "clang-O0": {
+            "exact_match": {
+              "ci95": [
+                0.021648,
+                0.036834
+              ],
+              "ci95_projects": [
+                -0.010216,
+                0.062277
+              ],
+              "diff": 0.029079
+            },
+            "f1": {
+              "ci95": [
+                0.019641,
+                0.033866
+              ],
+              "ci95_projects": [
+                -0.001115,
+                0.042569
+              ],
+              "diff": 0.026727
+            }
+          },
+          "clang-O2": {
+            "exact_match": {
+              "ci95": [
+                -0.007553,
+                0.018127
+              ],
+              "ci95_projects": [
+                -0.015125,
+                0.019116
+              ],
+              "diff": 0.005287
+            },
+            "f1": {
+              "ci95": [
+                0.013089,
+                0.03763
+              ],
+              "ci95_projects": [
+                -0.006491,
+                0.046418
+              ],
+              "diff": 0.025795
+            }
+          },
+          "gcc-O0": {
+            "exact_match": {
+              "ci95": [
+                0.012987,
+                0.02599
+              ],
+              "ci95_projects": [
+                -0.013967,
+                0.047556
+              ],
+              "diff": 0.019493
+            },
+            "f1": {
+              "ci95": [
+                0.013432,
+                0.02654
+              ],
+              "ci95_projects": [
+                -0.006747,
+                0.032818
+              ],
+              "diff": 0.02016
+            }
+          },
+          "gcc-O2": {
+            "exact_match": {
+              "ci95": [
+                0.008525,
+                0.03082
+              ],
+              "ci95_projects": [
+                -0.014008,
+                0.048353
+              ],
+              "diff": 0.019016
+            },
+            "f1": {
+              "ci95": [
+                0.008846,
+                0.030639
+              ],
+              "ci95_projects": [
+                -0.010169,
+                0.039752
+              ],
+              "diff": 0.019709
+            }
+          }
+        },
+        "overall": {
+          "exact_match": {
+            "ci95": [
+              0.016129,
+              0.024847
+            ],
+            "ci95_projects": [
+              -0.012312,
+              0.048895
+            ],
+            "diff": 0.020597
+          },
+          "f1": {
+            "ci95": [
+              0.018868,
+              0.02742
+            ],
+            "ci95_projects": [
+              -0.003241,
+              0.037991
+            ],
+            "diff": 0.023113
+          }
+        }
+      },
+      "by_project_f1": {
+        "8cc": {
+          "kaggle_1p5b_large": 0.209643,
+          "large_full": 0.199167,
+          "n": 40
+        },
+        "aocla": {
+          "kaggle_1p5b_large": 0.286269,
+          "large_full": 0.239159,
+          "n": 103
+        },
+        "clhash": {
+          "kaggle_1p5b_large": 0.064039,
+          "large_full": 0.1133,
+          "n": 29
+        },
+        "clox": {
+          "kaggle_1p5b_large": 0.184537,
+          "large_full": 0.156856,
+          "n": 348
+        },
+        "cmp": {
+          "kaggle_1p5b_large": 0.049807,
+          "large_full": 0.052167,
+          "n": 234
+        },
+        "cwalk": {
+          "kaggle_1p5b_large": 0.134236,
+          "large_full": 0.124911,
+          "n": 91
+        },
+        "enet": {
+          "kaggle_1p5b_large": 0.062233,
+          "large_full": 0.062468,
+          "n": 203
+        },
+        "genann": {
+          "kaggle_1p5b_large": 0.22449,
+          "large_full": 0.428061,
+          "n": 28
+        },
+        "gifdec": {
+          "kaggle_1p5b_large": 0.059722,
+          "large_full": 0.155622,
+          "n": 36
+        },
+        "hoedown": {
+          "kaggle_1p5b_large": 0.259228,
+          "large_full": 0.257525,
+          "n": 330
+        },
+        "i8080": {
+          "kaggle_1p5b_large": 0.042063,
+          "large_full": 0.035714,
+          "n": 84
+        },
+        "kuba-zip": {
+          "kaggle_1p5b_large": 0.121328,
+          "large_full": 0.108367,
+          "n": 458
+        },
+        "libforth": {
+          "kaggle_1p5b_large": 0.759303,
+          "large_full": 0.699547,
+          "n": 205
+        },
+        "libfvad": {
+          "kaggle_1p5b_large": 0.241336,
+          "large_full": 0.223626,
+          "n": 97
+        },
+        "lightweight-crypto": {
+          "kaggle_1p5b_large": 0.061795,
+          "large_full": 0.010868,
+          "n": 1450
+        },
+        "littlefs": {
+          "kaggle_1p5b_large": 0.190112,
+          "large_full": 0.269295,
+          "n": 279
+        },
+        "lz4": {
+          "kaggle_1p5b_large": 0.059463,
+          "large_full": 0.043363,
+          "n": 514
+        },
+        "mimalloc": {
+          "kaggle_1p5b_large": 0.452401,
+          "large_full": 0.403227,
+          "n": 2587
+        },
+        "qrcodegen": {
+          "kaggle_1p5b_large": 0.580517,
+          "large_full": 0.646965,
+          "n": 119
+        },
+        "seq-align": {
+          "kaggle_1p5b_large": 0.139716,
+          "large_full": 0.170213,
+          "n": 47
+        },
+        "sfmt": {
+          "kaggle_1p5b_large": 0.221354,
+          "large_full": 0.21875,
+          "n": 32
+        },
+        "sxml": {
+          "kaggle_1p5b_large": 0.734921,
+          "large_full": 0.735802,
+          "n": 54
+        },
+        "tinyvm": {
+          "kaggle_1p5b_large": 0.083228,
+          "large_full": 0.086051,
+          "n": 113
+        },
+        "tlsf": {
+          "kaggle_1p5b_large": 0.620497,
+          "large_full": 0.687526,
+          "n": 92
+        },
+        "ttt-rl": {
+          "kaggle_1p5b_large": 0.258921,
+          "large_full": 0.09619,
+          "n": 50
+        },
+        "wasm3": {
+          "kaggle_1p5b_large": 0.108304,
+          "large_full": 0.103958,
+          "n": 1517
+        },
+        "yxml": {
+          "kaggle_1p5b_large": 0.02963,
+          "large_full": 0.02037,
+          "n": 36
+        }
+      },
+      "kaggle_1p5b_large": {
+        "by_variant": {
+          "clang-O0": {
+            "ci95": {
+              "exact_match": [
+                0.140872,
+                0.166074
+              ],
+              "f1": [
+                0.213064,
+                0.239102
+              ],
+              "precision": [
+                0.222689,
+                0.249693
+              ],
+              "recall": [
+                0.211047,
+                0.237262
+              ]
+            },
+            "ci95_projects": {
+              "exact_match": [
+                0.040741,
+                0.255933
+              ],
+              "f1": [
+                0.11758,
+                0.322345
+              ]
+            },
+            "exact_match": 0.152827,
+            "f1": 0.225114,
+            "n": 3095,
+            "precision": 0.235418,
+            "recall": 0.223183
+          },
+          "clang-O2": {
+            "ci95": {
+              "exact_match": [
+                0.127625,
+                0.165408
+              ],
+              "f1": [
+                0.246783,
+                0.286537
+              ],
+              "precision": [
+                0.262448,
+                0.303738
+              ],
+              "recall": [
+                0.24361,
+                0.282849
+              ]
+            },
+            "ci95_projects": {
+              "exact_match": [
+                0.032802,
+                0.288067
+              ],
+              "f1": [
+                0.121426,
+                0.4491
+              ]
+            },
+            "exact_match": 0.14577,
+            "f1": 0.26672,
+            "n": 1324,
+            "precision": 0.282945,
+            "recall": 0.263084
+          },
+          "gcc-O0": {
+            "ci95": {
+              "exact_match": [
+                0.142938,
+                0.168317
+              ],
+              "f1": [
+                0.214468,
+                0.239928
+              ],
+              "precision": [
+                0.223176,
+                0.248705
+              ],
+              "recall": [
+                0.213217,
+                0.238474
+              ]
+            },
+            "ci95_projects": {
+              "exact_match": [
+                0.043008,
+                0.272972
+              ],
+              "f1": [
+                0.115609,
+                0.340626
+              ]
+            },
+            "exact_match": 0.155631,
+            "f1": 0.227266,
+            "n": 3232,
+            "precision": 0.236181,
+            "recall": 0.225805
+          },
+          "gcc-O2": {
+            "ci95": {
+              "exact_match": [
+                0.151475,
+                0.189508
+              ],
+              "f1": [
+                0.242692,
+                0.28108
+              ],
+              "precision": [
+                0.250606,
+                0.289527
+              ],
+              "recall": [
+                0.242323,
+                0.281077
+              ]
+            },
+            "ci95_projects": {
+              "exact_match": [
+                0.040922,
+                0.323334
+              ],
+              "f1": [
+                0.111019,
+                0.438875
+              ]
+            },
+            "exact_match": 0.170492,
+            "f1": 0.261639,
+            "n": 1525,
+            "precision": 0.269702,
+            "recall": 0.261463
+          }
+        },
+        "overall": {
+          "ci95": {
+            "exact_match": [
+              0.147995,
+              0.163143
+            ],
+            "f1": [
+              0.230185,
+              0.24554
+            ],
+            "precision": [
+              0.240169,
+              0.256105
+            ],
+            "recall": [
+              0.228428,
+              0.243742
+            ]
+          },
+          "ci95_projects": {
+            "exact_match": [
+              0.040953,
+              0.275738
+            ],
+            "f1": [
+              0.116756,
+              0.36224
+            ]
+          },
+          "exact_match": 0.155732,
+          "f1": 0.237946,
+          "n": 9176,
+          "precision": 0.248242,
+          "recall": 0.236226
+        }
+      },
+      "large_full": {
+        "by_variant": {
+          "clang-O0": {
+            "ci95": {
+              "exact_match": [
+                0.113086,
+                0.135703
+              ],
+              "f1": [
+                0.187029,
+                0.211059
+              ],
+              "precision": [
+                0.196684,
+                0.221862
+              ],
+              "recall": [
+                0.184042,
+                0.207783
+              ]
+            },
+            "ci95_projects": {
+              "exact_match": [
+                0.040743,
+                0.19728
+              ],
+              "f1": [
+                0.09634,
+                0.286355
+              ]
+            },
+            "exact_match": 0.123748,
+            "f1": 0.198387,
+            "n": 3095,
+            "precision": 0.208589,
+            "recall": 0.195252
+          },
+          "clang-O2": {
+            "ci95": {
+              "exact_match": [
+                0.121601,
+                0.159366
+              ],
+              "f1": [
+                0.22061,
+                0.26071
+              ],
+              "precision": [
+                0.230292,
+                0.271152
+              ],
+              "recall": [
+                0.218236,
+                0.258716
+              ]
+            },
+            "ci95_projects": {
+              "exact_match": [
+                0.037852,
+                0.272841
+              ],
+              "f1": [
+                0.095115,
+                0.411526
+              ]
+            },
+            "exact_match": 0.140483,
+            "f1": 0.240925,
+            "n": 1324,
+            "precision": 0.250869,
+            "recall": 0.238664
+          },
+          "gcc-O0": {
+            "ci95": {
+              "exact_match": [
+                0.124381,
+                0.148515
+              ],
+              "f1": [
+                0.194432,
+                0.219788
+              ],
+              "precision": [
+                0.204087,
+                0.230517
+              ],
+              "recall": [
+                0.190801,
+                0.216259
+              ]
+            },
+            "ci95_projects": {
+              "exact_match": [
+                0.045498,
+                0.228884
+              ],
+              "f1": [
+                0.097523,
+                0.31909
+              ]
+            },
+            "exact_match": 0.136139,
+            "f1": 0.207107,
+            "n": 3232,
+            "precision": 0.217282,
+            "recall": 0.203507
+          },
+          "gcc-O2": {
+            "ci95": {
+              "exact_match": [
+                0.133754,
+                0.169197
+              ],
+              "f1": [
+                0.223404,
+                0.260368
+              ],
+              "precision": [
+                0.232636,
+                0.270526
+              ],
+              "recall": [
+                0.220378,
+                0.257708
+              ]
+            },
+            "ci95_projects": {
+              "exact_match": [
+                0.042342,
+                0.280218
+              ],
+              "f1": [
+                0.100035,
+                0.405798
+              ]
+            },
+            "exact_match": 0.151475,
+            "f1": 0.24193,
+            "n": 1525,
+            "precision": 0.251542,
+            "recall": 0.238817
+          }
+        },
+        "overall": {
+          "ci95": {
+            "exact_match": [
+              0.128269,
+              0.142437
+            ],
+            "f1": [
+              0.207596,
+              0.222149
+            ],
+            "precision": [
+              0.217315,
+              0.232581
+            ],
+            "recall": [
+              0.204393,
+              0.218921
+            ]
+          },
+          "ci95_projects": {
+            "exact_match": [
+              0.042691,
+              0.230255
+            ],
+            "f1": [
+              0.098046,
+              0.332906
+            ]
+          },
+          "exact_match": 0.135135,
+          "f1": 0.214833,
+          "n": 9176,
+          "precision": 0.22489,
+          "recall": 0.211664
+        }
+      },
+      "n": 9176,
+      "n_projects": 27,
+      "share_predicting_mask_token": {
+        "kaggle_1p5b_large": 0.0,
+        "large_full": 0.0
+      }
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "base_model": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+  "batch_size": 4,
+  "compute_dtype": "float16",
+  "device": "Tesla T4",
+  "epoch_history": [
+    {
+      "epoch": 1.0,
+      "peak_vram_train_gb": 4.339,
+      "saved_as_best": true,
+      "step": 5503,
+      "train_loss_mean_epoch": 2.1183,
+      "val_loss": 4.6767,
+      "val_masked_em": 0.009333,
+      "val_masked_f1": 0.072047,
+      "val_raw_em": 0.059333,
+      "val_raw_f1": 0.127513
+    }
+  ],
+  "epochs_completed": 1.0,
+  "epochs_planned": 1,
+  "final_loss_mean20": 1.5805,
+  "first_loss": 2.9066,
+  "grad_accum": 2,
+  "label": "kaggle T4 1.5B, large corpus + string dropout 0.5 (QLoRA, fp16, 1 epoch)",
+  "lora_r": 16,
+  "lora_targets": [
+    "q_proj",
+    "k_proj",
+    "v_proj",
+    "o_proj",
+    "gate_proj",
+    "up_proj",
+    "down_proj"
+  ],
+  "max_code_tokens": 1024,
+  "n_string_dropout": 22146,
+  "n_train": 44022,
+  "peak_vram_gb": 6.332,
+  "peak_vram_reserved_gb": 7.525,
+  "planned_steps": 5503,
+  "quantization": "4-bit nf4",
+  "resumed_from_steps": [],
+  "selected": {
+    "by": "val_masked_f1",
+    "epoch": 1.0,
+    "peak_vram_train_gb": 4.339,
+    "step": 5503,
+    "train_loss_mean_epoch": 2.1183,
+    "val_loss": 4.6767,
+    "val_masked_em": 0.009333,
+    "val_masked_f1": 0.072047,
+    "val_raw_em": 0.059333,
+    "val_raw_f1": 0.127513
+  },
+  "steps": 5503,
+  "stopped_by": "max_steps",
+  "string_dropout_p": 0.5,
+  "train_minutes": 518.97,
+  "trainable_params": 18464768,
+  "val_loss": 4.6767
+}

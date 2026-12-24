@@ -1,0 +1,85 @@
+# Dry-run counterpart of configs/kaggle_large_full_t4.yaml (scripts/kaggle_dryrun.py session 3): kaggle_smoke settings,
+# no training, evaluates the adapter of the dry run's training sessions through the notebook's eval-only mode.
+# Dry-run config for notebooks/train_kaggle.ipynb: proves the notebook executes top to bottom on a CPU
+# (no GPU, one thread) in a few minutes. Tiny model inputs and step counts; numbers are meaningless.
+#   make kaggle-dryrun
+name: kaggle_smoke_eval_only
+data_from: smoke             # dataset packaged with: make package-kaggle KAGGLE_CONFIG=configs/smoke.yaml
+catalog: projects.yaml
+seed: 1234
+write_sample: false
+projects: [cjson, parson, kilo]
+
+build:
+  compilers: [gcc, clang]
+  opt_levels: [O0, O2]
+  extra_opt_levels: []
+
+decompile:
+  workers: auto
+  jvm_heap_gb: 1
+  binary_timeout_s: 900
+  timeout_s: 120
+
+clean:
+  min_body_lines: 3
+
+split: {train: 0.70, val: 0.15, test: 0.15}
+
+model:
+  base: Qwen/Qwen2.5-Coder-0.5B-Instruct
+  revision: main
+  load_in_4bit: true
+  max_code_tokens: 64
+  max_imports: 5
+  max_strings: 3
+  max_string_chars: 40
+  max_new_tokens: 6
+  eval_batch_size: 4
+
+train:
+  label: kaggle notebook CPU dry run
+  seed: 1234
+  max_steps: 3
+  epochs: 2                  # 3 steps per epoch; the dry run stops session 1 at step 2 and resumes
+  batch_size: 2
+  grad_accum: 1
+  lr: 2.0e-4
+  lora_r: 4
+  lora_alpha: 8
+  lora_dropout: 0.05
+  lora_targets: [q_proj, v_proj]
+  gradient_checkpointing: true
+  time_cap_minutes: 10
+  checkpoint_every: 2
+  resume: true
+  eval_each_epoch: true
+  val_eval_samples: 4
+  val_loss_samples: 4
+  max_train_samples: 6
+
+eval:
+  max_test_samples: 4
+  compare_to: null
+
+baselines:
+  zero_shot_samples: 4
+
+plugin:
+  confidence_threshold: -1.0
+  variant: [gcc, O2]
+
+interp:
+  label: preliminary
+  layer: 12
+  max_functions: 20
+  sae_width: 64
+  sae_k: 4
+  sae_epochs: 1
+  sae_lr: 1.0e-3
+  eval_functions: 4
+  top_features: 2
+  ablate_features: 1
+
+eval_only:
+  adapter_from: kaggle_smoke

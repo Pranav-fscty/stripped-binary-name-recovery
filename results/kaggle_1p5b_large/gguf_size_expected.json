@@ -1,0 +1,52 @@
+{
+  "expected_files": {
+    "F16": {
+      "GB": 3.094,
+      "MiB": 2950.4,
+      "bytes": 3093666272
+    },
+    "Q8_0": {
+      "GB": 1.647,
+      "MiB": 1570.3,
+      "bytes": 1646569952
+    }
+  },
+  "method": "Q8_0 = 34 bytes per 32 matrix weights, F16 = 2 bytes per matrix weight, 1-D tensors f32, plus the non-tensor bytes (metadata, tokenizer, alignment) measured on the reference export",
+  "reference": {
+    "base": "Qwen/Qwen2.5-Coder-0.5B-Instruct",
+    "file": "results/agent-b/gguf_export_large_full.json",
+    "file_bytes": {
+      "F16": 994156512,
+      "Q8_0": 531067872
+    },
+    "matrix_params": 493961216,
+    "n_matrix_tensors": 169,
+    "n_vector_tensors": 121,
+    "non_tensor_bytes": {
+      "F16": 5947872,
+      "Q8_0": 5947872
+    },
+    "tensor_bytes_predicted": {
+      "F16": 988208640,
+      "Q8_0": 525120000
+    },
+    "tensor_count_check": {
+      "n_tensors_in_file": 290,
+      "n_tensors_predicted": 290,
+      "q8_0_tensors_in_file": 169,
+      "q8_0_tensors_predicted": 169
+    },
+    "total_params": 494032768,
+    "vector_params": 71552
+  },
+  "status": "expected (computed); the measured size goes in results/agent-b/gguf_export_<tag>.json once exported",
+  "target": {
+    "base": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+    "config": "configs/kaggle_1p5b_large.yaml",
+    "matrix_params": 1543569408,
+    "n_matrix_tensors": 197,
+    "n_vector_tensors": 141,
+    "total_params": 1543714304,
+    "vector_params": 144896
+  }
+}

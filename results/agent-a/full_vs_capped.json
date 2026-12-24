@@ -1,0 +1,454 @@
+{
+  "test_set": {
+    "dataset": "/home/pranav/stripped-name-recovery/data/mvp/dataset",
+    "n_raw": 815,
+    "n_masked": 815
+  },
+  "full": {
+    "label": "mvp full run (RTX 4050 6 GB, 3 epochs, best epoch by val masked F1)",
+    "adapter": "/home/pranav/stripped-name-recovery/models/mvp_full/adapter",
+    "selected_by": "val_masked_f1",
+    "best_epoch": 2.0,
+    "best_step": 2082,
+    "best_val_masked_f1": 0.065528,
+    "best_val_raw_f1": 0.11854,
+    "epoch_history": [
+      {
+        "epoch": 1.0,
+        "peak_vram_train_gb": 1.354,
+        "saved_as_best": true,
+        "step": 1041,
+        "train_loss_mean_epoch": 3.4986,
+        "val_loss": 5.6346,
+        "val_masked_em": 0.0,
+        "val_masked_f1": 0.05069,
+        "val_raw_em": 0.037866,
+        "val_raw_f1": 0.09891
+      },
+      {
+        "epoch": 2.0,
+        "peak_vram_train_gb": 1.818,
+        "saved_as_best": true,
+        "step": 2082,
+        "train_loss_mean_epoch": 2.1215,
+        "val_loss": 6.2678,
+        "val_masked_em": 0.008606,
+        "val_masked_f1": 0.065528,
+        "val_raw_em": 0.04475,
+        "val_raw_f1": 0.11854
+      },
+      {
+        "epoch": 3.0,
+        "peak_vram_train_gb": 1.819,
+        "step": 3123,
+        "train_loss_mean_epoch": 1.3928,
+        "val_loss": 6.5673,
+        "val_masked_em": 0.008606,
+        "val_masked_f1": 0.058095,
+        "val_raw_em": 0.043029,
+        "val_raw_f1": 0.111939
+      }
+    ],
+    "steps": 3123,
+    "planned_steps": 3123,
+    "epochs_completed": 3.0,
+    "stopped_by": "max_steps",
+    "train_minutes": 501.26,
+    "batch_size": 2,
+    "grad_accum": 4,
+    "compute_dtype": "bfloat16",
+    "peak_vram_gb": 1.819,
+    "peak_vram_reserved_gb": 2.575,
+    "first_loss": 6.4681,
+    "final_loss_mean20": 1.2652,
+    "resumed_from_steps": [],
+    "eval_device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "eval_precision": "4-bit nf4 base + LoRA",
+    "test": {
+      "raw": {
+        "n": 815,
+        "exact_match": {
+          "value": 0.153374,
+          "ci95": [
+            0.130061,
+            0.177914
+          ]
+        },
+        "precision": {
+          "value": 0.26544,
+          "ci95": [
+            0.239263,
+            0.292638
+          ]
+        },
+        "recall": {
+          "value": 0.269959,
+          "ci95": [
+            0.24411,
+            0.295346
+          ]
+        },
+        "f1": {
+          "value": 0.261526,
+          "ci95": [
+            0.236268,
+            0.286759
+          ]
+        },
+        "by_variant": {
+          "clang-O0": {
+            "f1": 0.241188,
+            "f1_ci95": [
+              0.195441,
+              0.286945
+            ],
+            "exact_match": 0.160714,
+            "exact_match_ci95": [
+              0.117857,
+              0.203571
+            ]
+          },
+          "clang-O2": {
+            "f1": 0.272287,
+            "f1_ci95": [
+              0.203991,
+              0.339068
+            ],
+            "exact_match": 0.154472,
+            "exact_match_ci95": [
+              0.089431,
+              0.219512
+            ]
+          },
+          "gcc-O0": {
+            "f1": 0.277438,
+            "f1_ci95": [
+              0.232625,
+              0.324232
+            ],
+            "exact_match": 0.163569,
+            "exact_match_ci95": [
+              0.122677,
+              0.208178
+            ]
+          },
+          "gcc-O2": {
+            "f1": 0.26216,
+            "f1_ci95": [
+              0.203906,
+              0.322888
+            ],
+            "exact_match": 0.118881,
+            "exact_match_ci95": [
+              0.06993,
+              0.174825
+            ]
+          }
+        }
+      },
+      "masked": {
+        "n": 815,
+        "exact_match": {
+          "value": 0.013497,
+          "ci95": [
+            0.006135,
+            0.020859
+          ]
+        },
+        "precision": {
+          "value": 0.087812,
+          "ci95": [
+            0.074292,
+            0.102331
+          ]
+        },
+        "recall": {
+          "value": 0.094049,
+          "ci95": [
+            0.080142,
+            0.10818
+          ]
+        },
+        "f1": {
+          "value": 0.086165,
+          "ci95": [
+            0.073172,
+            0.099747
+          ]
+        },
+        "by_variant": {
+          "clang-O0": {
+            "f1": 0.089385,
+            "f1_ci95": [
+              0.06696,
+              0.112877
+            ],
+            "exact_match": 0.014286,
+            "exact_match_ci95": [
+              0.003571,
+              0.028661
+            ]
+          },
+          "clang-O2": {
+            "f1": 0.092612,
+            "f1_ci95": [
+              0.059892,
+              0.129682
+            ],
+            "exact_match": 0.01626,
+            "exact_match_ci95": [
+              0.0,
+              0.04065
+            ]
+          },
+          "gcc-O0": {
+            "f1": 0.081457,
+            "f1_ci95": [
+              0.061028,
+              0.104453
+            ],
+            "exact_match": 0.011152,
+            "exact_match_ci95": [
+              0.0,
+              0.026022
+            ]
+          },
+          "gcc-O2": {
+            "f1": 0.083172,
+            "f1_ci95": [
+              0.052596,
+              0.115979
+            ],
+            "exact_match": 0.013986,
+            "exact_match_ci95": [
+              0.0,
+              0.034965
+            ]
+          }
+        }
+      }
+    }
+  },
+  "capped": {
+    "label": "mvp run (single 6 GB laptop GPU, time-capped)",
+    "adapter": "/home/pranav/stripped-name-recovery/models/mvp/adapter",
+    "steps": 1223,
+    "planned_steps": 2082,
+    "epochs_completed": 1.175,
+    "stopped_by": "time_cap",
+    "train_minutes": 30.33,
+    "batch_size": 4,
+    "grad_accum": 2,
+    "val_loss_end": 5.7372,
+    "peak_vram_gb": 1.948,
+    "peak_vram_source": "replay on real batches (results/agent-a/capped_vram_replay.json)",
+    "test": {
+      "raw": {
+        "n": 815,
+        "exact_match": {
+          "value": 0.147239,
+          "ci95": [
+            0.123926,
+            0.171779
+          ]
+        },
+        "precision": {
+          "value": 0.255971,
+          "ci95": [
+            0.230346,
+            0.281804
+          ]
+        },
+        "recall": {
+          "value": 0.260409,
+          "ci95": [
+            0.235031,
+            0.286466
+          ]
+        },
+        "f1": {
+          "value": 0.252719,
+          "ci95": [
+            0.227763,
+            0.278321
+          ]
+        },
+        "by_variant": {
+          "clang-O0": {
+            "f1": 0.245955,
+            "f1_ci95": [
+              0.20237,
+              0.291152
+            ],
+            "exact_match": 0.157143,
+            "exact_match_ci95": [
+              0.114286,
+              0.200089
+            ]
+          },
+          "clang-O2": {
+            "f1": 0.27559,
+            "f1_ci95": [
+              0.208412,
+              0.341175
+            ],
+            "exact_match": 0.154472,
+            "exact_match_ci95": [
+              0.089431,
+              0.219512
+            ]
+          },
+          "gcc-O0": {
+            "f1": 0.259878,
+            "f1_ci95": [
+              0.215589,
+              0.305662
+            ],
+            "exact_match": 0.159851,
+            "exact_match_ci95": [
+              0.115242,
+              0.204461
+            ]
+          },
+          "gcc-O2": {
+            "f1": 0.232823,
+            "f1_ci95": [
+              0.177194,
+              0.289778
+            ],
+            "exact_match": 0.097902,
+            "exact_match_ci95": [
+              0.055944,
+              0.146853
+            ]
+          }
+        }
+      },
+      "masked": {
+        "n": 815,
+        "exact_match": {
+          "value": 0.009816,
+          "ci95": [
+            0.003681,
+            0.017178
+          ]
+        },
+        "precision": {
+          "value": 0.086176,
+          "ci95": [
+            0.073108,
+            0.100042
+          ]
+        },
+        "recall": {
+          "value": 0.092658,
+          "ci95": [
+            0.079117,
+            0.106831
+          ]
+        },
+        "f1": {
+          "value": 0.085888,
+          "ci95": [
+            0.073203,
+            0.099123
+          ]
+        },
+        "by_variant": {
+          "clang-O0": {
+            "f1": 0.087177,
+            "f1_ci95": [
+              0.064582,
+              0.11103
+            ],
+            "exact_match": 0.010714,
+            "exact_match_ci95": [
+              0.0,
+              0.025
+            ]
+          },
+          "clang-O2": {
+            "f1": 0.10933,
+            "f1_ci95": [
+              0.074601,
+              0.147117
+            ],
+            "exact_match": 0.01626,
+            "exact_match_ci95": [
+              0.0,
+              0.04065
+            ]
+          },
+          "gcc-O0": {
+            "f1": 0.079501,
+            "f1_ci95": [
+              0.058955,
+              0.101293
+            ],
+            "exact_match": 0.011152,
+            "exact_match_ci95": [
+              0.0,
+              0.026022
+            ]
+          },
+          "gcc-O2": {
+            "f1": 0.075214,
+            "f1_ci95": [
+              0.04938,
+              0.103264
+            ],
+            "exact_match": 0.0,
+            "exact_match_ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    }
+  },
+  "full_minus_capped": {
+    "definition": "this run minus other, paired over functions",
+    "masked": {
+      "exact_match": {
+        "ci95": [
+          -0.003681,
+          0.011043
+        ],
+        "diff": 0.003681
+      },
+      "f1": {
+        "ci95": [
+          -0.011329,
+          0.01219
+        ],
+        "diff": 0.000278
+      },
+      "n": 815
+    },
+    "other": "results/agent-a/capped",
+    "raw": {
+      "exact_match": {
+        "ci95": [
+          -0.006135,
+          0.018405
+        ],
+        "diff": 0.006135
+      },
+      "f1": {
+        "ci95": [
+          -0.004639,
+          0.023226
+        ],
+        "diff": 0.008807
+      },
+      "n": 815
+    }
+  },
+  "sources": {
+    "full_train": "/home/pranav/snr-train/results/agent-a/full_run/train.json",
+    "full_eval": "/home/pranav/snr-train/results/agent-a/eval_full.json",
+    "capped_eval": "/home/pranav/snr-train/results/agent-a/eval_capped.json",
+    "capped_summary": "/home/pranav/snr-train/results/agent-a/capped_run_summary.json"
+  }
+}

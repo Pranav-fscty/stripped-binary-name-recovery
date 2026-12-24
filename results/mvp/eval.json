@@ -1,0 +1,100 @@
+{
+  "label": "mvp run (single 6 GB laptop GPU, time-capped)",
+  "masked": {
+    "by_variant": {
+      "clang-O0": {
+        "exact_match": 0.010714,
+        "f1": 0.087177,
+        "n": 280,
+        "precision": 0.08756,
+        "recall": 0.093274
+      },
+      "clang-O2": {
+        "exact_match": 0.01626,
+        "f1": 0.10933,
+        "n": 123,
+        "precision": 0.111653,
+        "recall": 0.114092
+      },
+      "gcc-O0": {
+        "exact_match": 0.011152,
+        "f1": 0.079501,
+        "n": 269,
+        "precision": 0.079306,
+        "recall": 0.08767
+      },
+      "gcc-O2": {
+        "exact_match": 0.0,
+        "f1": 0.075214,
+        "n": 143,
+        "precision": 0.074476,
+        "recall": 0.082401
+      }
+    },
+    "mean_confidence": -1.4312,
+    "overall": {
+      "exact_match": 0.009816,
+      "exact_match_ci95": [
+        0.003681,
+        0.017178
+      ],
+      "f1": 0.085888,
+      "f1_ci95": [
+        0.073203,
+        0.099123
+      ],
+      "n": 815,
+      "precision": 0.086176,
+      "recall": 0.092658
+    }
+  },
+  "model": "Qwen/Qwen2.5-Coder-0.5B-Instruct + LoRA",
+  "raw": {
+    "by_variant": {
+      "clang-O0": {
+        "exact_match": 0.157143,
+        "f1": 0.245955,
+        "n": 280,
+        "precision": 0.246667,
+        "recall": 0.253988
+      },
+      "clang-O2": {
+        "exact_match": 0.154472,
+        "f1": 0.27559,
+        "n": 123,
+        "precision": 0.277913,
+        "recall": 0.284282
+      },
+      "gcc-O0": {
+        "exact_match": 0.159851,
+        "f1": 0.259878,
+        "n": 269,
+        "precision": 0.261958,
+        "recall": 0.269827
+      },
+      "gcc-O2": {
+        "exact_match": 0.097902,
+        "f1": 0.232823,
+        "n": 143,
+        "precision": 0.244056,
+        "recall": 0.234732
+      }
+    },
+    "mean_confidence": -1.2208,
+    "overall": {
+      "exact_match": 0.147239,
+      "exact_match_ci95": [
+        0.123926,
+        0.171779
+      ],
+      "f1": 0.252719,
+      "f1_ci95": [
+        0.227763,
+        0.278321
+      ],
+      "n": 815,
+      "precision": 0.255971,
+      "recall": 0.260409
+    }
+  }
+}

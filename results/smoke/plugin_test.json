@@ -1,0 +1,24 @@
+{
+  "all_predictions": {
+    "exact_match": 0.0,
+    "f1": 0.019444,
+    "n": 32,
+    "precision": 0.018229,
+    "recall": 0.021875
+  },
+  "binary": "parson/parson gcc-O2 (stripped, test split)",
+  "comments_ok": true,
+  "confidence_threshold": -1.0,
+  "label": "smoke run",
+  "n_fun_functions": 34,
+  "n_renamed": 23,
+  "n_with_ground_truth": 32,
+  "rename_rate": 0.71875,
+  "renamed_only": {
+    "exact_match": 0.0,
+    "f1": 0.027053,
+    "n": 23,
+    "precision": 0.025362,
+    "recall": 0.030435
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "data_from": "large",
+  "label": "kaggle T4 1.5B, large corpus + string dropout 0.5 (QLoRA, fp16, 1 epoch)",
+  "masked": {
+    "by_variant": {
+      "clang-O0": {
+        "exact_match": 0.00387,
+        "f1": 0.070947,
+        "n": 3359,
+        "precision": 0.079486,
+        "recall": 0.069439
+      },
+      "clang-O2": {
+        "exact_match": 0.002644,
+        "f1": 0.093165,
+        "n": 1513,
+        "precision": 0.105234,
+        "recall": 0.090832
+      },
+      "gcc-O0": {
+        "exact_match": 0.005367,
+        "f1": 0.071503,
+        "n": 3540,
+        "precision": 0.078958,
+        "recall": 0.070553
+      },
+      "gcc-O2": {
+        "exact_match": 0.002902,
+        "f1": 0.078297,
+        "n": 1723,
+        "precision": 0.085786,
+        "recall": 0.078385
+      }
+    },
+    "mean_confidence": -0.9781,
+    "overall": {
+      "exact_match": 0.004045,
+      "exact_match_ci95": [
+        0.002861,
+        0.005328
+      ],
+      "f1": 0.075707,
+      "f1_ci95": [
+        0.072508,
+        0.078739
+      ],
+      "n": 10135,
+      "precision": 0.084216,
+      "recall": 0.074543
+    }
+  },
+  "model": "Qwen/Qwen2.5-Coder-1.5B-Instruct + LoRA",
+  "raw": {
+    "by_variant": {
+      "clang-O0": {
+        "exact_match": 0.140816,
+        "f1": 0.212173,
+        "n": 3359,
+        "precision": 0.222393,
+        "recall": 0.210088
+      },
+      "clang-O2": {
+        "exact_match": 0.128222,
+        "f1": 0.238433,
+        "n": 1513,
+        "precision": 0.252762,
+        "recall": 0.235387
+      },
+      "gcc-O0": {
+        "exact_match": 0.14209,
+        "f1": 0.212215,
+        "n": 3540,
+        "precision": 0.220816,
+        "recall": 0.210756
+      },
+      "gcc-O2": {
+        "exact_match": 0.1509,
+        "f1": 0.236299,
+        "n": 1723,
+        "precision": 0.24371,
+        "recall": 0.236205
+      }
+    },
+    "mean_confidence": -0.8289,
+    "overall": {
+      "exact_match": 0.141095,
+      "exact_match_ci95": [
+        0.134484,
+        0.148103
+      ],
+      "f1": 0.220209,
+      "f1_ci95": [
+        0.213415,
+        0.227387
+      ],
+      "n": 10135,
+      "precision": 0.23,
+      "recall": 0.218538
+    }
+  }
+}

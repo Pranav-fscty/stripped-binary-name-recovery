@@ -1,0 +1,210 @@
+{
+  "adapter": "/home/pranav/stripped-name-recovery/models/large_full/adapter",
+  "base": "Qwen/Qwen2.5-Coder-0.5B-Instruct",
+  "decoding": {
+    "greedy": true,
+    "max_new_tokens": 16,
+    "repetition_penalty": 1.05
+  },
+  "export_config": "configs/export.yaml",
+  "llama_cpp_tag": "b12651",
+  "pipeline_config": "configs/mvp.yaml",
+  "quants": {
+    "Q8_0": {
+      "bytes": 531067872,
+      "gguf": "namerec-large_full-q8_0.gguf",
+      "masked": {
+        "by_variant": {
+          "clang-O0": {
+            "exact_match": 0.010714,
+            "f1": 0.093311,
+            "n": 280,
+            "precision": 0.102679,
+            "recall": 0.090595
+          },
+          "clang-O2": {
+            "exact_match": 0.01626,
+            "f1": 0.094935,
+            "n": 123,
+            "precision": 0.108672,
+            "recall": 0.091328
+          },
+          "gcc-O0": {
+            "exact_match": 0.02974,
+            "f1": 0.095681,
+            "n": 269,
+            "precision": 0.104213,
+            "recall": 0.092627
+          },
+          "gcc-O2": {
+            "exact_match": 0.013986,
+            "f1": 0.079942,
+            "n": 143,
+            "precision": 0.087246,
+            "recall": 0.07972
+          }
+        },
+        "mean_confidence": -1.7537,
+        "mean_seconds_per_function": 2.544,
+        "overall": {
+          "exact_match": 0.018405,
+          "exact_match_ci95": [
+            0.009816,
+            0.028221
+          ],
+          "f1": 0.091992,
+          "f1_ci95": [
+            0.077875,
+            0.106091
+          ],
+          "n": 815,
+          "precision": 0.101382,
+          "recall": 0.089468
+        },
+        "vs_reference": {
+          "exact_match_diff": {
+            "ci95": [
+              0.0,
+              0.015951
+            ],
+            "diff": 0.007362
+          },
+          "f1_diff": {
+            "ci95": [
+              -0.007357,
+              0.016171
+            ],
+            "diff": 0.004189
+          },
+          "n": 815,
+          "reference_overall": {
+            "ci95": {
+              "exact_match": [
+                0.004908,
+                0.018405
+              ],
+              "f1": [
+                0.074911,
+                0.101264
+              ],
+              "precision": [
+                0.080263,
+                0.109614
+              ],
+              "recall": [
+                0.074744,
+                0.101566
+              ]
+            },
+            "exact_match": 0.011043,
+            "f1": 0.087803,
+            "n": 815,
+            "precision": 0.09499,
+            "recall": 0.088037
+          },
+          "same_name": 0.2945
+        }
+      },
+      "raw": {
+        "by_variant": {
+          "clang-O0": {
+            "exact_match": 0.160714,
+            "f1": 0.251763,
+            "n": 280,
+            "precision": 0.258036,
+            "recall": 0.254881
+          },
+          "clang-O2": {
+            "exact_match": 0.170732,
+            "f1": 0.271022,
+            "n": 123,
+            "precision": 0.282114,
+            "recall": 0.271816
+          },
+          "gcc-O0": {
+            "exact_match": 0.215613,
+            "f1": 0.298159,
+            "n": 269,
+            "precision": 0.303098,
+            "recall": 0.300805
+          },
+          "gcc-O2": {
+            "exact_match": 0.195804,
+            "f1": 0.278155,
+            "n": 143,
+            "precision": 0.282584,
+            "recall": 0.282168
+          }
+        },
+        "mean_confidence": -1.4906,
+        "mean_seconds_per_function": 2.553,
+        "overall": {
+          "exact_match": 0.186503,
+          "exact_match_ci95": [
+            0.160736,
+            0.213497
+          ],
+          "f1": 0.274614,
+          "f1_ci95": [
+            0.248378,
+            0.301089
+          ],
+          "n": 815,
+          "precision": 0.28085,
+          "recall": 0.277382
+        },
+        "vs_reference": {
+          "exact_match_diff": {
+            "ci95": [
+              -0.011043,
+              0.008589
+            ],
+            "diff": -0.001227
+          },
+          "f1_diff": {
+            "ci95": [
+              -0.011965,
+              0.011015
+            ],
+            "diff": -0.000613
+          },
+          "n": 815,
+          "reference_overall": {
+            "ci95": {
+              "exact_match": [
+                0.161963,
+                0.214724
+              ],
+              "f1": [
+                0.248451,
+                0.300594
+              ],
+              "precision": [
+                0.254392,
+                0.307589
+              ],
+              "recall": [
+                0.25014,
+                0.302951
+              ]
+            },
+            "exact_match": 0.18773,
+            "f1": 0.275227,
+            "n": 815,
+            "precision": 0.281411,
+            "recall": 0.277382
+          },
+          "same_name": 0.438
+        }
+      }
+    }
+  },
+  "reference": {
+    "model": "/home/pranav/stripped-name-recovery/models/large_full/adapter",
+    "note": "original evaluation: transformers + LoRA on GPU with a 4-bit NF4 base (QLoRA); the GGUFs are built from the adapter merged into the unquantised base.",
+    "source": "/home/pranav/stripped-name-recovery/results/large_full/eval_mvp_test.json"
+  },
+  "reference_eval": "/home/pranav/stripped-name-recovery/results/large_full/eval_mvp_test.json",
+  "tag": "large_full",
+  "threads": 4
+}

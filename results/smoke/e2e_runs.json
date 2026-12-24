@@ -1,0 +1,208 @@
+{
+  "config": "smoke",
+  "dataset_sha256": {
+    "test.jsonl": "87ed1f66822604ecf58861480232b2377d15ef514ef8cd18cab8462c7a034d8c",
+    "test_masked.jsonl": "cdd2f4e7108eca158b829e0a6d0d63eaa08ae95d029cc09e0855aa65b94d66a2",
+    "train.jsonl": "c26640e56571d7928d0a6903ba792cc6eda8d5f25d40f5b23adddb6606c873ea",
+    "val.jsonl": "c590dccd91cd74ad32e6e39db26354a53a1e0652bb7a6271fd60a31fd6f29174"
+  },
+  "identical": {
+    "bm25": true,
+    "dataset_sha256": true,
+    "most_frequent": true,
+    "split": true,
+    "validation_passed": true
+  },
+  "max_abs_diff_model_metrics": 0.004762,
+  "model_metric_spread": {
+    "finetuned_masked.exact_match": {
+      "max_abs_diff": 0.0,
+      "values": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "finetuned_masked.f1": {
+      "max_abs_diff": 0.002678,
+      "values": [
+        0.043419,
+        0.043122,
+        0.0458
+      ]
+    },
+    "finetuned_masked.precision": {
+      "max_abs_diff": 0.003472,
+      "values": [
+        0.05,
+        0.049306,
+        0.052778
+      ]
+    },
+    "finetuned_masked.recall": {
+      "max_abs_diff": 0.002083,
+      "values": [
+        0.03875,
+        0.03875,
+        0.040833
+      ]
+    },
+    "finetuned_raw.exact_match": {
+      "max_abs_diff": 0.0,
+      "values": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "finetuned_raw.f1": {
+      "max_abs_diff": 0.002678,
+      "values": [
+        0.043419,
+        0.043122,
+        0.0458
+      ]
+    },
+    "finetuned_raw.precision": {
+      "max_abs_diff": 0.003472,
+      "values": [
+        0.05,
+        0.049306,
+        0.052778
+      ]
+    },
+    "finetuned_raw.recall": {
+      "max_abs_diff": 0.002083,
+      "values": [
+        0.03875,
+        0.03875,
+        0.040833
+      ]
+    },
+    "plugin_all_predictions.exact_match": {
+      "max_abs_diff": 0.0,
+      "values": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "plugin_all_predictions.f1": {
+      "max_abs_diff": 0.0,
+      "values": [
+        0.019444,
+        0.019444,
+        0.019444
+      ]
+    },
+    "plugin_all_predictions.precision": {
+      "max_abs_diff": 0.0,
+      "values": [
+        0.018229,
+        0.018229,
+        0.018229
+      ]
+    },
+    "plugin_all_predictions.recall": {
+      "max_abs_diff": 0.0,
+      "values": [
+        0.021875,
+        0.021875,
+        0.021875
+      ]
+    },
+    "sae_heldout_fve.fve": {
+      "max_abs_diff": 0.0026,
+      "values": [
+        0.5603,
+        0.5577,
+        0.5596
+      ]
+    },
+    "sae_splice_f1.f1": {
+      "max_abs_diff": 0.004762,
+      "values": [
+        0.047288,
+        0.047288,
+        0.05205
+      ]
+    },
+    "zero_shot_masked.exact_match": {
+      "max_abs_diff": 0.0,
+      "values": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "zero_shot_masked.f1": {
+      "max_abs_diff": 0.0,
+      "values": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "zero_shot_masked.precision": {
+      "max_abs_diff": 0.0,
+      "values": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "zero_shot_masked.recall": {
+      "max_abs_diff": 0.0,
+      "values": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "zero_shot_raw.exact_match": {
+      "max_abs_diff": 0.0,
+      "values": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "zero_shot_raw.f1": {
+      "max_abs_diff": 0.0,
+      "values": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "zero_shot_raw.precision": {
+      "max_abs_diff": 0.0,
+      "values": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "zero_shot_raw.recall": {
+      "max_abs_diff": 0.0,
+      "values": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "n_runs": 3,
+  "passed": true,
+  "runs": [
+    "namerec_e2e_20261111_170157_run1",
+    "namerec_e2e_20261111_170157_run2",
+    "namerec_e2e_20261111_170157_run3"
+  ],
+  "tolerance": 0.05,
+  "train_final_loss": [
+    1.2638,
+    1.2625,
+    1.2645
+  ]
+}

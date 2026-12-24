@@ -1,0 +1,20 @@
+{
+  "checks": {
+    "all_records_labelled": true,
+    "hashes_disjoint": true,
+    "inputs_from_stripped_binaries": true,
+    "label_coverage_gt_90pct": true,
+    "manifest_matches": true,
+    "masked_matches_test": true,
+    "projects_disjoint": true
+  },
+  "label_coverage": 0.999023,
+  "n_binaries_checked": 120,
+  "n_records": {
+    "test": 815,
+    "test_masked": 815,
+    "train": 8325,
+    "val": 581
+  },
+  "passed": true
+}

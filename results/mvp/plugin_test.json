@@ -1,0 +1,24 @@
+{
+  "all_predictions": {
+    "exact_match": 0.0,
+    "f1": 0.141224,
+    "n": 70,
+    "precision": 0.13381,
+    "recall": 0.166667
+  },
+  "binary": "clox/clox gcc-O2 (stripped, test split)",
+  "comments_ok": true,
+  "confidence_threshold": -1.0,
+  "label": "mvp run (single 6 GB laptop GPU, time-capped)",
+  "n_fun_functions": 72,
+  "n_renamed": 36,
+  "n_with_ground_truth": 70,
+  "rename_rate": 0.514286,
+  "renamed_only": {
+    "exact_match": 0.0,
+    "f1": 0.144444,
+    "n": 36,
+    "precision": 0.122685,
+    "recall": 0.180556
+  }
+}

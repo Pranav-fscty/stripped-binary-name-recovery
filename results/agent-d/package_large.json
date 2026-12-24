@@ -1,0 +1,50 @@
+{
+  "manifest": {
+    "code_commit": "e43ef93bb2b6a91d902e45b0c44134f3bbf96e08",
+    "code_dirty": false,
+    "data_name": "large",
+    "files": {
+      "code/namerec-src.tar.gz": {
+        "bytes": 2568180,
+        "sha256": "a5c8a344362c45e1d7db3464987f2b89a5b4e5c5ff3c4f0e84d491c6f1eaf97b"
+      },
+      "dataset/test.jsonl": {
+        "bytes": 32784466,
+        "lines": 10135,
+        "sha256": "825c9038fa231265c2a8577a4bfa759d6c63174339f63a2a31c640ba2aa9e19d"
+      },
+      "dataset/test_masked.jsonl": {
+        "bytes": 32337253,
+        "lines": 10135,
+        "sha256": "115635a83db7e15e0abf64c3d8f80c12e80f38daf928009713e72fac4a2a1d27"
+      },
+      "dataset/train.jsonl": {
+        "bytes": 124823419,
+        "lines": 44022,
+        "sha256": "3d73917b89a5cccf5b6eb09222a9045b53fd066608b055bcfc07f33e1295311f"
+      },
+      "dataset/val.jsonl": {
+        "bytes": 14402302,
+        "lines": 5450,
+        "sha256": "2b565a22d4be4549726462c79898e9ed5a6ec13c42950a34394301a132f80df0"
+      },
+      "splits/large.json": {
+        "bytes": 3112,
+        "sha256": "0385008e34bd53e30f2ddc2a0bedc0c6dd36a51e37d09cd8eadfc8b12da120e5"
+      }
+    },
+    "format": 1,
+    "source_config": "large.yaml"
+  },
+  "n_records": {
+    "test": 10135,
+    "test_masked": 10135,
+    "train": 44022,
+    "val": 5450
+  },
+  "uncompressed_bytes": 206919860,
+  "zip_bytes": 30612580,
+  "zip_mb": 30.613,
+  "zip_name": "snr-dataset-large.zip",
+  "zip_sha256": "71c069ffa27168e9656eeac5be882b2c09c80cf97aac3d2f3d56b65e4b6cb442"
+}

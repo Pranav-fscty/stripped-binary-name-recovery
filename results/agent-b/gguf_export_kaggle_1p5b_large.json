@@ -1,0 +1,45 @@
+{
+  "adapter": "/home/pranav/stripped-name-recovery/models/kaggle_1p5b_large/adapter",
+  "base": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+  "export_config": "configs/export.yaml",
+  "files": {
+    "F16": {
+      "MiB": 2950.35,
+      "bytes": 3093669024,
+      "path": "models/agent-b/kaggle_1p5b_large/namerec-kaggle_1p5b_large-f16.gguf",
+      "ratio_vs_F16": 1.0,
+      "sha256": "f9eac5a77dade0fa8a72f56ccb44e6d74c4056899fea9b7ff897f1fe6ff84c8d"
+    },
+    "Q8_0": {
+      "MiB": 1570.29,
+      "bits_per_weight": 8.5,
+      "bytes": 1646572704,
+      "fallback_tensors": 0,
+      "n_tensors": 338,
+      "path": "models/agent-b/kaggle_1p5b_large/namerec-kaggle_1p5b_large-q8_0.gguf",
+      "ratio_vs_F16": 0.5322,
+      "sha256": "9cec79c37aa364bef8d97a0a929900842772590432f8a3853e0a9a72a8cd8272",
+      "tensor_types": {
+        "f32": 141,
+        "q8_0": 197
+      }
+    },
+    "merged_hf_fp16": {
+      "MiB": 2955.34,
+      "bytes": 3098893680,
+      "path": "models/agent-b/kaggle_1p5b_large/merged-fp16",
+      "ratio_vs_F16": 1.0017
+    }
+  },
+  "llama_cpp_tag": "b12651",
+  "llama_cpp_tag_checked": "b12651",
+  "note": "merged on CPU in fp32, saved fp16; GGUF converted with llama.cpp convert_hf_to_gguf.py (--outtype f16) and quantised with llama-quantize from the pinned tag.",
+  "pipeline_config": "configs/mvp.yaml",
+  "reference_eval": "/home/pranav/stripped-name-recovery/results/mvp/eval.json",
+  "tag": "kaggle_1p5b_large",
+  "timings": {
+    "convert_s": 38.4,
+    "merge_s": 122.8,
+    "quantize_Q8_0_s": 25.3
+  }
+}

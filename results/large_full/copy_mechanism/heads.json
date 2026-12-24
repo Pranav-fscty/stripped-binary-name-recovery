@@ -1,0 +1,2586 @@
+{
+  "ci": "95% percentile bootstrap, 2000 resamples, seed 0; ci95 resamples functions, ci95_projects whole projects",
+  "complete": true,
+  "label": "preliminary",
+  "matching_tokens_per_function": {
+    "mean": 22.66,
+    "median": 16.0
+  },
+  "model": "Qwen/Qwen2.5-Coder-0.5B-Instruct + LoRA (large_full)",
+  "n_scored": 500,
+  "n_skipped_no_matching_token": 0,
+  "ranking": [
+    {
+      "head": 7,
+      "layer": 16,
+      "score": 0.779609
+    },
+    {
+      "head": 3,
+      "layer": 16,
+      "score": 0.774095
+    },
+    {
+      "head": 0,
+      "layer": 16,
+      "score": 0.709172
+    },
+    {
+      "head": 12,
+      "layer": 16,
+      "score": 0.702699
+    },
+    {
+      "head": 2,
+      "layer": 16,
+      "score": 0.700047
+    },
+    {
+      "head": 13,
+      "layer": 13,
+      "score": 0.643147
+    },
+    {
+      "head": 13,
+      "layer": 9,
+      "score": 0.573751
+    },
+    {
+      "head": 8,
+      "layer": 17,
+      "score": 0.565163
+    },
+    {
+      "head": 13,
+      "layer": 15,
+      "score": 0.563949
+    },
+    {
+      "head": 0,
+      "layer": 3,
+      "score": 0.556505
+    },
+    {
+      "head": 12,
+      "layer": 11,
+      "score": 0.550403
+    },
+    {
+      "head": 0,
+      "layer": 13,
+      "score": 0.543944
+    },
+    {
+      "head": 7,
+      "layer": 13,
+      "score": 0.539133
+    },
+    {
+      "head": 5,
+      "layer": 3,
+      "score": 0.512672
+    },
+    {
+      "head": 6,
+      "layer": 13,
+      "score": 0.512217
+    },
+    {
+      "head": 9,
+      "layer": 16,
+      "score": 0.505907
+    },
+    {
+      "head": 6,
+      "layer": 16,
+      "score": 0.499683
+    },
+    {
+      "head": 2,
+      "layer": 2,
+      "score": 0.493627
+    },
+    {
+      "head": 12,
+      "layer": 15,
+      "score": 0.488097
+    },
+    {
+      "head": 1,
+      "layer": 18,
+      "score": 0.483127
+    },
+    {
+      "head": 2,
+      "layer": 13,
+      "score": 0.481902
+    },
+    {
+      "head": 7,
+      "layer": 7,
+      "score": 0.476166
+    },
+    {
+      "head": 8,
+      "layer": 9,
+      "score": 0.470861
+    },
+    {
+      "head": 2,
+      "layer": 19,
+      "score": 0.46723
+    },
+    {
+      "head": 8,
+      "layer": 7,
+      "score": 0.466972
+    },
+    {
+      "head": 6,
+      "layer": 19,
+      "score": 0.466359
+    },
+    {
+      "head": 9,
+      "layer": 11,
+      "score": 0.463152
+    },
+    {
+      "head": 8,
+      "layer": 13,
+      "score": 0.462664
+    },
+    {
+      "head": 6,
+      "layer": 18,
+      "score": 0.438116
+    },
+    {
+      "head": 9,
+      "layer": 15,
+      "score": 0.423999
+    },
+    {
+      "head": 10,
+      "layer": 20,
+      "score": 0.416046
+    },
+    {
+      "head": 12,
+      "layer": 20,
+      "score": 0.414512
+    },
+    {
+      "head": 10,
+      "layer": 11,
+      "score": 0.404778
+    },
+    {
+      "head": 11,
+      "layer": 16,
+      "score": 0.403705
+    },
+    {
+      "head": 7,
+      "layer": 17,
+      "score": 0.398388
+    },
+    {
+      "head": 1,
+      "layer": 21,
+      "score": 0.396826
+    },
+    {
+      "head": 12,
+      "layer": 23,
+      "score": 0.385422
+    },
+    {
+      "head": 11,
+      "layer": 21,
+      "score": 0.384821
+    },
+    {
+      "head": 9,
+      "layer": 13,
+      "score": 0.36583
+    },
+    {
+      "head": 1,
+      "layer": 11,
+      "score": 0.362252
+    },
+    {
+      "head": 4,
+      "layer": 18,
+      "score": 0.357773
+    },
+    {
+      "head": 2,
+      "layer": 23,
+      "score": 0.356089
+    },
+    {
+      "head": 2,
+      "layer": 11,
+      "score": 0.347882
+    },
+    {
+      "head": 8,
+      "layer": 11,
+      "score": 0.344293
+    },
+    {
+      "head": 10,
+      "layer": 13,
+      "score": 0.339155
+    },
+    {
+      "head": 11,
+      "layer": 9,
+      "score": 0.328146
+    },
+    {
+      "head": 6,
+      "layer": 15,
+      "score": 0.323486
+    },
+    {
+      "head": 11,
+      "layer": 13,
+      "score": 0.318516
+    },
+    {
+      "head": 6,
+      "layer": 11,
+      "score": 0.31662
+    },
+    {
+      "head": 10,
+      "layer": 9,
+      "score": 0.316277
+    },
+    {
+      "head": 11,
+      "layer": 15,
+      "score": 0.297889
+    },
+    {
+      "head": 2,
+      "layer": 20,
+      "score": 0.292629
+    },
+    {
+      "head": 13,
+      "layer": 21,
+      "score": 0.29173
+    },
+    {
+      "head": 8,
+      "layer": 5,
+      "score": 0.2844
+    },
+    {
+      "head": 0,
+      "layer": 6,
+      "score": 0.281833
+    },
+    {
+      "head": 13,
+      "layer": 4,
+      "score": 0.281248
+    },
+    {
+      "head": 13,
+      "layer": 14,
+      "score": 0.278223
+    },
+    {
+      "head": 11,
+      "layer": 22,
+      "score": 0.27405
+    },
+    {
+      "head": 13,
+      "layer": 12,
+      "score": 0.26288
+    },
+    {
+      "head": 8,
+      "layer": 21,
+      "score": 0.261221
+    },
+    {
+      "head": 2,
+      "layer": 21,
+      "score": 0.259801
+    },
+    {
+      "head": 10,
+      "layer": 21,
+      "score": 0.255283
+    },
+    {
+      "head": 9,
+      "layer": 18,
+      "score": 0.252068
+    },
+    {
+      "head": 0,
+      "layer": 23,
+      "score": 0.249993
+    },
+    {
+      "head": 2,
+      "layer": 17,
+      "score": 0.246795
+    },
+    {
+      "head": 6,
+      "layer": 20,
+      "score": 0.245539
+    },
+    {
+      "head": 1,
+      "layer": 10,
+      "score": 0.242501
+    },
+    {
+      "head": 12,
+      "layer": 10,
+      "score": 0.24235
+    },
+    {
+      "head": 13,
+      "layer": 16,
+      "score": 0.241441
+    },
+    {
+      "head": 6,
+      "layer": 21,
+      "score": 0.240189
+    },
+    {
+      "head": 8,
+      "layer": 20,
+      "score": 0.227522
+    },
+    {
+      "head": 8,
+      "layer": 23,
+      "score": 0.22733
+    },
+    {
+      "head": 12,
+      "layer": 13,
+      "score": 0.224768
+    },
+    {
+      "head": 1,
+      "layer": 15,
+      "score": 0.219296
+    },
+    {
+      "head": 5,
+      "layer": 22,
+      "score": 0.21851
+    },
+    {
+      "head": 10,
+      "layer": 23,
+      "score": 0.217218
+    },
+    {
+      "head": 13,
+      "layer": 18,
+      "score": 0.215247
+    },
+    {
+      "head": 13,
+      "layer": 7,
+      "score": 0.215217
+    },
+    {
+      "head": 9,
+      "layer": 14,
+      "score": 0.211482
+    },
+    {
+      "head": 13,
+      "layer": 22,
+      "score": 0.206978
+    },
+    {
+      "head": 8,
+      "layer": 15,
+      "score": 0.205872
+    },
+    {
+      "head": 3,
+      "layer": 14,
+      "score": 0.205114
+    },
+    {
+      "head": 3,
+      "layer": 23,
+      "score": 0.202081
+    },
+    {
+      "head": 9,
+      "layer": 22,
+      "score": 0.200155
+    },
+    {
+      "head": 7,
+      "layer": 19,
+      "score": 0.198994
+    },
+    {
+      "head": 7,
+      "layer": 15,
+      "score": 0.195313
+    },
+    {
+      "head": 3,
+      "layer": 21,
+      "score": 0.193026
+    },
+    {
+      "head": 0,
+      "layer": 10,
+      "score": 0.19277
+    },
+    {
+      "head": 4,
+      "layer": 3,
+      "score": 0.185759
+    },
+    {
+      "head": 0,
+      "layer": 11,
+      "score": 0.184048
+    },
+    {
+      "head": 12,
+      "layer": 14,
+      "score": 0.183792
+    },
+    {
+      "head": 5,
+      "layer": 14,
+      "score": 0.18143
+    },
+    {
+      "head": 9,
+      "layer": 10,
+      "score": 0.177145
+    },
+    {
+      "head": 1,
+      "layer": 22,
+      "score": 0.17531
+    },
+    {
+      "head": 2,
+      "layer": 22,
+      "score": 0.170718
+    },
+    {
+      "head": 9,
+      "layer": 23,
+      "score": 0.170487
+    },
+    {
+      "head": 10,
+      "layer": 18,
+      "score": 0.170484
+    },
+    {
+      "head": 3,
+      "layer": 11,
+      "score": 0.169927
+    },
+    {
+      "head": 12,
+      "layer": 9,
+      "score": 0.169553
+    },
+    {
+      "head": 13,
+      "layer": 23,
+      "score": 0.169002
+    },
+    {
+      "head": 7,
+      "layer": 20,
+      "score": 0.168193
+    },
+    {
+      "head": 1,
+      "layer": 16,
+      "score": 0.16779
+    },
+    {
+      "head": 12,
+      "layer": 5,
+      "score": 0.164243
+    },
+    {
+      "head": 3,
+      "layer": 12,
+      "score": 0.163721
+    },
+    {
+      "head": 7,
+      "layer": 23,
+      "score": 0.163402
+    },
+    {
+      "head": 11,
+      "layer": 23,
+      "score": 0.161232
+    },
+    {
+      "head": 9,
+      "layer": 4,
+      "score": 0.15978
+    },
+    {
+      "head": 5,
+      "layer": 18,
+      "score": 0.15647
+    },
+    {
+      "head": 0,
+      "layer": 5,
+      "score": 0.155984
+    },
+    {
+      "head": 13,
+      "layer": 10,
+      "score": 0.151089
+    },
+    {
+      "head": 10,
+      "layer": 22,
+      "score": 0.149886
+    },
+    {
+      "head": 9,
+      "layer": 12,
+      "score": 0.148676
+    },
+    {
+      "head": 11,
+      "layer": 17,
+      "score": 0.146062
+    },
+    {
+      "head": 13,
+      "layer": 6,
+      "score": 0.144441
+    },
+    {
+      "head": 6,
+      "layer": 22,
+      "score": 0.144077
+    },
+    {
+      "head": 4,
+      "layer": 11,
+      "score": 0.143803
+    },
+    {
+      "head": 10,
+      "layer": 19,
+      "score": 0.142976
+    },
+    {
+      "head": 10,
+      "layer": 4,
+      "score": 0.142674
+    },
+    {
+      "head": 0,
+      "layer": 8,
+      "score": 0.137436
+    },
+    {
+      "head": 10,
+      "layer": 10,
+      "score": 0.135704
+    },
+    {
+      "head": 7,
+      "layer": 10,
+      "score": 0.133508
+    },
+    {
+      "head": 10,
+      "layer": 15,
+      "score": 0.132389
+    },
+    {
+      "head": 7,
+      "layer": 6,
+      "score": 0.131586
+    },
+    {
+      "head": 0,
+      "layer": 18,
+      "score": 0.131504
+    },
+    {
+      "head": 9,
+      "layer": 9,
+      "score": 0.127563
+    },
+    {
+      "head": 4,
+      "layer": 21,
+      "score": 0.125227
+    },
+    {
+      "head": 3,
+      "layer": 6,
+      "score": 0.122663
+    },
+    {
+      "head": 8,
+      "layer": 14,
+      "score": 0.119535
+    },
+    {
+      "head": 3,
+      "layer": 4,
+      "score": 0.119116
+    },
+    {
+      "head": 8,
+      "layer": 6,
+      "score": 0.116844
+    },
+    {
+      "head": 3,
+      "layer": 22,
+      "score": 0.115994
+    },
+    {
+      "head": 7,
+      "layer": 12,
+      "score": 0.114994
+    },
+    {
+      "head": 0,
+      "layer": 22,
+      "score": 0.11335
+    },
+    {
+      "head": 9,
+      "layer": 20,
+      "score": 0.112238
+    },
+    {
+      "head": 1,
+      "layer": 20,
+      "score": 0.107299
+    },
+    {
+      "head": 5,
+      "layer": 11,
+      "score": 0.103921
+    },
+    {
+      "head": 11,
+      "layer": 6,
+      "score": 0.103874
+    },
+    {
+      "head": 4,
+      "layer": 22,
+      "score": 0.102556
+    },
+    {
+      "head": 5,
+      "layer": 6,
+      "score": 0.101476
+    },
+    {
+      "head": 3,
+      "layer": 9,
+      "score": 0.101427
+    },
+    {
+      "head": 5,
+      "layer": 21,
+      "score": 0.099795
+    },
+    {
+      "head": 11,
+      "layer": 7,
+      "score": 0.099647
+    },
+    {
+      "head": 7,
+      "layer": 22,
+      "score": 0.099164
+    },
+    {
+      "head": 1,
+      "layer": 12,
+      "score": 0.09676
+    },
+    {
+      "head": 2,
+      "layer": 6,
+      "score": 0.095223
+    },
+    {
+      "head": 1,
+      "layer": 17,
+      "score": 0.094285
+    },
+    {
+      "head": 11,
+      "layer": 12,
+      "score": 0.091237
+    },
+    {
+      "head": 7,
+      "layer": 1,
+      "score": 0.090271
+    },
+    {
+      "head": 11,
+      "layer": 20,
+      "score": 0.090103
+    },
+    {
+      "head": 11,
+      "layer": 5,
+      "score": 0.089912
+    },
+    {
+      "head": 3,
+      "layer": 5,
+      "score": 0.088341
+    },
+    {
+      "head": 6,
+      "layer": 9,
+      "score": 0.08544
+    },
+    {
+      "head": 3,
+      "layer": 3,
+      "score": 0.084217
+    },
+    {
+      "head": 5,
+      "layer": 1,
+      "score": 0.083168
+    },
+    {
+      "head": 4,
+      "layer": 10,
+      "score": 0.082484
+    },
+    {
+      "head": 0,
+      "layer": 17,
+      "score": 0.080642
+    },
+    {
+      "head": 5,
+      "layer": 12,
+      "score": 0.079931
+    },
+    {
+      "head": 2,
+      "layer": 12,
+      "score": 0.079021
+    },
+    {
+      "head": 8,
+      "layer": 10,
+      "score": 0.076962
+    },
+    {
+      "head": 4,
+      "layer": 9,
+      "score": 0.076225
+    },
+    {
+      "head": 2,
+      "layer": 8,
+      "score": 0.074048
+    },
+    {
+      "head": 5,
+      "layer": 20,
+      "score": 0.072049
+    },
+    {
+      "head": 13,
+      "layer": 20,
+      "score": 0.071875
+    },
+    {
+      "head": 12,
+      "layer": 17,
+      "score": 0.07011
+    },
+    {
+      "head": 8,
+      "layer": 22,
+      "score": 0.069356
+    },
+    {
+      "head": 7,
+      "layer": 5,
+      "score": 0.068495
+    },
+    {
+      "head": 9,
+      "layer": 3,
+      "score": 0.066375
+    },
+    {
+      "head": 7,
+      "layer": 14,
+      "score": 0.066235
+    },
+    {
+      "head": 12,
+      "layer": 7,
+      "score": 0.066208
+    },
+    {
+      "head": 4,
+      "layer": 16,
+      "score": 0.063975
+    },
+    {
+      "head": 8,
+      "layer": 3,
+      "score": 0.063155
+    },
+    {
+      "head": 3,
+      "layer": 0,
+      "score": 0.062845
+    },
+    {
+      "head": 5,
+      "layer": 16,
+      "score": 0.062665
+    },
+    {
+      "head": 4,
+      "layer": 2,
+      "score": 0.060667
+    },
+    {
+      "head": 0,
+      "layer": 15,
+      "score": 0.059647
+    },
+    {
+      "head": 13,
+      "layer": 1,
+      "score": 0.058773
+    },
+    {
+      "head": 10,
+      "layer": 12,
+      "score": 0.058609
+    },
+    {
+      "head": 10,
+      "layer": 5,
+      "score": 0.058334
+    },
+    {
+      "head": 4,
+      "layer": 12,
+      "score": 0.058258
+    },
+    {
+      "head": 11,
+      "layer": 10,
+      "score": 0.054961
+    },
+    {
+      "head": 5,
+      "layer": 19,
+      "score": 0.053762
+    },
+    {
+      "head": 12,
+      "layer": 0,
+      "score": 0.0537
+    },
+    {
+      "head": 0,
+      "layer": 21,
+      "score": 0.0509
+    },
+    {
+      "head": 2,
+      "layer": 0,
+      "score": 0.050855
+    },
+    {
+      "head": 5,
+      "layer": 13,
+      "score": 0.050671
+    },
+    {
+      "head": 13,
+      "layer": 2,
+      "score": 0.049179
+    },
+    {
+      "head": 11,
+      "layer": 18,
+      "score": 0.04848
+    },
+    {
+      "head": 7,
+      "layer": 4,
+      "score": 0.047839
+    },
+    {
+      "head": 9,
+      "layer": 8,
+      "score": 0.046819
+    },
+    {
+      "head": 6,
+      "layer": 5,
+      "score": 0.046612
+    },
+    {
+      "head": 5,
+      "layer": 23,
+      "score": 0.044955
+    },
+    {
+      "head": 12,
+      "layer": 21,
+      "score": 0.044771
+    },
+    {
+      "head": 6,
+      "layer": 0,
+      "score": 0.044216
+    },
+    {
+      "head": 8,
+      "layer": 16,
+      "score": 0.041639
+    },
+    {
+      "head": 3,
+      "layer": 1,
+      "score": 0.040698
+    },
+    {
+      "head": 2,
+      "layer": 9,
+      "score": 0.040578
+    },
+    {
+      "head": 7,
+      "layer": 18,
+      "score": 0.040416
+    },
+    {
+      "head": 0,
+      "layer": 14,
+      "score": 0.038882
+    },
+    {
+      "head": 10,
+      "layer": 16,
+      "score": 0.038608
+    },
+    {
+      "head": 5,
+      "layer": 10,
+      "score": 0.038404
+    },
+    {
+      "head": 13,
+      "layer": 5,
+      "score": 0.036685
+    },
+    {
+      "head": 4,
+      "layer": 19,
+      "score": 0.036024
+    },
+    {
+      "head": 6,
+      "layer": 8,
+      "score": 0.03542
+    },
+    {
+      "head": 13,
+      "layer": 3,
+      "score": 0.033881
+    },
+    {
+      "head": 12,
+      "layer": 18,
+      "score": 0.030924
+    },
+    {
+      "head": 11,
+      "layer": 4,
+      "score": 0.03022
+    },
+    {
+      "head": 4,
+      "layer": 0,
+      "score": 0.028235
+    },
+    {
+      "head": 12,
+      "layer": 6,
+      "score": 0.027971
+    },
+    {
+      "head": 4,
+      "layer": 5,
+      "score": 0.027958
+    },
+    {
+      "head": 11,
+      "layer": 14,
+      "score": 0.027857
+    },
+    {
+      "head": 10,
+      "layer": 6,
+      "score": 0.026687
+    },
+    {
+      "head": 5,
+      "layer": 2,
+      "score": 0.026628
+    },
+    {
+      "head": 6,
+      "layer": 23,
+      "score": 0.02623
+    },
+    {
+      "head": 5,
+      "layer": 0,
+      "score": 0.025553
+    },
+    {
+      "head": 2,
+      "layer": 4,
+      "score": 0.022617
+    },
+    {
+      "head": 1,
+      "layer": 9,
+      "score": 0.021868
+    },
+    {
+      "head": 11,
+      "layer": 1,
+      "score": 0.021159
+    },
+    {
+      "head": 6,
+      "layer": 12,
+      "score": 0.018863
+    },
+    {
+      "head": 2,
+      "layer": 5,
+      "score": 0.017212
+    },
+    {
+      "head": 8,
+      "layer": 18,
+      "score": 0.014087
+    },
+    {
+      "head": 10,
+      "layer": 1,
+      "score": 0.013341
+    },
+    {
+      "head": 3,
+      "layer": 13,
+      "score": 0.013183
+    },
+    {
+      "head": 12,
+      "layer": 3,
+      "score": 0.012754
+    },
+    {
+      "head": 5,
+      "layer": 15,
+      "score": 0.012213
+    },
+    {
+      "head": 12,
+      "layer": 19,
+      "score": 0.012205
+    },
+    {
+      "head": 4,
+      "layer": 17,
+      "score": 0.011866
+    },
+    {
+      "head": 2,
+      "layer": 7,
+      "score": 0.011827
+    },
+    {
+      "head": 3,
+      "layer": 17,
+      "score": 0.011452
+    },
+    {
+      "head": 4,
+      "layer": 1,
+      "score": 0.010973
+    },
+    {
+      "head": 10,
+      "layer": 8,
+      "score": 0.010586
+    },
+    {
+      "head": 5,
+      "layer": 8,
+      "score": 0.010554
+    },
+    {
+      "head": 2,
+      "layer": 14,
+      "score": 0.009504
+    },
+    {
+      "head": 5,
+      "layer": 5,
+      "score": 0.009489
+    },
+    {
+      "head": 12,
+      "layer": 22,
+      "score": 0.009238
+    },
+    {
+      "head": 4,
+      "layer": 13,
+      "score": 0.008816
+    },
+    {
+      "head": 1,
+      "layer": 7,
+      "score": 0.008389
+    },
+    {
+      "head": 12,
+      "layer": 1,
+      "score": 0.008279
+    },
+    {
+      "head": 1,
+      "layer": 8,
+      "score": 0.008264
+    },
+    {
+      "head": 1,
+      "layer": 1,
+      "score": 0.007905
+    },
+    {
+      "head": 3,
+      "layer": 20,
+      "score": 0.007818
+    },
+    {
+      "head": 10,
+      "layer": 7,
+      "score": 0.007756
+    },
+    {
+      "head": 12,
+      "layer": 4,
+      "score": 0.007464
+    },
+    {
+      "head": 11,
+      "layer": 11,
+      "score": 0.007422
+    },
+    {
+      "head": 10,
+      "layer": 0,
+      "score": 0.007276
+    },
+    {
+      "head": 9,
+      "layer": 5,
+      "score": 0.006732
+    },
+    {
+      "head": 10,
+      "layer": 14,
+      "score": 0.00666
+    },
+    {
+      "head": 2,
+      "layer": 1,
+      "score": 0.00664
+    },
+    {
+      "head": 9,
+      "layer": 6,
+      "score": 0.006536
+    },
+    {
+      "head": 6,
+      "layer": 3,
+      "score": 0.006409
+    },
+    {
+      "head": 3,
+      "layer": 2,
+      "score": 0.006382
+    },
+    {
+      "head": 1,
+      "layer": 6,
+      "score": 0.006357
+    },
+    {
+      "head": 11,
+      "layer": 3,
+      "score": 0.006295
+    },
+    {
+      "head": 9,
+      "layer": 19,
+      "score": 0.005764
+    },
+    {
+      "head": 1,
+      "layer": 19,
+      "score": 0.005272
+    },
+    {
+      "head": 4,
+      "layer": 15,
+      "score": 0.005185
+    },
+    {
+      "head": 4,
+      "layer": 23,
+      "score": 0.005167
+    },
+    {
+      "head": 0,
+      "layer": 19,
+      "score": 0.005142
+    },
+    {
+      "head": 5,
+      "layer": 9,
+      "score": 0.005061
+    },
+    {
+      "head": 0,
+      "layer": 0,
+      "score": 0.004788
+    },
+    {
+      "head": 5,
+      "layer": 17,
+      "score": 0.004722
+    },
+    {
+      "head": 1,
+      "layer": 4,
+      "score": 0.004634
+    },
+    {
+      "head": 0,
+      "layer": 1,
+      "score": 0.004453
+    },
+    {
+      "head": 3,
+      "layer": 10,
+      "score": 0.004335
+    },
+    {
+      "head": 8,
+      "layer": 12,
+      "score": 0.004131
+    },
+    {
+      "head": 6,
+      "layer": 1,
+      "score": 0.004109
+    },
+    {
+      "head": 6,
+      "layer": 6,
+      "score": 0.004088
+    },
+    {
+      "head": 6,
+      "layer": 7,
+      "score": 0.00379
+    },
+    {
+      "head": 1,
+      "layer": 14,
+      "score": 0.003606
+    },
+    {
+      "head": 0,
+      "layer": 20,
+      "score": 0.003565
+    },
+    {
+      "head": 12,
+      "layer": 12,
+      "score": 0.003461
+    },
+    {
+      "head": 8,
+      "layer": 19,
+      "score": 0.003332
+    },
+    {
+      "head": 3,
+      "layer": 19,
+      "score": 0.003305
+    },
+    {
+      "head": 7,
+      "layer": 3,
+      "score": 0.003212
+    },
+    {
+      "head": 6,
+      "layer": 10,
+      "score": 0.003188
+    },
+    {
+      "head": 13,
+      "layer": 8,
+      "score": 0.003125
+    },
+    {
+      "head": 8,
+      "layer": 4,
+      "score": 0.003103
+    },
+    {
+      "head": 4,
+      "layer": 7,
+      "score": 0.003088
+    },
+    {
+      "head": 8,
+      "layer": 2,
+      "score": 0.003059
+    },
+    {
+      "head": 13,
+      "layer": 0,
+      "score": 0.002887
+    },
+    {
+      "head": 10,
+      "layer": 3,
+      "score": 0.002869
+    },
+    {
+      "head": 9,
+      "layer": 21,
+      "score": 0.002852
+    },
+    {
+      "head": 12,
+      "layer": 8,
+      "score": 0.002784
+    },
+    {
+      "head": 11,
+      "layer": 0,
+      "score": 0.002759
+    },
+    {
+      "head": 13,
+      "layer": 17,
+      "score": 0.002664
+    },
+    {
+      "head": 0,
+      "layer": 2,
+      "score": 0.002633
+    },
+    {
+      "head": 9,
+      "layer": 0,
+      "score": 0.002564
+    },
+    {
+      "head": 8,
+      "layer": 8,
+      "score": 0.002477
+    },
+    {
+      "head": 8,
+      "layer": 1,
+      "score": 0.002447
+    },
+    {
+      "head": 4,
+      "layer": 20,
+      "score": 0.002418
+    },
+    {
+      "head": 4,
+      "layer": 14,
+      "score": 0.002374
+    },
+    {
+      "head": 10,
+      "layer": 17,
+      "score": 0.002235
+    },
+    {
+      "head": 5,
+      "layer": 7,
+      "score": 0.002231
+    },
+    {
+      "head": 7,
+      "layer": 2,
+      "score": 0.002108
+    },
+    {
+      "head": 0,
+      "layer": 7,
+      "score": 0.002046
+    },
+    {
+      "head": 1,
+      "layer": 2,
+      "score": 0.002006
+    },
+    {
+      "head": 4,
+      "layer": 6,
+      "score": 0.001823
+    },
+    {
+      "head": 0,
+      "layer": 12,
+      "score": 0.00176
+    },
+    {
+      "head": 11,
+      "layer": 2,
+      "score": 0.001739
+    },
+    {
+      "head": 5,
+      "layer": 4,
+      "score": 0.001728
+    },
+    {
+      "head": 0,
+      "layer": 9,
+      "score": 0.001719
+    },
+    {
+      "head": 6,
+      "layer": 2,
+      "score": 0.001669
+    },
+    {
+      "head": 9,
+      "layer": 7,
+      "score": 0.001663
+    },
+    {
+      "head": 10,
+      "layer": 2,
+      "score": 0.001605
+    },
+    {
+      "head": 11,
+      "layer": 8,
+      "score": 0.00157
+    },
+    {
+      "head": 6,
+      "layer": 4,
+      "score": 0.001492
+    },
+    {
+      "head": 11,
+      "layer": 19,
+      "score": 0.001492
+    },
+    {
+      "head": 6,
+      "layer": 14,
+      "score": 0.001458
+    },
+    {
+      "head": 8,
+      "layer": 0,
+      "score": 0.001456
+    },
+    {
+      "head": 2,
+      "layer": 18,
+      "score": 0.001444
+    },
+    {
+      "head": 12,
+      "layer": 2,
+      "score": 0.00144
+    },
+    {
+      "head": 3,
+      "layer": 15,
+      "score": 0.001365
+    },
+    {
+      "head": 9,
+      "layer": 2,
+      "score": 0.001337
+    },
+    {
+      "head": 9,
+      "layer": 1,
+      "score": 0.00131
+    },
+    {
+      "head": 3,
+      "layer": 18,
+      "score": 0.001259
+    },
+    {
+      "head": 1,
+      "layer": 13,
+      "score": 0.001236
+    },
+    {
+      "head": 6,
+      "layer": 17,
+      "score": 0.001211
+    },
+    {
+      "head": 2,
+      "layer": 10,
+      "score": 0.001181
+    },
+    {
+      "head": 2,
+      "layer": 15,
+      "score": 0.001001
+    },
+    {
+      "head": 0,
+      "layer": 4,
+      "score": 0.000942
+    },
+    {
+      "head": 7,
+      "layer": 21,
+      "score": 0.000927
+    },
+    {
+      "head": 1,
+      "layer": 3,
+      "score": 0.000917
+    },
+    {
+      "head": 1,
+      "layer": 5,
+      "score": 0.000722
+    },
+    {
+      "head": 9,
+      "layer": 17,
+      "score": 0.00067
+    },
+    {
+      "head": 13,
+      "layer": 19,
+      "score": 0.000619
+    },
+    {
+      "head": 4,
+      "layer": 4,
+      "score": 0.000606
+    },
+    {
+      "head": 2,
+      "layer": 3,
+      "score": 0.000478
+    },
+    {
+      "head": 4,
+      "layer": 8,
+      "score": 0.000444
+    },
+    {
+      "head": 3,
+      "layer": 7,
+      "score": 0.000416
+    },
+    {
+      "head": 1,
+      "layer": 23,
+      "score": 0.000339
+    },
+    {
+      "head": 7,
+      "layer": 0,
+      "score": 0.000163
+    },
+    {
+      "head": 1,
+      "layer": 0,
+      "score": 0.000159
+    },
+    {
+      "head": 7,
+      "layer": 8,
+      "score": 0.000136
+    },
+    {
+      "head": 7,
+      "layer": 9,
+      "score": 2.7e-05
+    },
+    {
+      "head": 7,
+      "layer": 11,
+      "score": 1.6e-05
+    },
+    {
+      "head": 13,
+      "layer": 11,
+      "score": 7e-06
+    },
+    {
+      "head": 3,
+      "layer": 8,
+      "score": 1e-06
+    }
+  ],
+  "ranking_ids": [
+    "8cc/8cc/gcc-O0/101fc9",
+    "8cc/8cc/gcc-O0/102036",
+    "aocla/aocla/clang-O0/101350",
+    "aocla/aocla/clang-O0/102d30",
+    "aocla/aocla/clang-O2/102fc0",
+    "aocla/aocla/gcc-O2/102c10",
+    "aocla/aocla/gcc-O2/103f90",
+    "clhash/clhash/clang-O0/101b30",
+    "clhash/clhash/gcc-O0/101ba1",
+    "clhash/clhash/gcc-O0/101ff2",
+    "clhash/clhash/gcc-O2/101280",
+    "clhash/clhash/gcc-O2/1013a0",
+    "clhash/clhash/gcc-O2/1014b0",
+    "clox/clox/clang-O0/101df0",
+    "clox/clox/clang-O0/103cc0",
+    "clox/clox/gcc-O0/104357",
+    "clox/clox/gcc-O2/103c40",
+    "cwalk/cwalk/clang-O0/1012c0",
+    "cwalk/cwalk/clang-O2/101410",
+    "cwalk/cwalk/clang-O2/1036c0",
+    "genann/genann/clang-O0/101a30",
+    "genann/genann/clang-O2/101870",
+    "hoedown/hoedown/clang-O0/102ee0",
+    "hoedown/hoedown/clang-O0/1030a0",
+    "hoedown/hoedown/clang-O0/103230",
+    "hoedown/hoedown/clang-O0/10f0e0",
+    "hoedown/hoedown/clang-O0/10f220",
+    "hoedown/hoedown/clang-O2/102dc0",
+    "hoedown/hoedown/clang-O2/10cd10",
+    "hoedown/hoedown/clang-O2/10d140",
+    "hoedown/hoedown/gcc-O0/10335e",
+    "hoedown/hoedown/gcc-O0/10b645",
+    "hoedown/hoedown/gcc-O0/10baba",
+    "hoedown/hoedown/gcc-O0/10f24a",
+    "hoedown/hoedown/gcc-O0/10f2d6",
+    "hoedown/hoedown/gcc-O2/103780",
+    "hoedown/hoedown/gcc-O2/103880",
+    "hoedown/hoedown/gcc-O2/1038f0",
+    "hoedown/hoedown/gcc-O2/103b90",
+    "hoedown/hoedown/gcc-O2/1098a0",
+    "hoedown/hoedown/gcc-O2/10d860",
+    "kuba-zip/kuba_zip/clang-O0/104220",
+    "kuba-zip/kuba_zip/clang-O0/1089e0",
+    "kuba-zip/kuba_zip/clang-O0/1167a0",
+    "kuba-zip/kuba_zip/clang-O2/105f10",
+    "kuba-zip/kuba_zip/gcc-O0/109c41",
+    "kuba-zip/kuba_zip/gcc-O0/12670a",
+    "kuba-zip/kuba_zip/gcc-O2/103560",
+    "kuba-zip/kuba_zip/gcc-O2/115410",
+    "libforth/libforth/clang-O0/1028d0",
+    "libforth/libforth/clang-O0/1029f0",
+    "libforth/libforth/clang-O0/104ba0",
+    "libforth/libforth/clang-O0/104d10",
+    "libforth/libforth/clang-O0/104ea0",
+    "libforth/libforth/clang-O0/105000",
+    "libforth/libforth/clang-O0/105f70",
+    "libforth/libforth/clang-O0/106190",
+    "libforth/libforth/clang-O0/1062c0",
+    "libforth/libforth/clang-O0/106800",
+    "libforth/libforth/clang-O0/107860",
+    "libforth/libforth/clang-O0/1079c0",
+    "libforth/libforth/clang-O0/109a50",
+    "libforth/libforth/clang-O0/109ec0",
+    "libforth/libforth/clang-O0/10a270",
+    "libforth/libforth/clang-O2/1026c0",
+    "libforth/libforth/clang-O2/102810",
+    "libforth/libforth/clang-O2/104a40",
+    "libforth/libforth/clang-O2/104a70",
+    "libforth/libforth/clang-O2/104ff0",
+    "libforth/libforth/clang-O2/105310",
+    "libforth/libforth/clang-O2/1055d0",
+    "libforth/libforth/clang-O2/1056f0",
+    "libforth/libforth/clang-O2/105a90",
+    "libforth/libforth/clang-O2/1093b0",
+    "libforth/libforth/gcc-O0/102996",
+    "libforth/libforth/gcc-O0/103781",
+    "libforth/libforth/gcc-O0/103816",
+    "libforth/libforth/gcc-O0/10394b",
+    "libforth/libforth/gcc-O0/1039b1",
+    "libforth/libforth/gcc-O0/103c2e",
+    "libforth/libforth/gcc-O0/103c80",
+    "libforth/libforth/gcc-O0/103cce",
+    "libforth/libforth/gcc-O0/103d1e",
+    "libforth/libforth/gcc-O0/103dff",
+    "libforth/libforth/gcc-O0/104568",
+    "libforth/libforth/gcc-O0/104bda",
+    "libforth/libforth/gcc-O0/105089",
+    "libforth/libforth/gcc-O0/107d6b",
+    "libforth/libforth/gcc-O0/107d8f",
+    "libforth/libforth/gcc-O0/108dcd",
+    "libforth/libforth/gcc-O0/109212",
+    "libforth/libforth/gcc-O2/103a10",
+    "libforth/libforth/gcc-O2/1042b0",
+    "libforth/libforth/gcc-O2/104840",
+    "libforth/libforth/gcc-O2/104930",
+    "libforth/libforth/gcc-O2/104a20",
+    "libforth/libforth/gcc-O2/104cd0",
+    "libforth/libforth/gcc-O2/106490",
+    "libfvad/libfvad/clang-O0/103e80",
+    "libfvad/libfvad/clang-O2/103cc0",
+    "libfvad/libfvad/gcc-O0/1012ef",
+    "libfvad/libfvad/gcc-O0/1042cf",
+    "libfvad/libfvad/gcc-O2/1031b0",
+    "littlefs/littlefs/clang-O0/106610",
+    "littlefs/littlefs/clang-O0/109830",
+    "littlefs/littlefs/clang-O0/10a5b0",
+    "littlefs/littlefs/clang-O0/10be20",
+    "littlefs/littlefs/clang-O2/103f80",
+    "littlefs/littlefs/clang-O2/1077e0",
+    "littlefs/littlefs/gcc-O0/101a60",
+    "littlefs/littlefs/gcc-O0/101bf2",
+    "littlefs/littlefs/gcc-O0/1031d9",
+    "littlefs/littlefs/gcc-O0/10624b",
+    "littlefs/littlefs/gcc-O0/106b7b",
+    "littlefs/littlefs/gcc-O0/109be0",
+    "littlefs/littlefs/gcc-O0/109f2a",
+    "littlefs/littlefs/gcc-O0/10cf18",
+    "littlefs/littlefs/gcc-O0/10dcae",
+    "littlefs/littlefs/gcc-O2/101ae0",
+    "littlefs/littlefs/gcc-O2/102c60",
+    "littlefs/littlefs/gcc-O2/102f80",
+    "littlefs/littlefs/gcc-O2/1059c0",
+    "lz4/lz4/clang-O0/1af150",
+    "lz4/lz4/gcc-O0/1677f9",
+    "mimalloc/mimalloc/clang-O0/103950",
+    "mimalloc/mimalloc/clang-O0/105cd0",
+    "mimalloc/mimalloc/clang-O0/106050",
+    "mimalloc/mimalloc/clang-O0/106330",
+    "mimalloc/mimalloc/clang-O0/1076f0",
+    "mimalloc/mimalloc/clang-O0/1087f0",
+    "mimalloc/mimalloc/clang-O0/108920",
+    "mimalloc/mimalloc/clang-O0/108c50",
+    "mimalloc/mimalloc/clang-O0/10b070",
+    "mimalloc/mimalloc/clang-O0/10bcf0",
+    "mimalloc/mimalloc/clang-O0/10c930",
+    "mimalloc/mimalloc/clang-O0/10ca80",
+    "mimalloc/mimalloc/clang-O0/10ce70",
+    "mimalloc/mimalloc/clang-O0/10d160",
+    "mimalloc/mimalloc/clang-O0/10d2e0",
+    "mimalloc/mimalloc/clang-O0/10d470",
+    "mimalloc/mimalloc/clang-O0/10d4d0",
+    "mimalloc/mimalloc/clang-O0/10f5e0",
+    "mimalloc/mimalloc/clang-O0/110340",
+    "mimalloc/mimalloc/clang-O0/110ac0",
+    "mimalloc/mimalloc/clang-O0/1111b0",
+    "mimalloc/mimalloc/clang-O0/1116e0",
+    "mimalloc/mimalloc/clang-O0/111850",
+    "mimalloc/mimalloc/clang-O0/112b00",
+    "mimalloc/mimalloc/clang-O0/1140c0",
+    "mimalloc/mimalloc/clang-O0/1145b0",
+    "mimalloc/mimalloc/clang-O0/114ee0",
+    "mimalloc/mimalloc/clang-O0/115000",
+    "mimalloc/mimalloc/clang-O0/115260",
+    "mimalloc/mimalloc/clang-O0/1154b0",
+    "mimalloc/mimalloc/clang-O0/115fc0",
+    "mimalloc/mimalloc/clang-O0/1163f0",
+    "mimalloc/mimalloc/clang-O0/116d90",
+    "mimalloc/mimalloc/clang-O0/116ea0",
+    "mimalloc/mimalloc/clang-O0/117250",
+    "mimalloc/mimalloc/clang-O0/117370",
+    "mimalloc/mimalloc/clang-O0/118410",
+    "mimalloc/mimalloc/clang-O0/119540",
+    "mimalloc/mimalloc/clang-O0/119d90",
+    "mimalloc/mimalloc/clang-O0/11a6d0",
+    "mimalloc/mimalloc/clang-O0/11ad80",
+    "mimalloc/mimalloc/clang-O0/11b860",
+    "mimalloc/mimalloc/clang-O0/11d990",
+    "mimalloc/mimalloc/clang-O0/11dc80",
+    "mimalloc/mimalloc/clang-O0/11e890",
+    "mimalloc/mimalloc/clang-O0/11ebb0",
+    "mimalloc/mimalloc/clang-O0/11f500",
+    "mimalloc/mimalloc/clang-O0/120840",
+    "mimalloc/mimalloc/clang-O0/1212f0",
+    "mimalloc/mimalloc/clang-O0/121960",
+    "mimalloc/mimalloc/clang-O0/1222c0",
+    "mimalloc/mimalloc/clang-O0/129d50",
+    "mimalloc/mimalloc/clang-O0/137fc0",
+    "mimalloc/mimalloc/clang-O0/13c590",
+    "mimalloc/mimalloc/clang-O0/1465d0",
+    "mimalloc/mimalloc/clang-O0/146a50",
+    "mimalloc/mimalloc/clang-O0/146c20",
+    "mimalloc/mimalloc/clang-O0/146e50",
+    "mimalloc/mimalloc/clang-O0/1474a0",
+    "mimalloc/mimalloc/clang-O0/147770",
+    "mimalloc/mimalloc/clang-O0/149100",
+    "mimalloc/mimalloc/clang-O0/149b30",
+    "mimalloc/mimalloc/clang-O0/14a250",
+    "mimalloc/mimalloc/clang-O0/14a9e0",
+    "mimalloc/mimalloc/clang-O0/14c0f0",
+    "mimalloc/mimalloc/clang-O0/14c2a0",
+    "mimalloc/mimalloc/clang-O0/14d020",
+    "mimalloc/mimalloc/clang-O0/14dd80",
+    "mimalloc/mimalloc/clang-O0/14e180",
+    "mimalloc/mimalloc/clang-O0/150580",
+    "mimalloc/mimalloc/clang-O0/150e80",
+    "mimalloc/mimalloc/clang-O0/151180",
+    "mimalloc/mimalloc/clang-O0/151eb0",
+    "mimalloc/mimalloc/clang-O0/152d40",
+    "mimalloc/mimalloc/clang-O0/159210",
+    "mimalloc/mimalloc/clang-O0/15a600",
+    "mimalloc/mimalloc/clang-O0/15a920",
+    "mimalloc/mimalloc/clang-O0/15aec0",
+    "mimalloc/mimalloc/clang-O0/15bda0",
+    "mimalloc/mimalloc/clang-O0/15c890",
+    "mimalloc/mimalloc/clang-O0/15ca50",
+    "mimalloc/mimalloc/clang-O0/15d600",
+    "mimalloc/mimalloc/clang-O0/15eaa0",
+    "mimalloc/mimalloc/clang-O0/15f470",
+    "mimalloc/mimalloc/clang-O0/15f840",
+    "mimalloc/mimalloc/clang-O0/15fd70",
+    "mimalloc/mimalloc/clang-O0/160610",
+    "mimalloc/mimalloc/clang-O0/1608a0",
+    "mimalloc/mimalloc/clang-O0/162a40",
+    "mimalloc/mimalloc/clang-O0/162b90",
+    "mimalloc/mimalloc/clang-O0/1634d0",
+    "mimalloc/mimalloc/clang-O0/1636e0",
+    "mimalloc/mimalloc/clang-O0/163900",
+    "mimalloc/mimalloc/clang-O0/164670",
+    "mimalloc/mimalloc/clang-O0/164750",
+    "mimalloc/mimalloc/clang-O0/169820",
+    "mimalloc/mimalloc/clang-O2/105280",
+    "mimalloc/mimalloc/clang-O2/106040",
+    "mimalloc/mimalloc/clang-O2/106220",
+    "mimalloc/mimalloc/clang-O2/106350",
+    "mimalloc/mimalloc/clang-O2/107280",
+    "mimalloc/mimalloc/clang-O2/107a10",
+    "mimalloc/mimalloc/clang-O2/1088f0",
+    "mimalloc/mimalloc/clang-O2/10a610",
+    "mimalloc/mimalloc/clang-O2/10dcb0",
+    "mimalloc/mimalloc/clang-O2/10e390",
+    "mimalloc/mimalloc/clang-O2/10fe10",
+    "mimalloc/mimalloc/clang-O2/112d10",
+    "mimalloc/mimalloc/clang-O2/116620",
+    "mimalloc/mimalloc/clang-O2/1170a0",
+    "mimalloc/mimalloc/clang-O2/118280",
+    "mimalloc/mimalloc/clang-O2/118350",
+    "mimalloc/mimalloc/clang-O2/1189b0",
+    "mimalloc/mimalloc/clang-O2/11a410",
+    "mimalloc/mimalloc/clang-O2/11b160",
+    "mimalloc/mimalloc/clang-O2/11b270",
+    "mimalloc/mimalloc/clang-O2/11b4c0",
+    "mimalloc/mimalloc/clang-O2/11b660",
+    "mimalloc/mimalloc/clang-O2/11be40",
+    "mimalloc/mimalloc/clang-O2/11c080",
+    "mimalloc/mimalloc/clang-O2/11cd40",
+    "mimalloc/mimalloc/clang-O2/11d9b0",
+    "mimalloc/mimalloc/clang-O2/11e0b0",
+    "mimalloc/mimalloc/clang-O2/11e570",
+    "mimalloc/mimalloc/clang-O2/120040",
+    "mimalloc/mimalloc/clang-O2/1203b0",
+    "mimalloc/mimalloc/clang-O2/120690",
+    "mimalloc/mimalloc/clang-O2/120970",
+    "mimalloc/mimalloc/clang-O2/121500",
+    "mimalloc/mimalloc/clang-O2/121fd0",
+    "mimalloc/mimalloc/clang-O2/123460",
+    "mimalloc/mimalloc/clang-O2/1234f0",
+    "mimalloc/mimalloc/clang-O2/1236c0",
+    "mimalloc/mimalloc/clang-O2/12a660",
+    "mimalloc/mimalloc/clang-O2/1301c0",
+    "mimalloc/mimalloc/clang-O2/130850",
+    "mimalloc/mimalloc/clang-O2/137940",
+    "mimalloc/mimalloc/clang-O2/137b60",
+    "mimalloc/mimalloc/clang-O2/137fd0",
+    "mimalloc/mimalloc/clang-O2/1386e0",
+    "mimalloc/mimalloc/clang-O2/138870",
+    "mimalloc/mimalloc/clang-O2/139010",
+    "mimalloc/mimalloc/clang-O2/139100",
+    "mimalloc/mimalloc/clang-O2/139c40",
+    "mimalloc/mimalloc/clang-O2/13b240",
+    "mimalloc/mimalloc/clang-O2/13b6b0",
+    "mimalloc/mimalloc/clang-O2/13cd40",
+    "mimalloc/mimalloc/clang-O2/13db00",
+    "mimalloc/mimalloc/clang-O2/13e030",
+    "mimalloc/mimalloc/clang-O2/13e6c0",
+    "mimalloc/mimalloc/clang-O2/13ed10",
+    "mimalloc/mimalloc/clang-O2/141420",
+    "mimalloc/mimalloc/clang-O2/144540",
+    "mimalloc/mimalloc/clang-O2/146820",
+    "mimalloc/mimalloc/clang-O2/14a380",
+    "mimalloc/mimalloc/clang-O2/14bde0",
+    "mimalloc/mimalloc/clang-O2/14bef0",
+    "mimalloc/mimalloc/clang-O2/150c00",
+    "mimalloc/mimalloc/gcc-O0/103edf",
+    "mimalloc/mimalloc/gcc-O0/104427",
+    "mimalloc/mimalloc/gcc-O0/1044ae",
+    "mimalloc/mimalloc/gcc-O0/104df8",
+    "mimalloc/mimalloc/gcc-O0/10505d",
+    "mimalloc/mimalloc/gcc-O0/1053b6",
+    "mimalloc/mimalloc/gcc-O0/1054c3",
+    "mimalloc/mimalloc/gcc-O0/105802",
+    "mimalloc/mimalloc/gcc-O0/106b04",
+    "mimalloc/mimalloc/gcc-O0/107a3c",
+    "mimalloc/mimalloc/gcc-O0/108050",
+    "mimalloc/mimalloc/gcc-O0/108732",
+    "mimalloc/mimalloc/gcc-O0/10aac5",
+    "mimalloc/mimalloc/gcc-O0/10defc",
+    "mimalloc/mimalloc/gcc-O0/10e250",
+    "mimalloc/mimalloc/gcc-O0/10f541",
+    "mimalloc/mimalloc/gcc-O0/10f9db",
+    "mimalloc/mimalloc/gcc-O0/110f47",
+    "mimalloc/mimalloc/gcc-O0/112325",
+    "mimalloc/mimalloc/gcc-O0/1123d5",
+    "mimalloc/mimalloc/gcc-O0/112665",
+    "mimalloc/mimalloc/gcc-O0/1130f9",
+    "mimalloc/mimalloc/gcc-O0/117386",
+    "mimalloc/mimalloc/gcc-O0/117d0c",
+    "mimalloc/mimalloc/gcc-O0/117f61",
+    "mimalloc/mimalloc/gcc-O0/1182a9",
+    "mimalloc/mimalloc/gcc-O0/118677",
+    "mimalloc/mimalloc/gcc-O0/11885c",
+    "mimalloc/mimalloc/gcc-O0/1189dc",
+    "mimalloc/mimalloc/gcc-O0/1194bd",
+    "mimalloc/mimalloc/gcc-O0/11b86d",
+    "mimalloc/mimalloc/gcc-O0/11bec2",
+    "mimalloc/mimalloc/gcc-O0/11c149",
+    "mimalloc/mimalloc/gcc-O0/11d04b",
+    "mimalloc/mimalloc/gcc-O0/11d36b",
+    "mimalloc/mimalloc/gcc-O0/11e5ca",
+    "mimalloc/mimalloc/gcc-O0/11e6ba",
+    "mimalloc/mimalloc/gcc-O0/11e845",
+    "mimalloc/mimalloc/gcc-O0/11f75a",
+    "mimalloc/mimalloc/gcc-O0/1207c3",
+    "mimalloc/mimalloc/gcc-O0/120d35",
+    "mimalloc/mimalloc/gcc-O0/1210e4",
+    "mimalloc/mimalloc/gcc-O0/1220d1",
+    "mimalloc/mimalloc/gcc-O0/1246cf",
+    "mimalloc/mimalloc/gcc-O0/12588f",
+    "mimalloc/mimalloc/gcc-O0/1259a7",
+    "mimalloc/mimalloc/gcc-O0/1266d9",
+    "mimalloc/mimalloc/gcc-O0/1267fa",
+    "mimalloc/mimalloc/gcc-O0/12694d",
+    "mimalloc/mimalloc/gcc-O0/126d20",
+    "mimalloc/mimalloc/gcc-O0/127428",
+    "mimalloc/mimalloc/gcc-O0/127d1c",
+    "mimalloc/mimalloc/gcc-O0/12839a",
+    "mimalloc/mimalloc/gcc-O0/1289b5",
+    "mimalloc/mimalloc/gcc-O0/128f2d",
+    "mimalloc/mimalloc/gcc-O0/129301",
+    "mimalloc/mimalloc/gcc-O0/129d21",
+    "mimalloc/mimalloc/gcc-O0/12a86b",
+    "mimalloc/mimalloc/gcc-O0/12ba4b",
+    "mimalloc/mimalloc/gcc-O0/12bab7",
+    "mimalloc/mimalloc/gcc-O0/12bb26",
+    "mimalloc/mimalloc/gcc-O0/12ce80",
+    "mimalloc/mimalloc/gcc-O0/12d4ae",
+    "mimalloc/mimalloc/gcc-O0/12fb4b",
+    "mimalloc/mimalloc/gcc-O0/132ec0",
+    "mimalloc/mimalloc/gcc-O0/136d5e",
+    "mimalloc/mimalloc/gcc-O0/146f1a",
+    "mimalloc/mimalloc/gcc-O0/14ebae",
+    "mimalloc/mimalloc/gcc-O0/154ec0",
+    "mimalloc/mimalloc/gcc-O0/15f89d",
+    "mimalloc/mimalloc/gcc-O0/15ff54",
+    "mimalloc/mimalloc/gcc-O0/1607de",
+    "mimalloc/mimalloc/gcc-O0/160bf1",
+    "mimalloc/mimalloc/gcc-O0/160d54",
+    "mimalloc/mimalloc/gcc-O0/160e68",
+    "mimalloc/mimalloc/gcc-O0/1612ef",
+    "mimalloc/mimalloc/gcc-O0/162cdd",
+    "mimalloc/mimalloc/gcc-O0/163c49",
+    "mimalloc/mimalloc/gcc-O0/163d34",
+    "mimalloc/mimalloc/gcc-O0/1641ec",
+    "mimalloc/mimalloc/gcc-O0/164328",
+    "mimalloc/mimalloc/gcc-O0/16461b",
+    "mimalloc/mimalloc/gcc-O0/165ecd",
+    "mimalloc/mimalloc/gcc-O0/166858",
+    "mimalloc/mimalloc/gcc-O0/1677c1",
+    "mimalloc/mimalloc/gcc-O0/168314",
+    "mimalloc/mimalloc/gcc-O0/1688ea",
+    "mimalloc/mimalloc/gcc-O0/168a31",
+    "mimalloc/mimalloc/gcc-O0/168b80",
+    "mimalloc/mimalloc/gcc-O0/16ae98",
+    "mimalloc/mimalloc/gcc-O0/16bd9f",
+    "mimalloc/mimalloc/gcc-O0/16c1bb",
+    "mimalloc/mimalloc/gcc-O0/16cbdb",
+    "mimalloc/mimalloc/gcc-O0/16cf61",
+    "mimalloc/mimalloc/gcc-O0/16e026",
+    "mimalloc/mimalloc/gcc-O0/16ee46",
+    "mimalloc/mimalloc/gcc-O0/17024f",
+    "mimalloc/mimalloc/gcc-O2/10390d",
+    "mimalloc/mimalloc/gcc-O2/10398c",
+    "mimalloc/mimalloc/gcc-O2/103e16",
+    "mimalloc/mimalloc/gcc-O2/103e38",
+    "mimalloc/mimalloc/gcc-O2/103e7c",
+    "mimalloc/mimalloc/gcc-O2/104409",
+    "mimalloc/mimalloc/gcc-O2/10460f",
+    "mimalloc/mimalloc/gcc-O2/117dd0",
+    "mimalloc/mimalloc/gcc-O2/118880",
+    "mimalloc/mimalloc/gcc-O2/118b30",
+    "mimalloc/mimalloc/gcc-O2/118d40",
+    "mimalloc/mimalloc/gcc-O2/1190e0",
+    "mimalloc/mimalloc/gcc-O2/119660",
+    "mimalloc/mimalloc/gcc-O2/119720",
+    "mimalloc/mimalloc/gcc-O2/119a10",
+    "mimalloc/mimalloc/gcc-O2/11a440",
+    "mimalloc/mimalloc/gcc-O2/11b940",
+    "mimalloc/mimalloc/gcc-O2/11cfe0",
+    "mimalloc/mimalloc/gcc-O2/11d670",
+    "mimalloc/mimalloc/gcc-O2/11e1f0",
+    "mimalloc/mimalloc/gcc-O2/11ef00",
+    "mimalloc/mimalloc/gcc-O2/120490",
+    "mimalloc/mimalloc/gcc-O2/1205f0",
+    "mimalloc/mimalloc/gcc-O2/1208b0",
+    "mimalloc/mimalloc/gcc-O2/121730",
+    "mimalloc/mimalloc/gcc-O2/121a30",
+    "mimalloc/mimalloc/gcc-O2/121ac0",
+    "mimalloc/mimalloc/gcc-O2/124330",
+    "mimalloc/mimalloc/gcc-O2/125470",
+    "mimalloc/mimalloc/gcc-O2/125880",
+    "mimalloc/mimalloc/gcc-O2/126250",
+    "mimalloc/mimalloc/gcc-O2/1279e0",
+    "mimalloc/mimalloc/gcc-O2/1287e0",
+    "mimalloc/mimalloc/gcc-O2/12ac20",
+    "mimalloc/mimalloc/gcc-O2/12bde0",
+    "mimalloc/mimalloc/gcc-O2/12c6e0",
+    "mimalloc/mimalloc/gcc-O2/12e360",
+    "mimalloc/mimalloc/gcc-O2/12eb10",
+    "mimalloc/mimalloc/gcc-O2/12ec90",
+    "mimalloc/mimalloc/gcc-O2/12fa70",
+    "mimalloc/mimalloc/gcc-O2/131230",
+    "mimalloc/mimalloc/gcc-O2/131f80",
+    "mimalloc/mimalloc/gcc-O2/132ae0",
+    "mimalloc/mimalloc/gcc-O2/132f20",
+    "mimalloc/mimalloc/gcc-O2/135390",
+    "mimalloc/mimalloc/gcc-O2/136b80",
+    "mimalloc/mimalloc/gcc-O2/137b00",
+    "mimalloc/mimalloc/gcc-O2/137f70",
+    "mimalloc/mimalloc/gcc-O2/138270",
+    "mimalloc/mimalloc/gcc-O2/13da40",
+    "mimalloc/mimalloc/gcc-O2/13e140",
+    "mimalloc/mimalloc/gcc-O2/143870",
+    "mimalloc/mimalloc/gcc-O2/145b50",
+    "mimalloc/mimalloc/gcc-O2/145c20",
+    "mimalloc/mimalloc/gcc-O2/1468c0",
+    "mimalloc/mimalloc/gcc-O2/14a500",
+    "mimalloc/mimalloc/gcc-O2/14da90",
+    "mimalloc/mimalloc/gcc-O2/14e3b0",
+    "qrcodegen/qrcodegen/clang-O0/101980",
+    "qrcodegen/qrcodegen/clang-O0/101c70",
+    "qrcodegen/qrcodegen/clang-O0/102120",
+    "qrcodegen/qrcodegen/clang-O0/1021c0",
+    "qrcodegen/qrcodegen/clang-O0/102390",
+    "qrcodegen/qrcodegen/clang-O0/102a90",
+    "qrcodegen/qrcodegen/clang-O0/102b60",
+    "qrcodegen/qrcodegen/clang-O0/102ec0",
+    "qrcodegen/qrcodegen/clang-O0/103150",
+    "qrcodegen/qrcodegen/clang-O0/103d20",
+    "qrcodegen/qrcodegen/clang-O0/1040d0",
+    "qrcodegen/qrcodegen/clang-O2/101520",
+    "qrcodegen/qrcodegen/clang-O2/105640",
+    "qrcodegen/qrcodegen/gcc-O0/10175f",
+    "qrcodegen/qrcodegen/gcc-O0/102284",
+    "qrcodegen/qrcodegen/gcc-O0/102632",
+    "qrcodegen/qrcodegen/gcc-O0/10320f",
+    "qrcodegen/qrcodegen/gcc-O0/103833",
+    "qrcodegen/qrcodegen/gcc-O0/103b8a",
+    "qrcodegen/qrcodegen/gcc-O0/103e3d",
+    "qrcodegen/qrcodegen/gcc-O0/104141",
+    "qrcodegen/qrcodegen/gcc-O0/10436a",
+    "qrcodegen/qrcodegen/gcc-O0/104771",
+    "qrcodegen/qrcodegen/gcc-O2/101cc0",
+    "qrcodegen/qrcodegen/gcc-O2/102a30",
+    "qrcodegen/qrcodegen/gcc-O2/102be0",
+    "qrcodegen/qrcodegen/gcc-O2/102ca0",
+    "qrcodegen/qrcodegen/gcc-O2/104350",
+    "qrcodegen/qrcodegen/gcc-O2/1043e0",
+    "sxml/sxml/clang-O0/1014a0",
+    "sxml/sxml/clang-O0/101580",
+    "sxml/sxml/clang-O0/101bd0",
+    "sxml/sxml/clang-O0/1024c0",
+    "sxml/sxml/clang-O2/101cc0",
+    "sxml/sxml/gcc-O0/101398",
+    "sxml/sxml/gcc-O0/10158f",
+    "sxml/sxml/gcc-O0/1017f2",
+    "sxml/sxml/gcc-O0/102165",
+    "sxml/sxml/gcc-O2/101400",
+    "sxml/sxml/gcc-O2/1014f0",
+    "sxml/sxml/gcc-O2/101740",
+    "sxml/sxml/gcc-O2/101b30",
+    "tlsf/tlsf/clang-O0/101f40",
+    "tlsf/tlsf/clang-O0/102300",
+    "tlsf/tlsf/clang-O0/1023b0",
+    "tlsf/tlsf/clang-O0/1026d0",
+    "tlsf/tlsf/clang-O0/102880",
+    "tlsf/tlsf/clang-O0/1030d0",
+    "tlsf/tlsf/clang-O0/1032b0",
+    "tlsf/tlsf/clang-O2/102630",
+    "tlsf/tlsf/clang-O2/102710",
+    "tlsf/tlsf/gcc-O0/101412",
+    "tlsf/tlsf/gcc-O0/101460",
+    "tlsf/tlsf/gcc-O0/1015ee",
+    "tlsf/tlsf/gcc-O0/101e88",
+    "tlsf/tlsf/gcc-O0/102141",
+    "tlsf/tlsf/gcc-O0/102bd5",
+    "tlsf/tlsf/gcc-O2/101900",
+    "tlsf/tlsf/gcc-O2/101d90",
+    "wasm3/wasm3/clang-O0/120ed0",
+    "wasm3/wasm3/clang-O0/14d3a0",
+    "wasm3/wasm3/gcc-O0/10c1e4",
+    "wasm3/wasm3/gcc-O0/135952"
+  ],
+  "ranking_set": "500 name_visible unseen-test functions outside the ablation sample (seed+2)",
+  "score": "mean over functions of: attention from the positions that predict a gold token (last prompt token and gold tokens but the last), summed over user-message tokens whose text (lower case, letters and digits only, >= 2 chars) equals one of the gold name's token texts, averaged over positions",
+  "score_matrix": [
+    [
+      0.004788,
+      0.000159,
+      0.050855,
+      0.062845,
+      0.028235,
+      0.025553,
+      0.044216,
+      0.000163,
+      0.001456,
+      0.002564,
+      0.007276,
+      0.002759,
+      0.0537,
+      0.002887
+    ],
+    [
+      0.004453,
+      0.007905,
+      0.00664,
+      0.040698,
+      0.010973,
+      0.083168,
+      0.004109,
+      0.090271,
+      0.002447,
+      0.00131,
+      0.013341,
+      0.021159,
+      0.008279,
+      0.058773
+    ],
+    [
+      0.002633,
+      0.002006,
+      0.493627,
+      0.006382,
+      0.060667,
+      0.026628,
+      0.001669,
+      0.002108,
+      0.003059,
+      0.001337,
+      0.001605,
+      0.001739,
+      0.00144,
+      0.049179
+    ],
+    [
+      0.556505,
+      0.000917,
+      0.000478,
+      0.084217,
+      0.185759,
+      0.512672,
+      0.006409,
+      0.003212,
+      0.063155,
+      0.066375,
+      0.002869,
+      0.006295,
+      0.012754,
+      0.033881
+    ],
+    [
+      0.000942,
+      0.004634,
+      0.022617,
+      0.119116,
+      0.000606,
+      0.001728,
+      0.001492,
+      0.047839,
+      0.003103,
+      0.15978,
+      0.142674,
+      0.03022,
+      0.007464,
+      0.281248
+    ],
+    [
+      0.155984,
+      0.000722,
+      0.017212,
+      0.088341,
+      0.027958,
+      0.009489,
+      0.046612,
+      0.068495,
+      0.2844,
+      0.006732,
+      0.058334,
+      0.089912,
+      0.164243,
+      0.036685
+    ],
+    [
+      0.281833,
+      0.006357,
+      0.095223,
+      0.122663,
+      0.001823,
+      0.101476,
+      0.004088,
+      0.131586,
+      0.116844,
+      0.006536,
+      0.026687,
+      0.103874,
+      0.027971,
+      0.144441
+    ],
+    [
+      0.002046,
+      0.008389,
+      0.011827,
+      0.000416,
+      0.003088,
+      0.002231,
+      0.00379,
+      0.476166,
+      0.466972,
+      0.001663,
+      0.007756,
+      0.099647,
+      0.066208,
+      0.215217
+    ],
+    [
+      0.137436,
+      0.008264,
+      0.074048,
+      1e-06,
+      0.000444,
+      0.010554,
+      0.03542,
+      0.000136,
+      0.002477,
+      0.046819,
+      0.010586,
+      0.00157,
+      0.002784,
+      0.003125
+    ],
+    [
+      0.001719,
+      0.021868,
+      0.040578,
+      0.101427,
+      0.076225,
+      0.005061,
+      0.08544,
+      2.7e-05,
+      0.470861,
+      0.127563,
+      0.316277,
+      0.328146,
+      0.169553,
+      0.573751
+    ],
+    [
+      0.19277,
+      0.242501,
+      0.001181,
+      0.004335,
+      0.082484,
+      0.038404,
+      0.003188,
+      0.133508,
+      0.076962,
+      0.177145,
+      0.135704,
+      0.054961,
+      0.24235,
+      0.151089
+    ],
+    [
+      0.184048,
+      0.362252,
+      0.347882,
+      0.169927,
+      0.143803,
+      0.103921,
+      0.31662,
+      1.6e-05,
+      0.344293,
+      0.463152,
+      0.404778,
+      0.007422,
+      0.550403,
+      7e-06
+    ],
+    [
+      0.00176,
+      0.09676,
+      0.079021,
+      0.163721,
+      0.058258,
+      0.079931,
+      0.018863,
+      0.114994,
+      0.004131,
+      0.148676,
+      0.058609,
+      0.091237,
+      0.003461,
+      0.26288
+    ],
+    [
+      0.543944,
+      0.001236,
+      0.481902,
+      0.013183,
+      0.008816,
+      0.050671,
+      0.512217,
+      0.539133,
+      0.462664,
+      0.36583,
+      0.339155,
+      0.318516,
+      0.224768,
+      0.643147
+    ],
+    [
+      0.038882,
+      0.003606,
+      0.009504,
+      0.205114,
+      0.002374,
+      0.18143,
+      0.001458,
+      0.066235,
+      0.119535,
+      0.211482,
+      0.00666,
+      0.027857,
+      0.183792,
+      0.278223
+    ],
+    [
+      0.059647,
+      0.219296,
+      0.001001,
+      0.001365,
+      0.005185,
+      0.012213,
+      0.323486,
+      0.195313,
+      0.205872,
+      0.423999,
+      0.132389,
+      0.297889,
+      0.488097,
+      0.563949
+    ],
+    [
+      0.709172,
+      0.16779,
+      0.700047,
+      0.774095,
+      0.063975,
+      0.062665,
+      0.499683,
+      0.779609,
+      0.041639,
+      0.505907,
+      0.038608,
+      0.403705,
+      0.702699,
+      0.241441
+    ],
+    [
+      0.080642,
+      0.094285,
+      0.246795,
+      0.011452,
+      0.011866,
+      0.004722,
+      0.001211,
+      0.398388,
+      0.565163,
+      0.00067,
+      0.002235,
+      0.146062,
+      0.07011,
+      0.002664
+    ],
+    [
+      0.131504,
+      0.483127,
+      0.001444,
+      0.001259,
+      0.357773,
+      0.15647,
+      0.438116,
+      0.040416,
+      0.014087,
+      0.252068,
+      0.170484,
+      0.04848,
+      0.030924,
+      0.215247
+    ],
+    [
+      0.005142,
+      0.005272,
+      0.46723,
+      0.003305,
+      0.036024,
+      0.053762,
+      0.466359,
+      0.198994,
+      0.003332,
+      0.005764,
+      0.142976,
+      0.001492,
+      0.012205,
+      0.000619
+    ],
+    [
+      0.003565,
+      0.107299,
+      0.292629,
+      0.007818,
+      0.002418,
+      0.072049,
+      0.245539,
+      0.168193,
+      0.227522,
+      0.112238,
+      0.416046,
+      0.090103,
+      0.414512,
+      0.071875
+    ],
+    [
+      0.0509,
+      0.396826,
+      0.259801,
+      0.193026,
+      0.125227,
+      0.099795,
+      0.240189,
+      0.000927,
+      0.261221,
+      0.002852,
+      0.255283,
+      0.384821,
+      0.044771,
+      0.29173
+    ],
+    [
+      0.11335,
+      0.17531,
+      0.170718,
+      0.115994,
+      0.102556,
+      0.21851,
+      0.144077,
+      0.099164,
+      0.069356,
+      0.200155,
+      0.149886,
+      0.27405,
+      0.009238,
+      0.206978
+    ],
+    [
+      0.249993,
+      0.000339,
+      0.356089,
+      0.202081,
+      0.005167,
+      0.044955,
+      0.02623,
+      0.163402,
+      0.22733,
+      0.170487,
+      0.217218,
+      0.161232,
+      0.385422,
+      0.169002
+    ]
+  ],
+  "step": "heads (copy-head scores)",
+  "test_set": "unseen projects of the large test set (9176 functions, 1704 name_visible)"
+}

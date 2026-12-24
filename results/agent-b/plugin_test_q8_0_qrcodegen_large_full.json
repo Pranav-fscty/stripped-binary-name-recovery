@@ -1,0 +1,35 @@
+{
+  "adapter": "/home/pranav/stripped-name-recovery/models/large_full/adapter",
+  "all_predictions": {
+    "exact_match": 0.592593,
+    "f1": 0.673427,
+    "n": 27,
+    "precision": 0.67037,
+    "recall": 0.678395
+  },
+  "backend": "llama_cpp",
+  "base": "Qwen/Qwen2.5-Coder-0.5B-Instruct",
+  "binary": "qrcodegen/qrcodegen gcc-O2 (stripped, test split)",
+  "comments_ok": true,
+  "confidence_threshold": -0.778,
+  "export_config": "configs/export.yaml",
+  "gguf": "namerec-large_full-q8_0.gguf",
+  "llama_cpp_tag": "b12651",
+  "n_fun_functions": 32,
+  "n_renamed": 21,
+  "n_with_ground_truth": 27,
+  "pipeline_config": "configs/mvp.yaml",
+  "quant": "Q8_0",
+  "reference_eval": "/home/pranav/stripped-name-recovery/results/large_full/eval_mvp_test.json",
+  "rename_rate": 0.777778,
+  "renamed_only": {
+    "exact_match": 0.761905,
+    "f1": 0.842026,
+    "n": 21,
+    "precision": 0.838095,
+    "recall": 0.848413
+  },
+  "tag": "large_full",
+  "threads": 4,
+  "wall_seconds": 100.5
+}

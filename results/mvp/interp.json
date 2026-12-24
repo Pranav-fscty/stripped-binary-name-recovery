@@ -1,0 +1,2091 @@
+{
+  "ablation_note": "ablation subtracts the feature's decoder contribution at the last prompt token; control subtracts the strongest other active feature instead. Functions are the feature's top activations and may include train functions.",
+  "ablations": [
+    {
+      "feature": 265,
+      "n_functions": 12,
+      "predictions_changed_ablation": 0.0,
+      "predictions_changed_control": 0.0,
+      "token": "md",
+      "token_in_prediction_after_ablation": 0.8333,
+      "token_in_prediction_after_control": 0.8333,
+      "token_in_prediction_before": 0.8333
+    },
+    {
+      "feature": 387,
+      "n_functions": 11,
+      "predictions_changed_ablation": 0.0,
+      "predictions_changed_control": 0.0,
+      "token": "lua",
+      "token_in_prediction_after_ablation": 0.8182,
+      "token_in_prediction_after_control": 0.8182,
+      "token_in_prediction_before": 0.8182
+    },
+    {
+      "feature": 2162,
+      "n_functions": 10,
+      "predictions_changed_ablation": 0.0,
+      "predictions_changed_control": 0.0,
+      "token": "utf8",
+      "token_in_prediction_after_ablation": 0.9,
+      "token_in_prediction_after_control": 0.9,
+      "token_in_prediction_before": 0.9
+    },
+    {
+      "feature": 2904,
+      "n_functions": 22,
+      "predictions_changed_ablation": 0.1364,
+      "predictions_changed_control": 0.0909,
+      "token": "md",
+      "token_in_prediction_after_ablation": 0.7727,
+      "token_in_prediction_after_control": 0.7727,
+      "token_in_prediction_before": 0.7727
+    },
+    {
+      "feature": 2919,
+      "n_functions": 12,
+      "predictions_changed_ablation": 0.0,
+      "predictions_changed_control": 0.0,
+      "token": "print",
+      "token_in_prediction_after_ablation": 0.6667,
+      "token_in_prediction_after_control": 0.6667,
+      "token_in_prediction_before": 0.6667
+    }
+  ],
+  "d_model": 896,
+  "feature_selection": "features firing on >= 10 functions, ranked by precision*(1-base_rate) of their best name subtoken (token count >= 5)",
+  "features": [
+    {
+      "feature": 265,
+      "fires_on": 12,
+      "selection_score": 0.8055,
+      "top_functions": [
+        {
+          "activation": 1.257,
+          "id": "md4c/md4c/gcc-O0/11a184",
+          "name": "md_enter_leave_span_footnote_ref"
+        },
+        {
+          "activation": 1.2,
+          "id": "md4c/md4c/clang-O0/121850",
+          "name": "md_enter_leave_span_footnote_ref"
+        },
+        {
+          "activation": 1.187,
+          "id": "md4c/md4c/gcc-O0/11c24d",
+          "name": "md_process_table_cell"
+        },
+        {
+          "activation": 1.108,
+          "id": "md4c/md4c/gcc-O0/122782",
+          "name": "md_process_footnote_def"
+        },
+        {
+          "activation": 0.974,
+          "id": "md4c/md4c/gcc-O2/1104c0",
+          "name": "md_enter_leave_span_a"
+        },
+        {
+          "activation": 0.973,
+          "id": "md4c/md4c/gcc-O2/117370",
+          "name": "md_process_table_cell"
+        },
+        {
+          "activation": 0.838,
+          "id": "md4c/md4c/clang-O0/121cb0",
+          "name": "md_process_footnote_def"
+        },
+        {
+          "activation": 0.799,
+          "id": "md4c/md4c/clang-O0/118a70",
+          "name": "md_process_table_cell"
+        },
+        {
+          "activation": 0.614,
+          "id": "md4c/md4c/clang-O2/117480",
+          "name": "md_process_table_cell"
+        },
+        {
+          "activation": 0.567,
+          "id": "md4c/md4c/gcc-O0/10fff8",
+          "name": "md_is_entity_str"
+        },
+        {
+          "activation": 0.375,
+          "id": "lua/lua/gcc-O0/112785",
+          "name": "validop"
+        },
+        {
+          "activation": 0.209,
+          "id": "libtommath/tommath/gcc-O0/113b28",
+          "name": "s_mp_sub"
+        }
+      ],
+      "top_tokens": [
+        {
+          "base_rate": 0.0334,
+          "count": 10,
+          "precision": 0.8333,
+          "recall": 0.0599,
+          "token": "md"
+        },
+        {
+          "base_rate": 0.0052,
+          "count": 6,
+          "precision": 0.5,
+          "recall": 0.2308,
+          "token": "process"
+        }
+      ]
+    },
+    {
+      "feature": 387,
+      "fires_on": 11,
+      "selection_score": 0.7938,
+      "top_functions": [
+        {
+          "activation": 1.602,
+          "id": "lua/lua/gcc-O0/10a645",
+          "name": "lua_newuserdatauv"
+        },
+        {
+          "activation": 1.041,
+          "id": "lua/lua/clang-O0/106990",
+          "name": "lua_pushlstring"
+        },
+        {
+          "activation": 0.76,
+          "id": "lua/lua/gcc-O2/107750",
+          "name": "lua_pushlstring"
+        },
+        {
+          "activation": 0.477,
+          "id": "lua/lua/clang-O2/12e9b0",
+          "name": "lua_t_call_t_mres"
+        },
+        {
+          "activation": 0.398,
+          "id": "lua/lua/clang-O0/107530",
+          "name": "lua_createtable"
+        },
+        {
+          "activation": 0.358,
+          "id": "lua/lua/clang-O2/106e40",
+          "name": "lua_pushexternalstring"
+        },
+        {
+          "activation": 0.351,
+          "id": "lua/lua/gcc-O0/108064",
+          "name": "lua_pushstring"
+        },
+        {
+          "activation": 0.299,
+          "id": "lua/lua/clang-O2/1077a0",
+          "name": "lua_createtable"
+        },
+        {
+          "activation": 0.297,
+          "id": "lua/lua/clang-O2/117bf0",
+          "name": "lua_c_newobjdt"
+        },
+        {
+          "activation": 0.293,
+          "id": "lua/lua/gcc-O2/1081a0",
+          "name": "lua_createtable"
+        },
+        {
+          "activation": 0.29,
+          "id": "lua/lua/gcc-O0/11bd18",
+          "name": "newupval"
+        }
+      ],
+      "top_tokens": [
+        {
+          "base_rate": 0.1268,
+          "count": 10,
+          "precision": 0.9091,
+          "recall": 0.0158,
+          "token": "lua"
+        }
+      ]
+    },
+    {
+      "feature": 2162,
+      "fires_on": 10,
+      "selection_score": 0.7909,
+      "top_functions": [
+        {
+          "activation": 1.241,
+          "id": "mpack/mpack/gcc-O2/1013a0",
+          "name": "mpack_utf8_check_impl"
+        },
+        {
+          "activation": 0.901,
+          "id": "utf8proc/utf8proc/gcc-O2/101310",
+          "name": "utf8_proc_iterate"
+        },
+        {
+          "activation": 0.845,
+          "id": "tomlc99/toml/gcc-O2/1029e0",
+          "name": "toml_ucs_to_utf8"
+        },
+        {
+          "activation": 0.705,
+          "id": "utf8proc/utf8proc/gcc-O0/101247",
+          "name": "utf8_proc_iterate"
+        },
+        {
+          "activation": 0.356,
+          "id": "tomlc99/toml/clang-O2/1015e0",
+          "name": "toml_ucs_to_utf8"
+        },
+        {
+          "activation": 0.294,
+          "id": "parson/parson/gcc-O0/1019d3",
+          "name": "verify_utf8_sequence"
+        },
+        {
+          "activation": 0.273,
+          "id": "lua/lua/gcc-O2/107f40",
+          "name": "lua_rawgeti"
+        },
+        {
+          "activation": 0.163,
+          "id": "wren/wren/clang-O0/1140b0",
+          "name": "wren_utf8_decode"
+        },
+        {
+          "activation": 0.154,
+          "id": "utf8proc/utf8proc/clang-O2/1011a0",
+          "name": "utf8_proc_iterate"
+        },
+        {
+          "activation": 0.104,
+          "id": "utf8proc/utf8proc/clang-O0/102cb0",
+          "name": "charbound_encode_char"
+        }
+      ],
+      "top_tokens": [
+        {
+          "base_rate": 0.0114,
+          "count": 8,
+          "precision": 0.8,
+          "recall": 0.1404,
+          "token": "utf8"
+        }
+      ]
+    },
+    {
+      "feature": 2904,
+      "fires_on": 22,
+      "selection_score": 0.7909,
+      "top_functions": [
+        {
+          "activation": 1.753,
+          "id": "md4c/md4c/gcc-O0/11a33e",
+          "name": "md_process_inlines"
+        },
+        {
+          "activation": 1.359,
+          "id": "zlib/minigzip/gcc-O0/104d3a",
+          "name": "deflate"
+        },
+        {
+          "activation": 1.15,
+          "id": "md4c/md4c/gcc-O0/11cbc7",
+          "name": "md_process_verbatim_block_contents"
+        },
+        {
+          "activation": 1.097,
+          "id": "md4c/md4c/clang-O0/117220",
+          "name": "md_process_verbatim_block_contents"
+        },
+        {
+          "activation": 1.032,
+          "id": "md4c/md4c/gcc-O0/11c24d",
+          "name": "md_process_table_cell"
+        },
+        {
+          "activation": 0.948,
+          "id": "md4c/md4c/clang-O0/118a70",
+          "name": "md_process_table_cell"
+        },
+        {
+          "activation": 0.887,
+          "id": "md4c/md4c/gcc-O2/117370",
+          "name": "md_process_table_cell"
+        },
+        {
+          "activation": 0.87,
+          "id": "md4c/md4c/gcc-O2/10e9a0",
+          "name": "md_process_verbatim_block_contents"
+        },
+        {
+          "activation": 0.865,
+          "id": "md4c/md4c/gcc-O2/1104c0",
+          "name": "md_enter_leave_span_a"
+        },
+        {
+          "activation": 0.847,
+          "id": "md4c/md4c/clang-O2/117480",
+          "name": "md_process_table_cell"
+        },
+        {
+          "activation": 0.84,
+          "id": "md4c/md4c/clang-O0/10e620",
+          "name": "md_process_doc"
+        },
+        {
+          "activation": 0.774,
+          "id": "md4c/md4c/gcc-O0/11a184",
+          "name": "md_enter_leave_span_footnote_ref"
+        },
+        {
+          "activation": 0.578,
+          "id": "md4c/md4c/clang-O0/121cb0",
+          "name": "md_process_footnote_def"
+        },
+        {
+          "activation": 0.569,
+          "id": "md4c/md4c/gcc-O0/122baa",
+          "name": "md_process_doc"
+        },
+        {
+          "activation": 0.565,
+          "id": "md4c/md4c/gcc-O0/122782",
+          "name": "md_process_footnote_def"
+        },
+        {
+          "activation": 0.553,
+          "id": "md4c/md4c/clang-O0/121850",
+          "name": "md_enter_leave_span_footnote_ref"
+        },
+        {
+          "activation": 0.372,
+          "id": "kilo/kilo/clang-O2/104f00",
+          "name": "editor_process_keypress"
+        },
+        {
+          "activation": 0.348,
+          "id": "md4c/md4c/gcc-O2/10f600",
+          "name": "md_free_label_hashtable"
+        },
+        {
+          "activation": 0.299,
+          "id": "cjson/cjson/gcc-O0/1079f5",
+          "name": "apply_patch"
+        },
+        {
+          "activation": 0.231,
+          "id": "md4c/md4c/gcc-O0/12296b",
+          "name": "md_process_footnote_defs"
+        }
+      ],
+      "top_tokens": [
+        {
+          "base_rate": 0.0334,
+          "count": 18,
+          "precision": 0.8182,
+          "recall": 0.1078,
+          "token": "md"
+        },
+        {
+          "base_rate": 0.0052,
+          "count": 14,
+          "precision": 0.6364,
+          "recall": 0.5385,
+          "token": "process"
+        },
+        {
+          "base_rate": 0.0046,
+          "count": 5,
+          "precision": 0.2273,
+          "recall": 0.2174,
+          "token": "footnote"
+        }
+      ]
+    },
+    {
+      "feature": 2919,
+      "fires_on": 12,
+      "selection_score": 0.7446,
+      "top_functions": [
+        {
+          "activation": 2.354,
+          "id": "tomlc99/toml/clang-O2/105ea0",
+          "name": "print_string"
+        },
+        {
+          "activation": 0.63,
+          "id": "clox/clox/gcc-O0/1068ed",
+          "name": "print_value"
+        },
+        {
+          "activation": 0.473,
+          "id": "qrcodegen/qrcodegen/clang-O2/106830",
+          "name": "print_qr"
+        },
+        {
+          "activation": 0.449,
+          "id": "clox/clox/clang-O0/105e30",
+          "name": "print_value"
+        },
+        {
+          "activation": 0.374,
+          "id": "clox/clox/gcc-O2/105590",
+          "name": "print_object"
+        },
+        {
+          "activation": 0.327,
+          "id": "clox/clox/clang-O2/107f40",
+          "name": "print_value"
+        },
+        {
+          "activation": 0.321,
+          "id": "qrcodegen/qrcodegen/gcc-O0/1056b9",
+          "name": "print_qr"
+        },
+        {
+          "activation": 0.266,
+          "id": "qrcodegen/qrcodegen/clang-O0/105010",
+          "name": "print_qr"
+        },
+        {
+          "activation": 0.263,
+          "id": "clox/clox/clang-O0/104c10",
+          "name": "print_function"
+        },
+        {
+          "activation": 0.212,
+          "id": "clox/clox/clang-O2/1011b0",
+          "name": "runtime_error"
+        },
+        {
+          "activation": 0.209,
+          "id": "hoedown/hoedown/gcc-O0/1044d9",
+          "name": "tag_length"
+        },
+        {
+          "activation": 0.096,
+          "id": "chibicc/chibicc/gcc-O0/10a6f2",
+          "name": "create_tmpfile"
+        }
+      ],
+      "top_tokens": [
+        {
+          "base_rate": 0.0072,
+          "count": 9,
+          "precision": 0.75,
+          "recall": 0.25,
+          "token": "print"
+        }
+      ]
+    },
+    {
+      "feature": 335,
+      "fires_on": 22,
+      "selection_score": 0.703,
+      "top_functions": [
+        {
+          "activation": 1.229,
+          "id": "md4c/md4c/gcc-O0/122baa",
+          "name": "md_process_doc"
+        },
+        {
+          "activation": 1.12,
+          "id": "md4c/md4c/gcc-O0/11c24d",
+          "name": "md_process_table_cell"
+        },
+        {
+          "activation": 0.956,
+          "id": "md4c/md4c/gcc-O0/11cbc7",
+          "name": "md_process_verbatim_block_contents"
+        },
+        {
+          "activation": 0.951,
+          "id": "md4c/md4c/clang-O0/10e620",
+          "name": "md_process_doc"
+        },
+        {
+          "activation": 0.928,
+          "id": "md4c/md4c/clang-O0/121cb0",
+          "name": "md_process_footnote_def"
+        },
+        {
+          "activation": 0.924,
+          "id": "md4c/md4c/gcc-O0/122782",
+          "name": "md_process_footnote_def"
+        },
+        {
+          "activation": 0.916,
+          "id": "md4c/md4c/clang-O0/117220",
+          "name": "md_process_verbatim_block_contents"
+        },
+        {
+          "activation": 0.838,
+          "id": "md4c/md4c/gcc-O2/117370",
+          "name": "md_process_table_cell"
+        },
+        {
+          "activation": 0.814,
+          "id": "md4c/md4c/gcc-O0/12296b",
+          "name": "md_process_footnote_defs"
+        },
+        {
+          "activation": 0.721,
+          "id": "md4c/md4c/gcc-O0/11a184",
+          "name": "md_enter_leave_span_footnote_ref"
+        },
+        {
+          "activation": 0.587,
+          "id": "md4c/md4c/clang-O0/118a70",
+          "name": "md_process_table_cell"
+        },
+        {
+          "activation": 0.552,
+          "id": "md4c/md4c/clang-O0/121850",
+          "name": "md_enter_leave_span_footnote_ref"
+        },
+        {
+          "activation": 0.493,
+          "id": "md4c/md4c/gcc-O2/10e9a0",
+          "name": "md_process_verbatim_block_contents"
+        },
+        {
+          "activation": 0.489,
+          "id": "md4c/md4c/gcc-O0/11c83f",
+          "name": "md_process_table_block_contents"
+        },
+        {
+          "activation": 0.486,
+          "id": "quirc/quirc/gcc-O0/104cd3",
+          "name": "find_region_corners"
+        },
+        {
+          "activation": 0.335,
+          "id": "mpack/mpack/gcc-O0/102c3e",
+          "name": "mpack_expect_array_alloc_impl"
+        },
+        {
+          "activation": 0.287,
+          "id": "md4c/md4c/clang-O2/117480",
+          "name": "md_process_table_cell"
+        },
+        {
+          "activation": 0.247,
+          "id": "libtommath/tommath/gcc-O0/10ef36",
+          "name": "s_mp_fp_log"
+        },
+        {
+          "activation": 0.179,
+          "id": "md4c/md4c/gcc-O2/1104c0",
+          "name": "md_enter_leave_span_a"
+        },
+        {
+          "activation": 0.152,
+          "id": "lua/lua/gcc-O0/109baa",
+          "name": "lua_load"
+        }
+      ],
+      "top_tokens": [
+        {
+          "base_rate": 0.0334,
+          "count": 16,
+          "precision": 0.7273,
+          "recall": 0.0958,
+          "token": "md"
+        },
+        {
+          "base_rate": 0.0052,
+          "count": 13,
+          "precision": 0.5909,
+          "recall": 0.5,
+          "token": "process"
+        },
+        {
+          "base_rate": 0.0046,
+          "count": 5,
+          "precision": 0.2273,
+          "recall": 0.2174,
+          "token": "footnote"
+        },
+        {
+          "base_rate": 0.0142,
+          "count": 5,
+          "precision": 0.2273,
+          "recall": 0.0704,
+          "token": "table"
+        }
+      ]
+    },
+    {
+      "feature": 2610,
+      "fires_on": 15,
+      "selection_score": 0.6986,
+      "top_functions": [
+        {
+          "activation": 1.617,
+          "id": "lua/lua/clang-O2/10c690",
+          "name": "lua_k_semerror"
+        },
+        {
+          "activation": 1.528,
+          "id": "lua/lua/gcc-O2/10e050",
+          "name": "lua_k_semerror"
+        },
+        {
+          "activation": 1.387,
+          "id": "lua/lua/clang-O0/10d640",
+          "name": "lua_k_semerror"
+        },
+        {
+          "activation": 0.821,
+          "id": "lua/lua/gcc-O2/113910",
+          "name": "lua_g_opinterror"
+        },
+        {
+          "activation": 0.734,
+          "id": "lua/lua/gcc-O2/113740",
+          "name": "lua_g_runerror"
+        },
+        {
+          "activation": 0.576,
+          "id": "lua/lua/gcc-O2/12e7a0",
+          "name": "lua_t_trybin_tm"
+        },
+        {
+          "activation": 0.418,
+          "id": "wren/wren/clang-O2/106630",
+          "name": "method_call"
+        },
+        {
+          "activation": 0.356,
+          "id": "quirc/quirc/clang-O0/1055c0",
+          "name": "rotate_capstone"
+        },
+        {
+          "activation": 0.346,
+          "id": "lua/lua/gcc-O2/131f10",
+          "name": "lua_v_concat"
+        },
+        {
+          "activation": 0.304,
+          "id": "lua/lua/clang-O0/106c60",
+          "name": "lua_pushfstring"
+        },
+        {
+          "activation": 0.269,
+          "id": "lua/lua/clang-O0/125430",
+          "name": "lua_o_pushfstring"
+        },
+        {
+          "activation": 0.236,
+          "id": "lua/lua/gcc-O2/107920",
+          "name": "lua_pushfstring"
+        },
+        {
+          "activation": 0.174,
+          "id": "lua/lua/clang-O0/114290",
+          "name": "lua_g_runerror"
+        },
+        {
+          "activation": 0.161,
+          "id": "chipmunk/chipmunk/gcc-O0/127892",
+          "name": "cp_shape_segment_query"
+        },
+        {
+          "activation": 0.153,
+          "id": "lua/lua/gcc-O2/120850",
+          "name": "lua_o_pushfstring"
+        }
+      ],
+      "top_tokens": [
+        {
+          "base_rate": 0.1268,
+          "count": 12,
+          "precision": 0.8,
+          "recall": 0.0189,
+          "token": "lua"
+        }
+      ]
+    },
+    {
+      "feature": 4090,
+      "fires_on": 15,
+      "selection_score": 0.6986,
+      "top_functions": [
+        {
+          "activation": 1.301,
+          "id": "lua/lua/clang-O2/107220",
+          "name": "lua_gettable"
+        },
+        {
+          "activation": 1.031,
+          "id": "lua/lua/gcc-O2/107be0",
+          "name": "lua_gettable"
+        },
+        {
+          "activation": 0.961,
+          "id": "lua/lua/clang-O2/107540",
+          "name": "lua_rawget"
+        },
+        {
+          "activation": 0.882,
+          "id": "lua/lua/clang-O2/107300",
+          "name": "lua_getfield"
+        },
+        {
+          "activation": 0.547,
+          "id": "lua/lua/clang-O2/107600",
+          "name": "lua_rawgeti"
+        },
+        {
+          "activation": 0.44,
+          "id": "lua/lua/clang-O2/107410",
+          "name": "lua_geti"
+        },
+        {
+          "activation": 0.428,
+          "id": "lua/lua/gcc-O2/1091e0",
+          "name": "lua_next"
+        },
+        {
+          "activation": 0.335,
+          "id": "md4c/md4c/clang-O2/117480",
+          "name": "md_process_table_cell"
+        },
+        {
+          "activation": 0.331,
+          "id": "hoedown/hoedown/gcc-O2/10d020",
+          "name": "smartypants_squote"
+        },
+        {
+          "activation": 0.31,
+          "id": "lua/lua/clang-O2/108750",
+          "name": "lua_next"
+        },
+        {
+          "activation": 0.255,
+          "id": "lua/lua/clang-O2/1080f0",
+          "name": "lua_setiuservalue"
+        },
+        {
+          "activation": 0.199,
+          "id": "lua/lua/clang-O0/107100",
+          "name": "lua_gettable"
+        },
+        {
+          "activation": 0.186,
+          "id": "qrcodegen/qrcodegen/clang-O0/101200",
+          "name": "qrcodegen_encode_text"
+        },
+        {
+          "activation": 0.175,
+          "id": "lua/lua/gcc-O2/107f40",
+          "name": "lua_rawgeti"
+        },
+        {
+          "activation": 0.159,
+          "id": "lua/lua/gcc-O2/108890",
+          "name": "lua_setmetatable"
+        }
+      ],
+      "top_tokens": [
+        {
+          "base_rate": 0.1268,
+          "count": 12,
+          "precision": 0.8,
+          "recall": 0.0189,
+          "token": "lua"
+        }
+      ]
+    },
+    {
+      "feature": 4029,
+      "fires_on": 13,
+      "selection_score": 0.6872,
+      "top_functions": [
+        {
+          "activation": 1.138,
+          "id": "wren/wren/clang-O2/110a00",
+          "name": "wren_byte_buffer_write"
+        },
+        {
+          "activation": 0.638,
+          "id": "wren/wren/gcc-O2/113720",
+          "name": "wren_byte_buffer_write"
+        },
+        {
+          "activation": 0.431,
+          "id": "wren/wren/clang-O2/110910",
+          "name": "wren_byte_buffer_fill"
+        },
+        {
+          "activation": 0.316,
+          "id": "clox/clox/clang-O0/101330",
+          "name": "write_chunk"
+        },
+        {
+          "activation": 0.239,
+          "id": "clox/clox/gcc-O2/101620",
+          "name": "write_chunk"
+        },
+        {
+          "activation": 0.208,
+          "id": "wren/wren/clang-O2/110aa0",
+          "name": "wren_int_buffer_fill"
+        },
+        {
+          "activation": 0.205,
+          "id": "clox/clox/clang-O2/107ec0",
+          "name": "write_value_array"
+        },
+        {
+          "activation": 0.203,
+          "id": "clox/clox/clang-O2/1014c0",
+          "name": "write_chunk"
+        },
+        {
+          "activation": 0.202,
+          "id": "clox/clox/gcc-O0/1014f3",
+          "name": "write_chunk"
+        },
+        {
+          "activation": 0.193,
+          "id": "clox/clox/gcc-O0/1067f4",
+          "name": "write_value_array"
+        },
+        {
+          "activation": 0.146,
+          "id": "wren/wren/gcc-O0/1173fc",
+          "name": "wren_byte_buffer_fill"
+        },
+        {
+          "activation": 0.139,
+          "id": "clox/clox/clang-O0/105d40",
+          "name": "write_value_array"
+        },
+        {
+          "activation": 0.133,
+          "id": "lua/lua/clang-O0/11cf90",
+          "name": "sweepstep"
+        }
+      ],
+      "top_tokens": [
+        {
+          "base_rate": 0.0074,
+          "count": 9,
+          "precision": 0.6923,
+          "recall": 0.2432,
+          "token": "write"
+        },
+        {
+          "base_rate": 0.0166,
+          "count": 5,
+          "precision": 0.3846,
+          "recall": 0.0602,
+          "token": "buffer"
+        },
+        {
+          "base_rate": 0.0304,
+          "count": 5,
+          "precision": 0.3846,
+          "recall": 0.0329,
+          "token": "wren"
+        }
+      ]
+    },
+    {
+      "feature": 2697,
+      "fires_on": 13,
+      "selection_score": 0.6717,
+      "top_functions": [
+        {
+          "activation": 1.713,
+          "id": "wren/wren/gcc-O2/115230",
+          "name": "wren_num_to_string"
+        },
+        {
+          "activation": 0.818,
+          "id": "wren/wren/gcc-O0/119bf4",
+          "name": "wren_num_to_string"
+        },
+        {
+          "activation": 0.713,
+          "id": "lua/lua/gcc-O2/10f660",
+          "name": "lua_k_infix"
+        },
+        {
+          "activation": 0.562,
+          "id": "lua/lua/gcc-O2/112fd0",
+          "name": "lua_getlocal"
+        },
+        {
+          "activation": 0.53,
+          "id": "lua/lua/gcc-O2/10e640",
+          "name": "lua_k_int"
+        },
+        {
+          "activation": 0.495,
+          "id": "lua/lua/clang-O0/129e40",
+          "name": "leaveblock"
+        },
+        {
+          "activation": 0.423,
+          "id": "lua/lua/gcc-O2/10d8a0",
+          "name": "lua_k_number_k"
+        },
+        {
+          "activation": 0.345,
+          "id": "lua/lua/gcc-O0/117be2",
+          "name": "lua_g_opinterror"
+        },
+        {
+          "activation": 0.334,
+          "id": "lua/lua/clang-O0/114480",
+          "name": "lua_g_opinterror"
+        },
+        {
+          "activation": 0.327,
+          "id": "lua/lua/clang-O2/113970",
+          "name": "lua_g_opinterror"
+        },
+        {
+          "activation": 0.318,
+          "id": "lua/lua/gcc-O2/12cd70",
+          "name": "lua_h_psetstr"
+        },
+        {
+          "activation": 0.152,
+          "id": "lua/lua/clang-O2/118b70",
+          "name": "lua_c_fullgc"
+        },
+        {
+          "activation": 0.128,
+          "id": "lua/lua/clang-O0/10ee70",
+          "name": "lua_k_goiftrue"
+        }
+      ],
+      "top_tokens": [
+        {
+          "base_rate": 0.1268,
+          "count": 10,
+          "precision": 0.7692,
+          "recall": 0.0158,
+          "token": "lua"
+        }
+      ]
+    },
+    {
+      "feature": 3290,
+      "fires_on": 37,
+      "selection_score": 0.67,
+      "top_functions": [
+        {
+          "activation": 1.629,
+          "id": "mpack/mpack/clang-O2/101d90",
+          "name": "mpack_expect_array_range"
+        },
+        {
+          "activation": 1.624,
+          "id": "mpack/mpack/clang-O2/101d00",
+          "name": "mpack_expect_map_range"
+        },
+        {
+          "activation": 1.504,
+          "id": "mpack/mpack/gcc-O2/1022b0",
+          "name": "mpack_expect_map_range"
+        },
+        {
+          "activation": 1.303,
+          "id": "mpack/mpack/clang-O2/1018d0",
+          "name": "mpack_expect_u32_range"
+        },
+        {
+          "activation": 1.076,
+          "id": "mpack/mpack/gcc-O2/1020c0",
+          "name": "mpack_expect_i32_range"
+        },
+        {
+          "activation": 1.002,
+          "id": "mpack/mpack/clang-O2/101af0",
+          "name": "mpack_expect_i64_range"
+        },
+        {
+          "activation": 0.966,
+          "id": "mpack/mpack/clang-O2/101a80",
+          "name": "mpack_expect_i32_range"
+        },
+        {
+          "activation": 0.893,
+          "id": "mpack/mpack/gcc-O2/101d10",
+          "name": "mpack_expect_u8_range"
+        },
+        {
+          "activation": 0.842,
+          "id": "mpack/mpack/clang-O0/101f40",
+          "name": "mpack_expect_u8_range"
+        },
+        {
+          "activation": 0.826,
+          "id": "mpack/mpack/gcc-O2/101f60",
+          "name": "mpack_expect_i8_range"
+        },
+        {
+          "activation": 0.796,
+          "id": "mpack/mpack/clang-O0/1020e0",
+          "name": "mpack_expect_u64_range"
+        },
+        {
+          "activation": 0.786,
+          "id": "mpack/mpack/clang-O2/101a10",
+          "name": "mpack_expect_i16_range"
+        },
+        {
+          "activation": 0.746,
+          "id": "mpack/mpack/clang-O0/101fd0",
+          "name": "mpack_expect_u16_range"
+        },
+        {
+          "activation": 0.737,
+          "id": "mpack/mpack/gcc-O0/1022d5",
+          "name": "mpack_expect_u16_range"
+        },
+        {
+          "activation": 0.722,
+          "id": "mpack/mpack/clang-O2/1019a0",
+          "name": "mpack_expect_i8_range"
+        },
+        {
+          "activation": 0.698,
+          "id": "mpack/mpack/gcc-O0/1023bd",
+          "name": "mpack_expect_u64_range"
+        },
+        {
+          "activation": 0.695,
+          "id": "mpack/mpack/gcc-O0/102352",
+          "name": "mpack_expect_u32_range"
+        },
+        {
+          "activation": 0.669,
+          "id": "mpack/mpack/gcc-O0/1024ab",
+          "name": "mpack_expect_i16_range"
+        },
+        {
+          "activation": 0.652,
+          "id": "mpack/mpack/gcc-O0/1034ec",
+          "name": "mpack_expect_enum"
+        },
+        {
+          "activation": 0.618,
+          "id": "mpack/mpack/clang-O0/103510",
+          "name": "mpack_expect_enum_optional"
+        }
+      ],
+      "top_tokens": [
+        {
+          "base_rate": 0.0466,
+          "count": 26,
+          "precision": 0.7027,
+          "recall": 0.1116,
+          "token": "mpack"
+        },
+        {
+          "base_rate": 0.0128,
+          "count": 25,
+          "precision": 0.6757,
+          "recall": 0.3906,
+          "token": "expect"
+        },
+        {
+          "base_rate": 0.0054,
+          "count": 20,
+          "precision": 0.5405,
+          "recall": 0.7407,
+          "token": "range"
+        }
+      ]
+    },
+    {
+      "feature": 2818,
+      "fires_on": 25,
+      "selection_score": 0.6636,
+      "top_functions": [
+        {
+          "activation": 1.372,
+          "id": "lua/lua/clang-O2/1077a0",
+          "name": "lua_createtable"
+        },
+        {
+          "activation": 1.286,
+          "id": "lua/lua/gcc-O2/1092e0",
+          "name": "lua_concat"
+        },
+        {
+          "activation": 1.086,
+          "id": "lua/lua/clang-O2/108840",
+          "name": "lua_concat"
+        },
+        {
+          "activation": 1.07,
+          "id": "lua/lua/clang-O0/107530",
+          "name": "lua_createtable"
+        },
+        {
+          "activation": 0.993,
+          "id": "lua/lua/clang-O2/107000",
+          "name": "lua_pushcclosure"
+        },
+        {
+          "activation": 0.925,
+          "id": "lua/lua/gcc-O2/1081a0",
+          "name": "lua_createtable"
+        },
+        {
+          "activation": 0.763,
+          "id": "lua/lua/gcc-O2/107a20",
+          "name": "lua_pushcclosure"
+        },
+        {
+          "activation": 0.653,
+          "id": "lua/lua/clang-O0/106d40",
+          "name": "lua_pushcclosure"
+        },
+        {
+          "activation": 0.621,
+          "id": "lua/lua/clang-O2/106f10",
+          "name": "lua_pushvfstring"
+        },
+        {
+          "activation": 0.538,
+          "id": "lua/lua/gcc-O2/107850",
+          "name": "lua_pushstring"
+        },
+        {
+          "activation": 0.489,
+          "id": "lua/lua/gcc-O2/132ea0",
+          "name": "lua_v_lessequal"
+        },
+        {
+          "activation": 0.478,
+          "id": "lua/lua/clang-O0/106c10",
+          "name": "lua_pushvfstring"
+        },
+        {
+          "activation": 0.471,
+          "id": "lua/lua/gcc-O0/108064",
+          "name": "lua_pushstring"
+        },
+        {
+          "activation": 0.362,
+          "id": "lua/lua/clang-O2/1089f0",
+          "name": "lua_getupvalue"
+        },
+        {
+          "activation": 0.349,
+          "id": "lua/lua/clang-O0/106c60",
+          "name": "lua_pushfstring"
+        },
+        {
+          "activation": 0.326,
+          "id": "wren/wren/gcc-O2/105640",
+          "name": "call_signature"
+        },
+        {
+          "activation": 0.32,
+          "id": "lua/lua/gcc-O2/12e620",
+          "name": "lua_t_call_tm"
+        },
+        {
+          "activation": 0.31,
+          "id": "lua/lua/clang-O2/106e40",
+          "name": "lua_pushexternalstring"
+        },
+        {
+          "activation": 0.258,
+          "id": "libtommath/tommath/clang-O2/101270",
+          "name": "mp_abs"
+        },
+        {
+          "activation": 0.231,
+          "id": "chipmunk/chipmunk/gcc-O2/108170",
+          "name": "cp_body_add_shape"
+        }
+      ],
+      "top_tokens": [
+        {
+          "base_rate": 0.1268,
+          "count": 19,
+          "precision": 0.76,
+          "recall": 0.03,
+          "token": "lua"
+        }
+      ]
+    },
+    {
+      "feature": 3700,
+      "fires_on": 55,
+      "selection_score": 0.6577,
+      "top_functions": [
+        {
+          "activation": 1.122,
+          "id": "libtommath/tommath/gcc-O0/110c38",
+          "name": "s_mp_mul_comba"
+        },
+        {
+          "activation": 1.104,
+          "id": "libtommath/tommath/gcc-O0/1111c5",
+          "name": "s_mp_mul_high_comba"
+        },
+        {
+          "activation": 1.045,
+          "id": "libtommath/tommath/gcc-O0/113b28",
+          "name": "s_mp_sub"
+        },
+        {
+          "activation": 0.944,
+          "id": "rax/rax/gcc-O0/1037ae",
+          "name": "rax_remove_child"
+        },
+        {
+          "activation": 0.924,
+          "id": "libtommath/tommath/gcc-O2/10e340",
+          "name": "s_mp_sub"
+        },
+        {
+          "activation": 0.906,
+          "id": "libtommath/tommath/clang-O0/10a9e0",
+          "name": "s_mp_div_3"
+        },
+        {
+          "activation": 0.872,
+          "id": "libtommath/tommath/gcc-O0/1106d9",
+          "name": "s_mp_mul"
+        },
+        {
+          "activation": 0.847,
+          "id": "rax/rax/clang-O0/104280",
+          "name": "rax_remove_child"
+        },
+        {
+          "activation": 0.827,
+          "id": "libtommath/tommath/clang-O0/10a7b0",
+          "name": "s_mp_add"
+        },
+        {
+          "activation": 0.806,
+          "id": "libtommath/tommath/gcc-O0/10148f",
+          "name": "mp_add_d"
+        },
+        {
+          "activation": 0.806,
+          "id": "libtommath/tommath/gcc-O0/10b9bd",
+          "name": "s_mp_add"
+        },
+        {
+          "activation": 0.745,
+          "id": "libtommath/tommath/clang-O0/10ecf0",
+          "name": "s_mp_mul_comba"
+        },
+        {
+          "activation": 0.719,
+          "id": "libtommath/tommath/gcc-O2/101d40",
+          "name": "mp_div_2"
+        },
+        {
+          "activation": 0.709,
+          "id": "libtommath/tommath/clang-O2/10cc70",
+          "name": "s_mp_sub"
+        },
+        {
+          "activation": 0.704,
+          "id": "libtommath/tommath/gcc-O2/101420",
+          "name": "mp_add_d"
+        },
+        {
+          "activation": 0.69,
+          "id": "libtommath/tommath/clang-O0/109b30",
+          "name": "mp_sub_d"
+        },
+        {
+          "activation": 0.677,
+          "id": "libtommath/tommath/gcc-O0/10284d",
+          "name": "mp_dr_reduce"
+        },
+        {
+          "activation": 0.676,
+          "id": "libtommath/tommath/clang-O0/10e810",
+          "name": "s_mp_mul"
+        },
+        {
+          "activation": 0.671,
+          "id": "libtommath/tommath/gcc-O0/1017ff",
+          "name": "mp_and"
+        },
+        {
+          "activation": 0.648,
+          "id": "libtommath/tommath/clang-O0/104ef0",
+          "name": "mp_montgomery_reduce"
+        }
+      ],
+      "top_tokens": [
+        {
+          "base_rate": 0.048,
+          "count": 38,
+          "precision": 0.6909,
+          "recall": 0.1583,
+          "token": "mp"
+        },
+        {
+          "base_rate": 0.021,
+          "count": 22,
+          "precision": 0.4,
+          "recall": 0.2095,
+          "token": "s"
+        },
+        {
+          "base_rate": 0.0056,
+          "count": 8,
+          "precision": 0.1455,
+          "recall": 0.2857,
+          "token": "mul"
+        },
+        {
+          "base_rate": 0.0166,
+          "count": 5,
+          "precision": 0.0909,
+          "recall": 0.0602,
+          "token": "add"
+        },
+        {
+          "base_rate": 0.013,
+          "count": 5,
+          "precision": 0.0909,
+          "recall": 0.0769,
+          "token": "d"
+        }
+      ]
+    },
+    {
+      "feature": 1413,
+      "fires_on": 12,
+      "selection_score": 0.6549,
+      "top_functions": [
+        {
+          "activation": 1.511,
+          "id": "lua/lua/clang-O0/1249d0",
+          "name": "lua_o_tostringbuff"
+        },
+        {
+          "activation": 1.157,
+          "id": "lua/lua/gcc-O2/131f10",
+          "name": "lua_v_concat"
+        },
+        {
+          "activation": 0.696,
+          "id": "lua/lua/clang-O2/12ba60",
+          "name": "lua_h_resize"
+        },
+        {
+          "activation": 0.504,
+          "id": "wren/wren/clang-O2/113210",
+          "name": "wren_num_to_string"
+        },
+        {
+          "activation": 0.38,
+          "id": "quirc/quirc/gcc-O0/1064bb",
+          "name": "record_qr_grid"
+        },
+        {
+          "activation": 0.367,
+          "id": "lua/lua/gcc-O0/128df5",
+          "name": "lua_o_pushvfstring"
+        },
+        {
+          "activation": 0.353,
+          "id": "lua/lua/clang-O0/13bac0",
+          "name": "lua_v_concat"
+        },
+        {
+          "activation": 0.34,
+          "id": "hoedown/hoedown/clang-O0/104090",
+          "name": "is_footnote"
+        },
+        {
+          "activation": 0.305,
+          "id": "lua/lua/clang-O2/132d30",
+          "name": "lua_v_concat"
+        },
+        {
+          "activation": 0.264,
+          "id": "lua/lua/gcc-O2/12bdd0",
+          "name": "lua_h_resize"
+        },
+        {
+          "activation": 0.189,
+          "id": "lua/lua/gcc-O2/120920",
+          "name": "lua_o_chunkid"
+        },
+        {
+          "activation": 0.179,
+          "id": "lua/lua/gcc-O2/1334f0",
+          "name": "lua_v_objlen"
+        }
+      ],
+      "top_tokens": [
+        {
+          "base_rate": 0.1268,
+          "count": 9,
+          "precision": 0.75,
+          "recall": 0.0142,
+          "token": "lua"
+        }
+      ]
+    },
+    {
+      "feature": 936,
+      "fires_on": 12,
+      "selection_score": 0.6356,
+      "top_functions": [
+        {
+          "activation": 1.596,
+          "id": "mpack/mpack/gcc-O2/1098f0",
+          "name": "mpack_write_map_notrack"
+        },
+        {
+          "activation": 1.522,
+          "id": "mpack/mpack/gcc-O2/1097e0",
+          "name": "mpack_write_array_notrack"
+        },
+        {
+          "activation": 1.28,
+          "id": "mpack/mpack/gcc-O2/109b60",
+          "name": "mpack_start_bin_notrack"
+        },
+        {
+          "activation": 1.096,
+          "id": "mpack/mpack/clang-O2/1094a0",
+          "name": "mpack_write_map_notrack"
+        },
+        {
+          "activation": 0.666,
+          "id": "mpack/mpack/clang-O2/108b20",
+          "name": "mpack_write_u64"
+        },
+        {
+          "activation": 0.657,
+          "id": "mpack/mpack/gcc-O2/10ab30",
+          "name": "mpack_write_u64"
+        },
+        {
+          "activation": 0.537,
+          "id": "chibicc/chibicc/gcc-O2/109ba0",
+          "name": "init_desg_expr"
+        },
+        {
+          "activation": 0.333,
+          "id": "chipmunk/chipmunk/gcc-O2/107dd0",
+          "name": "cp_body_remove_constraint"
+        },
+        {
+          "activation": 0.33,
+          "id": "hoedown/hoedown/gcc-O0/10f3ff",
+          "name": "hoedown_stack_push"
+        },
+        {
+          "activation": 0.207,
+          "id": "hoedown/hoedown/gcc-O2/10d890",
+          "name": "hoedown_stack_push"
+        },
+        {
+          "activation": 0.161,
+          "id": "mpack/mpack/gcc-O2/103590",
+          "name": "mpack_node_map_uint_impl"
+        },
+        {
+          "activation": 0.158,
+          "id": "mpack/mpack/clang-O0/10d770",
+          "name": "mpack_start_str_notrack"
+        }
+      ],
+      "top_tokens": [
+        {
+          "base_rate": 0.0466,
+          "count": 8,
+          "precision": 0.6667,
+          "recall": 0.0343,
+          "token": "mpack"
+        },
+        {
+          "base_rate": 0.0016,
+          "count": 5,
+          "precision": 0.4167,
+          "recall": 0.625,
+          "token": "notrack"
+        },
+        {
+          "base_rate": 0.0074,
+          "count": 5,
+          "precision": 0.4167,
+          "recall": 0.1351,
+          "token": "write"
+        }
+      ]
+    },
+    {
+      "feature": 3506,
+      "fires_on": 11,
+      "selection_score": 0.6313,
+      "top_functions": [
+        {
+          "activation": 2.679,
+          "id": "chipmunk/chipmunk/clang-O0/1022e0",
+          "name": "cp_message"
+        },
+        {
+          "activation": 1.725,
+          "id": "chipmunk/chipmunk/gcc-O0/1029f2",
+          "name": "cp_message"
+        },
+        {
+          "activation": 0.594,
+          "id": "kissfft/kissfft/clang-O2/104d00",
+          "name": "kiss_fftnd_alloc"
+        },
+        {
+          "activation": 0.544,
+          "id": "clox/clox/gcc-O2/101700",
+          "name": "error_at"
+        },
+        {
+          "activation": 0.529,
+          "id": "clox/clox/clang-O0/101df0",
+          "name": "error_at"
+        },
+        {
+          "activation": 0.49,
+          "id": "clox/clox/clang-O2/1011b0",
+          "name": "runtime_error"
+        },
+        {
+          "activation": 0.42,
+          "id": "clox/clox/clang-O2/102740",
+          "name": "error_at"
+        },
+        {
+          "activation": 0.366,
+          "id": "clox/clox/clang-O0/107520",
+          "name": "runtime_error"
+        },
+        {
+          "activation": 0.352,
+          "id": "lua/lua/gcc-O0/10dba3",
+          "name": "warnfon"
+        },
+        {
+          "activation": 0.306,
+          "id": "wren/wren/clang-O2/107720",
+          "name": "lex_error"
+        },
+        {
+          "activation": 0.301,
+          "id": "clox/clox/gcc-O2/106630",
+          "name": "runtime_error"
+        }
+      ],
+      "top_tokens": [
+        {
+          "base_rate": 0.008,
+          "count": 7,
+          "precision": 0.6364,
+          "recall": 0.175,
+          "token": "error"
+        }
+      ]
+    },
+    {
+      "feature": 3073,
+      "fires_on": 14,
+      "selection_score": 0.6129,
+      "top_functions": [
+        {
+          "activation": 1.292,
+          "id": "mpack/mpack/gcc-O0/101b1f",
+          "name": "mpack_expect_native_u8"
+        },
+        {
+          "activation": 1.17,
+          "id": "mpack/mpack/clang-O0/102ce0",
+          "name": "mpack_expect_native_u16"
+        },
+        {
+          "activation": 1.032,
+          "id": "mpack/mpack/clang-O0/102d50",
+          "name": "mpack_expect_native_u32"
+        },
+        {
+          "activation": 0.686,
+          "id": "lua/lua/gcc-O0/11e1ea",
+          "name": "propagatemark"
+        },
+        {
+          "activation": 0.64,
+          "id": "parson/parson/gcc-O0/102dd7",
+          "name": "json_array_add"
+        },
+        {
+          "activation": 0.398,
+          "id": "mpack/mpack/gcc-O0/109f5f",
+          "name": "mpack_reader_remaining"
+        },
+        {
+          "activation": 0.338,
+          "id": "mpack/mpack/gcc-O0/101fec",
+          "name": "mpack_expect_i64"
+        },
+        {
+          "activation": 0.228,
+          "id": "clox/clox/clang-O0/105100",
+          "name": "peek_next"
+        },
+        {
+          "activation": 0.225,
+          "id": "mpack/mpack/gcc-O0/10b6b1",
+          "name": "mpack_read_tag"
+        },
+        {
+          "activation": 0.22,
+          "id": "mpack/mpack/gcc-O0/10539a",
+          "name": "mpack_tree_try_parse"
+        },
+        {
+          "activation": 0.179,
+          "id": "mpack/mpack/gcc-O0/10aabb",
+          "name": "mpack_read_bytes_inplace_notrack"
+        },
+        {
+          "activation": 0.174,
+          "id": "clox/clox/gcc-O0/105530",
+          "name": "peek_next"
+        },
+        {
+          "activation": 0.167,
+          "id": "wren/wren/gcc-O0/10658a",
+          "name": "end_compiler"
+        },
+        {
+          "activation": 0.153,
+          "id": "mpack/mpack/gcc-O0/1079fa",
+          "name": "mpack_node_u64"
+        }
+      ],
+      "top_tokens": [
+        {
+          "base_rate": 0.0466,
+          "count": 9,
+          "precision": 0.6429,
+          "recall": 0.0386,
+          "token": "mpack"
+        }
+      ]
+    },
+    {
+      "feature": 2948,
+      "fires_on": 13,
+      "selection_score": 0.6084,
+      "top_functions": [
+        {
+          "activation": 1.67,
+          "id": "chipmunk/chipmunk/clang-O2/117ee0",
+          "name": "cp_body_activate_static"
+        },
+        {
+          "activation": 1.622,
+          "id": "chipmunk/chipmunk/gcc-O2/11b180",
+          "name": "cp_body_activate_static"
+        },
+        {
+          "activation": 1.568,
+          "id": "chipmunk/chipmunk/clang-O0/126650",
+          "name": "cp_body_activate_static"
+        },
+        {
+          "activation": 1.5,
+          "id": "chipmunk/chipmunk/gcc-O0/12ea51",
+          "name": "cp_body_activate_static"
+        },
+        {
+          "activation": 0.673,
+          "id": "chipmunk/chipmunk/clang-O2/118500",
+          "name": "cp_space_deactivate_body"
+        },
+        {
+          "activation": 0.643,
+          "id": "chipmunk/chipmunk/clang-O2/117db0",
+          "name": "cp_body_activate"
+        },
+        {
+          "activation": 0.575,
+          "id": "chipmunk/chipmunk/clang-O2/117b40",
+          "name": "cp_space_activate_body"
+        },
+        {
+          "activation": 0.356,
+          "id": "chipmunk/chipmunk/gcc-O0/12e2bc",
+          "name": "cp_space_activate_body"
+        },
+        {
+          "activation": 0.305,
+          "id": "wren/wren/gcc-O2/106a60",
+          "name": "finish_argument_list"
+        },
+        {
+          "activation": 0.241,
+          "id": "lua/lua/gcc-O2/116ba0",
+          "name": "lua_f_closeupval"
+        },
+        {
+          "activation": 0.237,
+          "id": "wren/wren/clang-O0/115b00",
+          "name": "resize_map"
+        },
+        {
+          "activation": 0.164,
+          "id": "wren/wren/gcc-O0/109367",
+          "name": "declare_method"
+        },
+        {
+          "activation": 0.143,
+          "id": "wren/wren/gcc-O0/1079a3",
+          "name": "static_field"
+        }
+      ],
+      "top_tokens": [
+        {
+          "base_rate": 0.0114,
+          "count": 8,
+          "precision": 0.6154,
+          "recall": 0.1404,
+          "token": "body"
+        },
+        {
+          "base_rate": 0.0558,
+          "count": 8,
+          "precision": 0.6154,
+          "recall": 0.0287,
+          "token": "cp"
+        },
+        {
+          "base_rate": 0.0018,
+          "count": 7,
+          "precision": 0.5385,
+          "recall": 0.7778,
+          "token": "activate"
+        },
+        {
+          "base_rate": 0.0022,
+          "count": 5,
+          "precision": 0.3846,
+          "recall": 0.4545,
+          "token": "static"
+        }
+      ]
+    },
+    {
+      "feature": 1933,
+      "fires_on": 14,
+      "selection_score": 0.607,
+      "top_functions": [
+        {
+          "activation": 1.409,
+          "id": "chipmunk/chipmunk/gcc-O0/12d93f",
+          "name": "cp_space_remove_constraint"
+        },
+        {
+          "activation": 1.393,
+          "id": "chipmunk/chipmunk/gcc-O0/12d7fa",
+          "name": "cp_space_remove_body"
+        },
+        {
+          "activation": 1.218,
+          "id": "chipmunk/chipmunk/gcc-O0/12ea51",
+          "name": "cp_body_activate_static"
+        },
+        {
+          "activation": 1.107,
+          "id": "chipmunk/chipmunk/gcc-O2/11b180",
+          "name": "cp_body_activate_static"
+        },
+        {
+          "activation": 1.053,
+          "id": "chipmunk/chipmunk/clang-O0/126650",
+          "name": "cp_body_activate_static"
+        },
+        {
+          "activation": 0.999,
+          "id": "chipmunk/chipmunk/clang-O2/117ee0",
+          "name": "cp_body_activate_static"
+        },
+        {
+          "activation": 0.878,
+          "id": "chipmunk/chipmunk/gcc-O0/10a5b9",
+          "name": "cp_bb_tree_optimize"
+        },
+        {
+          "activation": 0.615,
+          "id": "lua/lua/gcc-O0/12b106",
+          "name": "allocupvalue"
+        },
+        {
+          "activation": 0.533,
+          "id": "lua/lua/clang-O0/126d10",
+          "name": "allocupvalue"
+        },
+        {
+          "activation": 0.298,
+          "id": "clox/clox/gcc-O0/1033fc",
+          "name": "return_statement"
+        },
+        {
+          "activation": 0.264,
+          "id": "hoedown/hoedown/clang-O2/102ff0",
+          "name": "hoedown_buffer_putf"
+        },
+        {
+          "activation": 0.252,
+          "id": "chipmunk/chipmunk/clang-O2/117db0",
+          "name": "cp_body_activate"
+        },
+        {
+          "activation": 0.24,
+          "id": "clox/clox/clang-O0/103190",
+          "name": "return_statement"
+        },
+        {
+          "activation": 0.185,
+          "id": "chipmunk/chipmunk/clang-O0/125e40",
+          "name": "cp_space_reindex_shape"
+        }
+      ],
+      "top_tokens": [
+        {
+          "base_rate": 0.0558,
+          "count": 9,
+          "precision": 0.6429,
+          "recall": 0.0323,
+          "token": "cp"
+        },
+        {
+          "base_rate": 0.0114,
+          "count": 6,
+          "precision": 0.4286,
+          "recall": 0.1053,
+          "token": "body"
+        },
+        {
+          "base_rate": 0.0018,
+          "count": 5,
+          "precision": 0.3571,
+          "recall": 0.5556,
+          "token": "activate"
+        }
+      ]
+    },
+    {
+      "feature": 217,
+      "fires_on": 40,
+      "selection_score": 0.607,
+      "top_functions": [
+        {
+          "activation": 1.857,
+          "id": "chipmunk/chipmunk/gcc-O0/1297a5",
+          "name": "cp_segment_shape_get_b"
+        },
+        {
+          "activation": 1.785,
+          "id": "chipmunk/chipmunk/gcc-O0/1284ff",
+          "name": "cp_circle_shape_get_offset"
+        },
+        {
+          "activation": 1.396,
+          "id": "chibicc/chibicc/gcc-O2/108880",
+          "name": "hashmap_test"
+        },
+        {
+          "activation": 1.243,
+          "id": "chipmunk/chipmunk/gcc-O0/11f601",
+          "name": "cp_pivot_joint_get_anchor_b"
+        },
+        {
+          "activation": 1.237,
+          "id": "chipmunk/chipmunk/clang-O0/1177a0",
+          "name": "cp_pin_joint_get_anchor_a"
+        },
+        {
+          "activation": 1.233,
+          "id": "chipmunk/chipmunk/gcc-O0/11da5c",
+          "name": "cp_pin_joint_get_anchor_b"
+        },
+        {
+          "activation": 1.208,
+          "id": "chipmunk/chipmunk/clang-O0/1109f0",
+          "name": "cp_damped_spring_get_anchor_a"
+        },
+        {
+          "activation": 1.19,
+          "id": "chipmunk/chipmunk/gcc-O0/11d951",
+          "name": "cp_pin_joint_get_anchor_a"
+        },
+        {
+          "activation": 1.183,
+          "id": "chipmunk/chipmunk/gcc-O0/117ee9",
+          "name": "cp_groove_joint_get_groove_a"
+        },
+        {
+          "activation": 1.18,
+          "id": "chipmunk/chipmunk/gcc-O0/121d96",
+          "name": "cp_poly_shape_get_vert"
+        },
+        {
+          "activation": 1.146,
+          "id": "chipmunk/chipmunk/gcc-O0/1152c2",
+          "name": "cp_damped_spring_get_anchor_b"
+        },
+        {
+          "activation": 1.135,
+          "id": "chipmunk/chipmunk/clang-O0/11eca0",
+          "name": "cp_rotary_limit_joint_get_min"
+        },
+        {
+          "activation": 1.124,
+          "id": "chipmunk/chipmunk/clang-O0/11e1f0",
+          "name": "cp_ratchet_joint_get_angle"
+        },
+        {
+          "activation": 0.937,
+          "id": "chipmunk/chipmunk/gcc-O0/125dbe",
+          "name": "cp_rotary_limit_joint_get_max"
+        },
+        {
+          "activation": 0.931,
+          "id": "chipmunk/chipmunk/gcc-O0/115df3",
+          "name": "cp_gear_joint_get_ratio"
+        },
+        {
+          "activation": 0.9,
+          "id": "chipmunk/chipmunk/gcc-O0/113a6b",
+          "name": "cp_damped_rotary_spring_get_stiffness"
+        },
+        {
+          "activation": 0.896,
+          "id": "chipmunk/chipmunk/gcc-O0/125248",
+          "name": "cp_ratchet_joint_get_phase"
+        },
+        {
+          "activation": 0.542,
+          "id": "qrcodegen/qrcodegen/gcc-O2/101af0",
+          "name": "num_char_count_bits"
+        },
+        {
+          "activation": 0.511,
+          "id": "qrcodegen/qrcodegen/gcc-O0/103833",
+          "name": "qrcodegen_get_size"
+        },
+        {
+          "activation": 0.481,
+          "id": "qrcodegen/qrcodegen/clang-O0/1038e0",
+          "name": "qrcodegen_get_size"
+        }
+      ],
+      "top_tokens": [
+        {
+          "base_rate": 0.0288,
+          "count": 25,
+          "precision": 0.625,
+          "recall": 0.1736,
+          "token": "get"
+        },
+        {
+          "base_rate": 0.0558,
+          "count": 20,
+          "precision": 0.5,
+          "recall": 0.0717,
+          "token": "cp"
+        },
+        {
+          "base_rate": 0.0048,
+          "count": 10,
+          "precision": 0.25,
+          "recall": 0.4167,
+          "token": "joint"
+        },
+        {
+          "base_rate": 0.008,
+          "count": 8,
+          "precision": 0.2,
+          "recall": 0.2,
+          "token": "qrcodegen"
+        },
+        {
+          "base_rate": 0.0018,
+          "count": 6,
+          "precision": 0.15,
+          "recall": 0.6667,
+          "token": "anchor"
+        }
+      ]
+    }
+  ],
+  "label": "preliminary",
+  "layer": 12,
+  "model": "Qwen/Qwen2.5-Coder-0.5B-Instruct + LoRA (mvp run (single 6 GB laptop GPU, time-capped))",
+  "n_fit_functions": 4185,
+  "n_heldout_functions": 815,
+  "position": "last prompt token",
+  "sae": {
+    "dead_feature_fraction": 0.3884,
+    "epochs": 40,
+    "fit": {
+      "fraction_variance_explained": 0.9626,
+      "l0_mean": 32.0,
+      "mean_cosine": 0.9995,
+      "n": 4185,
+      "normalized_mse": 0.001044
+    },
+    "heldout": {
+      "fraction_variance_explained": 0.7688,
+      "l0_mean": 32.0,
+      "mean_cosine": 0.996,
+      "n": 815,
+      "normalized_mse": 0.007849
+    },
+    "k": 32,
+    "width": 4096
+  },
+  "splice_in": {
+    "clean": {
+      "exact_match": 0.045,
+      "f1": 0.157762,
+      "n": 200,
+      "precision": 0.159333,
+      "recall": 0.1675
+    },
+    "exact_match_drop": 0.0,
+    "f1_drop": 0.001,
+    "mean_ablation_control": {
+      "exact_match": 0.035,
+      "f1": 0.154274,
+      "n": 200,
+      "precision": 0.152,
+      "recall": 0.17
+    },
+    "n": 200,
+    "sae_reconstruction": {
+      "exact_match": 0.045,
+      "f1": 0.156762,
+      "n": 200,
+      "precision": 0.157667,
+      "recall": 0.1675
+    }
+  }
+}

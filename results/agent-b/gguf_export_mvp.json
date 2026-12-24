@@ -1,0 +1,62 @@
+{
+  "adapter": "/home/pranav/stripped-name-recovery/models/mvp/adapter",
+  "base": "Qwen/Qwen2.5-Coder-0.5B-Instruct",
+  "export_config": "configs/export.yaml",
+  "files": {
+    "F16": {
+      "MiB": 948.1,
+      "bytes": 994156512,
+      "path": "models/agent-b/mvp/namerec-mvp-f16.gguf",
+      "ratio_vs_F16": 1.0,
+      "sha256": "f5a64936b995d1519a474b8c48e579af563cdd309cf9b9fa3caed4b9a58b62be"
+    },
+    "Q4_K_M": {
+      "MiB": 379.38,
+      "bits_per_weight": 6.35,
+      "bytes": 397807584,
+      "fallback_tensors": 144,
+      "n_tensors": 290,
+      "path": "models/agent-b/mvp/namerec-mvp-q4_k_m.gguf",
+      "ratio_vs_F16": 0.4001,
+      "sha256": "a5807ed563e24a964041f8c320e2d8242f6981859f7dbff7948f67b4422c4d30",
+      "tensor_types": {
+        "f32": 121,
+        "q4_K": 12,
+        "q5_0": 132,
+        "q6_K": 12,
+        "q8_0": 13
+      }
+    },
+    "Q8_0": {
+      "MiB": 506.47,
+      "bits_per_weight": 8.5,
+      "bytes": 531067872,
+      "fallback_tensors": 0,
+      "n_tensors": 290,
+      "path": "models/agent-b/mvp/namerec-mvp-q8_0.gguf",
+      "ratio_vs_F16": 0.5342,
+      "sha256": "04666184b5af7ceec8ffbad6a6a9dcc3640341b78ccb6bf984edc086a4a8f569",
+      "tensor_types": {
+        "f32": 121,
+        "q8_0": 169
+      }
+    },
+    "merged_hf_fp16": {
+      "MiB": 953.22,
+      "bytes": 999524312,
+      "path": "models/agent-b/mvp/merged-fp16",
+      "ratio_vs_F16": 1.0054
+    }
+  },
+  "llama_cpp_tag": "b12651",
+  "llama_cpp_tag_checked": "b12651",
+  "note": "merged on CPU in fp32, saved fp16; GGUF converted with llama.cpp convert_hf_to_gguf.py (--outtype f16) and quantised with llama-quantize from the pinned tag.",
+  "pipeline_config": "configs/mvp.yaml",
+  "tag": "mvp",
+  "timings": {
+    "convert_s": 48.2,
+    "merge_s": 6.8,
+    "quantize_Q4_K_M_s": 4.9,
+    "quantize_Q8_0_s": 4.2
+  }
+}

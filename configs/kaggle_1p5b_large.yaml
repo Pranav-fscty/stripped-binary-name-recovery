@@ -1,0 +1,92 @@
+# Qwen2.5-Coder-1.5B QLoRA on one Kaggle T4 (16 GB, Turing: fp16 + loss scaling, no bf16), large corpus,
+# string dropout 0.5 (as configs/large_dropout.yaml), 1 epoch. Expected to need 2 sessions: each stops at
+# time_cap_minutes and the next resumes from the checkpoint in the previous version's output (docs/KAGGLE.md).
+# Adoption rule fixed before the run: DECISIONS #84.
+name: kaggle_1p5b_large
+data_from: large             # dataset from the large corpus: make package-kaggle KAGGLE_CONFIG=configs/large.yaml
+# Same local layout as large_full.yaml (data_large/large/dataset), so `make eval` / `rescore` find the data
+# after the adapter is downloaded. On Kaggle the notebook stages the dataset into the same relative path.
+dirs: {data: data_large, builds: builds_large, split_file: splits/large/split.json}
+catalog: projects.yaml
+seed: 1234
+write_sample: false
+projects: [kilo, cjson, parson, zlib, lua, linenoise, sds, libtommath, crypto-algorithms, btree, hashmap, http-parser, clox, chibicc, yyjson, genann, tinyexpr, qrcodegen, quirc, monocypher, lzfse, utf8proc, md4c, hoedown, tomlc99, rax, kissfft, chipmunk, mpack, wren]
+
+build:
+  compilers: [gcc, clang]
+  opt_levels: [O0, O2]
+  extra_opt_levels: []
+
+decompile:
+  workers: auto
+  jvm_heap_gb: 1
+  binary_timeout_s: 900
+  timeout_s: 30
+
+clean:
+  min_body_lines: 3
+
+split: {train: 0.70, val: 0.15, test: 0.15}
+
+model:
+  base: Qwen/Qwen2.5-Coder-1.5B-Instruct
+  revision: main
+  load_in_4bit: true         # nf4 base weights (~1.2 GB); compute dtype fp16 on a T4 (the notebook forces it)
+  max_code_tokens: 1024
+  max_imports: 20
+  max_strings: 10
+  max_string_chars: 80
+  max_new_tokens: 16
+  eval_batch_size: 16        # generation only; 16 GB leaves plenty of room for a 1.5B 4-bit model
+
+train:
+  label: kaggle T4 1.5B, large corpus + string dropout 0.5 (QLoRA, fp16, 1 epoch)
+  seed: 1234
+  max_steps: 100000          # epochs bound the run
+  epochs: 1
+  string_dropout_p: 0.5      # training only; val and test are read unchanged (DECISIONS #80)
+  batch_size: 4              # effective batch 8, same as the MVP runs
+  grad_accum: 2
+  lr: 2.0e-4
+  lora_r: 16
+  lora_alpha: 32
+  lora_dropout: 0.05
+  lora_targets: [q_proj, k_proj, v_proj, o_proj, gate_proj, up_proj, down_proj]
+  gradient_checkpointing: true
+  # Per-session training budget. Kaggle stops a GPU session at 12 h; 540 min leaves ~3 h for setup,
+  # model download, validation generation, the test evaluation and zipping, so even the session that
+  # finishes training stays under 12 h. The training code counts elapsed time across resumes, so the
+  # notebook adds the minutes already spent in earlier sessions to this value (each session gets its own
+  # 540 min). A session stopped by the cap skips the test evaluation (the adapter is mid-epoch).
+  time_cap_minutes: 540
+  checkpoint_every: 500      # optimiser steps (5503 in the epoch); written under /kaggle/working, restored next session
+  resume: true
+  eval_each_epoch: true      # val loss + greedy generation on val (raw and masked); best epoch kept
+  val_eval_samples: 1500    # cap per-epoch validation generation on the bigger val split
+  val_loss_samples: 200
+  max_train_samples: null
+
+eval:
+  max_test_samples: null     # full test set
+  compare_to: null           # different test set from MVP; compare on the MVP subset after download
+
+baselines:
+  zero_shot_samples: 300
+
+plugin:
+  confidence_threshold: -1.0
+  variant: [gcc, O2]
+
+interp:
+  label: preliminary
+  layer: 14
+  max_functions: 5000
+  sae_width: 4096
+  sae_k: 32
+  sae_epochs: 40
+  sae_lr: 1.0e-3
+  eval_functions: 200
+  top_features: 20
+  ablate_features: 5
+  min_feature_fires: 10
+  min_token_count: 5

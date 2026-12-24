@@ -1,0 +1,248 @@
+{
+  "build": {
+    "binaries": 800,
+    "failed": 0,
+    "failure_rate": 0.0
+  },
+  "catalog": {
+    "candidates_probed": 301,
+    "capped_out_smallest": [
+      "8086tiny",
+      "c-timestamp",
+      "cbuffer-willemt",
+      "commander",
+      "easylogger",
+      "gifenc",
+      "hash-clibs",
+      "hashset-c",
+      "inih",
+      "json-parser",
+      "lacc",
+      "libco-higan",
+      "libhydrogen",
+      "list-clibs",
+      "loom",
+      "lsh",
+      "minheap",
+      "parg",
+      "picoev",
+      "picohttpparser",
+      "ring-buffer",
+      "rxi-ini",
+      "rxi-log",
+      "rxi-map",
+      "rxi-vec",
+      "sha1dc",
+      "tiny-sha3",
+      "tinywav"
+    ],
+    "dropped_by_reason": {
+      "does not compile standalone / no C sources": {
+        "n": 35,
+        "projects": [
+          "bfs",
+          "blake3",
+          "c-vector",
+          "civetweb",
+          "clib-cli",
+          "cmbacktrace",
+          "crc32c",
+          "cuckoo-filter",
+          "discount",
+          "divsufsort",
+          "entr",
+          "flashdb",
+          "ibara-m4",
+          "ibara-yacc",
+          "iniparser",
+          "libdivide",
+          "llhttp",
+          "llm-c",
+          "lwdtc",
+          "lwgps",
+          "lwjson",
+          "lwprintf",
+          "lwshell",
+          "lzav",
+          "minimp4",
+          "miniz",
+          "pocketpy",
+          "rv32emu",
+          "semu",
+          "shecc",
+          "sss-shamir",
+          "tinycbor",
+          "tinylisp",
+          "tre",
+          "ubjsonc"
+        ]
+      },
+      "does not link standalone": {
+        "n": 6,
+        "projects": [
+          "c-hashmap-petewarden",
+          "dht-jech",
+          "eyalroz-printf",
+          "mpaland-printf",
+          "sfud",
+          "unity-test"
+        ]
+      },
+      "licence not permissive (GPL/LGPL family)": {
+        "n": 20,
+        "projects": [
+          "bas55",
+          "bbc-chess",
+          "c4",
+          "collections-c",
+          "doomgeneric",
+          "elk",
+          "hexedit0r",
+          "libcsv",
+          "libjson-vincenthz",
+          "libulz",
+          "mbedtls",
+          "mjs",
+          "mongoose",
+          "simple-vm",
+          "slre",
+          "tinyhttpd",
+          "tulipindicators",
+          "write-a-c-interpreter",
+          "wsserver",
+          "zstd"
+        ]
+      },
+      "licence unknown": {
+        "n": 22,
+        "projects": [
+          "buffer-clibs",
+          "cephes",
+          "ed25519-donna",
+          "fatfs",
+          "http-client-c",
+          "lcc",
+          "libccd",
+          "lizard",
+          "lzma-sdk",
+          "mujs",
+          "multipart-parser",
+          "paho-mqtt-embedded",
+          "picojpeg",
+          "pl-mpeg",
+          "poly1305-donna",
+          "pv",
+          "scrypt-jane",
+          "sha1-clibs",
+          "spsc-queue",
+          "uip",
+          "zhicheng-base64",
+          "zork-c"
+        ]
+      },
+      "repository not found": {
+        "n": 13,
+        "projects": [
+          "base85",
+          "bearssl-mirror",
+          "bson-mini",
+          "cpuimage-stackblur",
+          "hashdb",
+          "ii",
+          "lz77-cpuimage",
+          "mkdirp-clibs",
+          "pluscodes",
+          "sblist",
+          "sic",
+          "strbuf",
+          "trie-c"
+        ]
+      },
+      "too few functions (<15 at gcc -O0)": {
+        "n": 19,
+        "projects": [
+          "awk-onetrue",
+          "b64-c",
+          "bin2c",
+          "brainfuck-kgabis",
+          "dhara",
+          "getopt-port",
+          "howerj-subleq",
+          "infgen",
+          "libbloom",
+          "libcpuid",
+          "mbrossard-threadpool",
+          "murmur3",
+          "rxi-sfd",
+          "sha-2-amosnier",
+          "siphash",
+          "smaz",
+          "umm-malloc",
+          "usockets",
+          "whereami"
+        ]
+      }
+    },
+    "licences_selected": {
+      "0BSD": 1,
+      "Apache-2.0": 14,
+      "BSD-2-Clause": 27,
+      "BSD-3-Clause": 23,
+      "CC0-1.0": 5,
+      "ISC": 7,
+      "MIT": 93,
+      "MIT-0": 1,
+      "OpenLDAP": 1,
+      "Public-Domain": 5,
+      "Unlicense": 12,
+      "Zlib": 11
+    },
+    "mvp_catalog_projects_kept": 42,
+    "n_selected": 200,
+    "probe_dropped": 115,
+    "probe_ok": 186
+  },
+  "dataset": {
+    "functions": {
+      "test": 10135,
+      "train": 44022,
+      "val": 5450
+    },
+    "label_coverage": 0.997588,
+    "n_projects": {
+      "test": 30,
+      "train": 140,
+      "val": 30
+    }
+  },
+  "decompile": {
+    "binaries": 800,
+    "failed": 0,
+    "failure_rate": 0.0,
+    "workers": 3
+  },
+  "decompile_attempt1": {
+    "binaries": 52,
+    "seconds": 2334,
+    "workers": 1
+  },
+  "stage_seconds_active": {
+    "build": 1900.2,
+    "corpus": 1.1,
+    "dataset": 104.7,
+    "decompile": 15378.5
+  },
+  "stage_seconds_wall": {
+    "build": 1900.2,
+    "corpus": 1.1,
+    "dataset": 104.7,
+    "decompile": 26942.5
+  },
+  "suspension_measurement": {
+    "measured_at": "2026-12-10T16:42Z",
+    "process_etime_s": 4689,
+    "wall_s": 18587
+  },
+  "timing_note": "timings.json uses wall time; the VM was suspended 13898 s during decompile, subtracted in stage_seconds_active, which also adds decompile attempt 1 (52 binaries, 2334 s, 1 worker)",
+  "validation_passed": true
+}

@@ -1,0 +1,83 @@
+# MVP dataset, full local training run: no wall-clock cap, 3 epochs, validation after every epoch,
+# the adapter with the best validation masked subtoken F1 is kept, resumable checkpoints.
+# Reuses the `mvp` dataset and frozen split (data_from), so the test set is identical to the 30-min run.
+# Run: make train eval CONFIG=configs/mvp_full.yaml  (re-running `train` resumes from the last checkpoint)
+name: mvp_full
+data_from: mvp
+catalog: projects.yaml
+seed: 1234
+write_sample: false
+projects: [kilo, cjson, parson, zlib, lua, linenoise, sds, libtommath, crypto-algorithms, btree, hashmap, http-parser, clox, chibicc, yyjson, genann, tinyexpr, qrcodegen, quirc, monocypher, lzfse, utf8proc, md4c, hoedown, tomlc99, rax, kissfft, chipmunk, mpack, wren]
+
+build:
+  compilers: [gcc, clang]
+  opt_levels: [O0, O2]
+  extra_opt_levels: []       # set to [O1, O3] to enable the larger matrix
+
+decompile:
+  workers: auto
+  jvm_heap_gb: 1
+  binary_timeout_s: 900      # wall-clock limit per binary (whole Ghidra process is killed)
+  timeout_s: 30              # per-function decompiler timeout; functions over it are dropped
+
+clean:
+  min_body_lines: 3
+
+split: {train: 0.70, val: 0.15, test: 0.15}
+
+model:
+  base: Qwen/Qwen2.5-Coder-0.5B-Instruct
+  revision: main
+  load_in_4bit: true
+  max_code_tokens: 1024
+  max_imports: 20
+  max_strings: 10
+  max_string_chars: 80
+  max_new_tokens: 16
+  eval_batch_size: 8
+
+train:
+  label: mvp full run (RTX 4050 6 GB, 3 epochs, best epoch by val masked F1)
+  seed: 1234
+  max_steps: 100000
+  epochs: 3
+  batch_size: 2              # small micro-batch + accumulation: effective batch 8, as in the 30-min run
+  grad_accum: 4
+  lr: 2.0e-4
+  lora_r: 16
+  lora_alpha: 32
+  lora_dropout: 0.05
+  lora_targets: [q_proj, k_proj, v_proj, o_proj]
+  gradient_checkpointing: true
+  time_cap_minutes: null     # no cap
+  checkpoint_every: 200      # optimiser steps; `train` resumes from models/mvp_full/checkpoint
+  resume: true
+  eval_each_epoch: true      # val loss + greedy generation on the val split (raw and string-masked)
+  val_eval_samples: null     # all validation functions
+  val_loss_samples: 200
+  max_train_samples: null
+
+eval:
+  max_test_samples: null     # full test set
+  compare_to: mvp            # paired bootstrap difference against this run's predictions
+
+baselines:
+  zero_shot_samples: 300
+
+plugin:
+  confidence_threshold: -1.0
+  variant: [gcc, O2]
+
+interp:
+  label: preliminary
+  layer: 12
+  max_functions: 5000
+  sae_width: 4096
+  sae_k: 32
+  sae_epochs: 40
+  sae_lr: 1.0e-3
+  eval_functions: 200
+  top_features: 20
+  ablate_features: 5
+  min_feature_fires: 10
+  min_token_count: 5

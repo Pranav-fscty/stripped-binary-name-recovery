@@ -1,0 +1,726 @@
+{
+  "ablation_note": "ablation subtracts the feature's decoder contribution at the last prompt token; control subtracts the strongest other active feature instead. Functions are the feature's top activations and may include train functions.",
+  "ablations": [
+    {
+      "feature": 42,
+      "n_functions": 6,
+      "predictions_changed_ablation": 0.1667,
+      "predictions_changed_control": 0.1667,
+      "token": "enable",
+      "token_in_prediction_after_ablation": 0.0,
+      "token_in_prediction_after_control": 0.0,
+      "token_in_prediction_before": 0.0
+    },
+    {
+      "feature": 432,
+      "n_functions": 9,
+      "predictions_changed_ablation": 0.0,
+      "predictions_changed_control": 0.0,
+      "token": "editor",
+      "token_in_prediction_after_ablation": 1.0,
+      "token_in_prediction_after_control": 1.0,
+      "token_in_prediction_before": 1.0
+    },
+    {
+      "feature": 63,
+      "n_functions": 6,
+      "predictions_changed_ablation": 0.0,
+      "predictions_changed_control": 0.0,
+      "token": "editor",
+      "token_in_prediction_after_ablation": 1.0,
+      "token_in_prediction_after_control": 1.0,
+      "token_in_prediction_before": 1.0
+    },
+    {
+      "feature": 482,
+      "n_functions": 6,
+      "predictions_changed_ablation": 0.0,
+      "predictions_changed_control": 0.1667,
+      "token": "editor",
+      "token_in_prediction_after_ablation": 1.0,
+      "token_in_prediction_after_control": 1.0,
+      "token_in_prediction_before": 1.0
+    },
+    {
+      "feature": 22,
+      "n_functions": 5,
+      "predictions_changed_ablation": 0.0,
+      "predictions_changed_control": 0.0,
+      "token": "editor",
+      "token_in_prediction_after_ablation": 1.0,
+      "token_in_prediction_after_control": 1.0,
+      "token_in_prediction_before": 1.0
+    }
+  ],
+  "d_model": 896,
+  "feature_selection": "features firing on >= 5 functions, ranked by precision*(1-base_rate) of their best name subtoken (token count >= 3)",
+  "features": [
+    {
+      "feature": 42,
+      "fires_on": 6,
+      "selection_score": 0.6547,
+      "top_functions": [
+        {
+          "activation": 0.387,
+          "id": "kilo/kilo/gcc-O2/102850",
+          "name": "enable_raw_mode"
+        },
+        {
+          "activation": 0.361,
+          "id": "kilo/kilo/gcc-O0/1025fa",
+          "name": "enable_raw_mode"
+        },
+        {
+          "activation": 0.275,
+          "id": "kilo/kilo/clang-O2/1023c0",
+          "name": "enable_raw_mode"
+        },
+        {
+          "activation": 0.257,
+          "id": "kilo/kilo/gcc-O2/102c50",
+          "name": "get_window_size"
+        },
+        {
+          "activation": 0.191,
+          "id": "kilo/kilo/clang-O0/1023b0",
+          "name": "enable_raw_mode"
+        },
+        {
+          "activation": 0.17,
+          "id": "parson/parson/gcc-O0/103f87",
+          "name": "parse_number_value"
+        }
+      ],
+      "top_tokens": [
+        {
+          "base_rate": 0.018,
+          "count": 4,
+          "precision": 0.6667,
+          "recall": 1.0,
+          "token": "enable"
+        },
+        {
+          "base_rate": 0.0225,
+          "count": 4,
+          "precision": 0.6667,
+          "recall": 0.8,
+          "token": "mode"
+        },
+        {
+          "base_rate": 0.0225,
+          "count": 4,
+          "precision": 0.6667,
+          "recall": 0.8,
+          "token": "raw"
+        }
+      ]
+    },
+    {
+      "feature": 432,
+      "fires_on": 9,
+      "selection_score": 0.6306,
+      "top_functions": [
+        {
+          "activation": 0.416,
+          "id": "kilo/kilo/clang-O2/104020",
+          "name": "editor_refresh_screen"
+        },
+        {
+          "activation": 0.377,
+          "id": "kilo/kilo/gcc-O2/105180",
+          "name": "editor_find"
+        },
+        {
+          "activation": 0.273,
+          "id": "kilo/kilo/gcc-O0/104425",
+          "name": "editor_save"
+        },
+        {
+          "activation": 0.265,
+          "id": "kilo/kilo/clang-O0/104880",
+          "name": "editor_find"
+        },
+        {
+          "activation": 0.264,
+          "id": "kilo/kilo/clang-O2/103c30",
+          "name": "editor_save"
+        },
+        {
+          "activation": 0.263,
+          "id": "kilo/kilo/gcc-O2/105070",
+          "name": "editor_save"
+        },
+        {
+          "activation": 0.263,
+          "id": "kilo/kilo/clang-O0/104100",
+          "name": "editor_refresh_screen"
+        },
+        {
+          "activation": 0.246,
+          "id": "kilo/kilo/gcc-O0/104607",
+          "name": "editor_refresh_screen"
+        },
+        {
+          "activation": 0.216,
+          "id": "kilo/kilo/gcc-O0/104fab",
+          "name": "editor_find"
+        }
+      ],
+      "top_tokens": [
+        {
+          "base_rate": 0.3694,
+          "count": 9,
+          "precision": 1.0,
+          "recall": 0.1098,
+          "token": "editor"
+        },
+        {
+          "base_rate": 0.018,
+          "count": 3,
+          "precision": 0.3333,
+          "recall": 0.75,
+          "token": "find"
+        },
+        {
+          "base_rate": 0.018,
+          "count": 3,
+          "precision": 0.3333,
+          "recall": 0.75,
+          "token": "refresh"
+        },
+        {
+          "base_rate": 0.018,
+          "count": 3,
+          "precision": 0.3333,
+          "recall": 0.75,
+          "token": "save"
+        },
+        {
+          "base_rate": 0.018,
+          "count": 3,
+          "precision": 0.3333,
+          "recall": 0.75,
+          "token": "screen"
+        }
+      ]
+    },
+    {
+      "feature": 63,
+      "fires_on": 6,
+      "selection_score": 0.6306,
+      "top_functions": [
+        {
+          "activation": 0.296,
+          "id": "kilo/kilo/clang-O0/1034e0",
+          "name": "editor_del_row"
+        },
+        {
+          "activation": 0.287,
+          "id": "kilo/kilo/gcc-O2/103c60",
+          "name": "editor_row_del_char"
+        },
+        {
+          "activation": 0.284,
+          "id": "kilo/kilo/gcc-O0/1038f5",
+          "name": "editor_del_row"
+        },
+        {
+          "activation": 0.229,
+          "id": "kilo/kilo/clang-O0/1038d0",
+          "name": "editor_row_del_char"
+        },
+        {
+          "activation": 0.197,
+          "id": "kilo/kilo/gcc-O2/103be0",
+          "name": "editor_row_append_string"
+        },
+        {
+          "activation": 0.171,
+          "id": "kilo/kilo/clang-O0/103010",
+          "name": "editor_select_syntax_highlight"
+        }
+      ],
+      "top_tokens": [
+        {
+          "base_rate": 0.3694,
+          "count": 6,
+          "precision": 1.0,
+          "recall": 0.0732,
+          "token": "editor"
+        },
+        {
+          "base_rate": 0.1081,
+          "count": 5,
+          "precision": 0.8333,
+          "recall": 0.2083,
+          "token": "row"
+        },
+        {
+          "base_rate": 0.045,
+          "count": 4,
+          "precision": 0.6667,
+          "recall": 0.4,
+          "token": "del"
+        }
+      ]
+    },
+    {
+      "feature": 482,
+      "fires_on": 6,
+      "selection_score": 0.6306,
+      "top_functions": [
+        {
+          "activation": 0.297,
+          "id": "kilo/kilo/gcc-O0/105595",
+          "name": "editor_move_cursor"
+        },
+        {
+          "activation": 0.286,
+          "id": "kilo/kilo/gcc-O2/103d80",
+          "name": "editor_insert_newline"
+        },
+        {
+          "activation": 0.28,
+          "id": "kilo/kilo/gcc-O0/103b42",
+          "name": "editor_row_insert_char"
+        },
+        {
+          "activation": 0.182,
+          "id": "kilo/kilo/clang-O0/1035c0",
+          "name": "editor_rows_to_string"
+        },
+        {
+          "activation": 0.163,
+          "id": "kilo/kilo/gcc-O0/103a0b",
+          "name": "editor_rows_to_string"
+        },
+        {
+          "activation": 0.146,
+          "id": "kilo/kilo/clang-O0/103a50",
+          "name": "editor_insert_newline"
+        }
+      ],
+      "top_tokens": [
+        {
+          "base_rate": 0.3694,
+          "count": 6,
+          "precision": 1.0,
+          "recall": 0.0732,
+          "token": "editor"
+        },
+        {
+          "base_rate": 0.0676,
+          "count": 3,
+          "precision": 0.5,
+          "recall": 0.2,
+          "token": "insert"
+        }
+      ]
+    },
+    {
+      "feature": 22,
+      "fires_on": 5,
+      "selection_score": 0.6306,
+      "top_functions": [
+        {
+          "activation": 0.458,
+          "id": "kilo/kilo/gcc-O2/105070",
+          "name": "editor_save"
+        },
+        {
+          "activation": 0.39,
+          "id": "kilo/kilo/gcc-O0/104425",
+          "name": "editor_save"
+        },
+        {
+          "activation": 0.354,
+          "id": "kilo/kilo/clang-O2/103b00",
+          "name": "editor_open"
+        },
+        {
+          "activation": 0.318,
+          "id": "kilo/kilo/clang-O0/103ed0",
+          "name": "editor_save"
+        },
+        {
+          "activation": 0.211,
+          "id": "kilo/kilo/clang-O2/103c30",
+          "name": "editor_save"
+        }
+      ],
+      "top_tokens": [
+        {
+          "base_rate": 0.3694,
+          "count": 5,
+          "precision": 1.0,
+          "recall": 0.061,
+          "token": "editor"
+        },
+        {
+          "base_rate": 0.018,
+          "count": 4,
+          "precision": 0.8,
+          "recall": 1.0,
+          "token": "save"
+        }
+      ]
+    },
+    {
+      "feature": 27,
+      "fires_on": 5,
+      "selection_score": 0.6306,
+      "top_functions": [
+        {
+          "activation": 0.329,
+          "id": "kilo/kilo/gcc-O0/1058f3",
+          "name": "editor_process_keypress"
+        },
+        {
+          "activation": 0.309,
+          "id": "kilo/kilo/clang-O2/104f00",
+          "name": "editor_process_keypress"
+        },
+        {
+          "activation": 0.294,
+          "id": "kilo/kilo/gcc-O2/105930",
+          "name": "editor_process_keypress"
+        },
+        {
+          "activation": 0.231,
+          "id": "kilo/kilo/clang-O0/104880",
+          "name": "editor_find"
+        },
+        {
+          "activation": 0.153,
+          "id": "kilo/kilo/clang-O0/1050b0",
+          "name": "editor_process_keypress"
+        }
+      ],
+      "top_tokens": [
+        {
+          "base_rate": 0.3694,
+          "count": 5,
+          "precision": 1.0,
+          "recall": 0.061,
+          "token": "editor"
+        },
+        {
+          "base_rate": 0.018,
+          "count": 4,
+          "precision": 0.8,
+          "recall": 1.0,
+          "token": "keypress"
+        },
+        {
+          "base_rate": 0.027,
+          "count": 4,
+          "precision": 0.8,
+          "recall": 0.6667,
+          "token": "process"
+        }
+      ]
+    },
+    {
+      "feature": 348,
+      "fires_on": 5,
+      "selection_score": 0.6306,
+      "top_functions": [
+        {
+          "activation": 0.418,
+          "id": "kilo/kilo/gcc-O2/105070",
+          "name": "editor_save"
+        },
+        {
+          "activation": 0.408,
+          "id": "kilo/kilo/clang-O2/102ed0",
+          "name": "editor_update_row"
+        },
+        {
+          "activation": 0.301,
+          "id": "kilo/kilo/gcc-O0/104425",
+          "name": "editor_save"
+        },
+        {
+          "activation": 0.246,
+          "id": "kilo/kilo/gcc-O2/103600",
+          "name": "editor_update_row"
+        },
+        {
+          "activation": 0.128,
+          "id": "kilo/kilo/clang-O2/104f00",
+          "name": "editor_process_keypress"
+        }
+      ],
+      "top_tokens": [
+        {
+          "base_rate": 0.3694,
+          "count": 5,
+          "precision": 1.0,
+          "recall": 0.061,
+          "token": "editor"
+        }
+      ]
+    },
+    {
+      "feature": 167,
+      "fires_on": 5,
+      "selection_score": 0.5892,
+      "top_functions": [
+        {
+          "activation": 0.459,
+          "id": "kilo/kilo/clang-O2/1023c0",
+          "name": "enable_raw_mode"
+        },
+        {
+          "activation": 0.323,
+          "id": "kilo/kilo/gcc-O2/102850",
+          "name": "enable_raw_mode"
+        },
+        {
+          "activation": 0.193,
+          "id": "kilo/kilo/gcc-O0/103610",
+          "name": "editor_insert_row"
+        },
+        {
+          "activation": 0.187,
+          "id": "parson/parson/gcc-O0/103f87",
+          "name": "parse_number_value"
+        },
+        {
+          "activation": 0.177,
+          "id": "kilo/kilo/gcc-O0/1025fa",
+          "name": "enable_raw_mode"
+        }
+      ],
+      "top_tokens": [
+        {
+          "base_rate": 0.018,
+          "count": 3,
+          "precision": 0.6,
+          "recall": 0.75,
+          "token": "enable"
+        },
+        {
+          "base_rate": 0.0225,
+          "count": 3,
+          "precision": 0.6,
+          "recall": 0.6,
+          "token": "mode"
+        },
+        {
+          "base_rate": 0.0225,
+          "count": 3,
+          "precision": 0.6,
+          "recall": 0.6,
+          "token": "raw"
+        }
+      ]
+    },
+    {
+      "feature": 54,
+      "fires_on": 11,
+      "selection_score": 0.5733,
+      "top_functions": [
+        {
+          "activation": 0.376,
+          "id": "kilo/kilo/clang-O2/103c30",
+          "name": "editor_save"
+        },
+        {
+          "activation": 0.322,
+          "id": "kilo/kilo/gcc-O2/105180",
+          "name": "editor_find"
+        },
+        {
+          "activation": 0.292,
+          "id": "kilo/kilo/clang-O0/104100",
+          "name": "editor_refresh_screen"
+        },
+        {
+          "activation": 0.283,
+          "id": "kilo/kilo/gcc-O2/105070",
+          "name": "editor_save"
+        },
+        {
+          "activation": 0.28,
+          "id": "kilo/kilo/gcc-O0/104425",
+          "name": "editor_save"
+        },
+        {
+          "activation": 0.279,
+          "id": "kilo/kilo/gcc-O0/104607",
+          "name": "editor_refresh_screen"
+        },
+        {
+          "activation": 0.27,
+          "id": "kilo/kilo/gcc-O2/102850",
+          "name": "enable_raw_mode"
+        },
+        {
+          "activation": 0.264,
+          "id": "kilo/kilo/clang-O0/1050b0",
+          "name": "editor_process_keypress"
+        },
+        {
+          "activation": 0.235,
+          "id": "kilo/kilo/gcc-O0/104fab",
+          "name": "editor_find"
+        },
+        {
+          "activation": 0.206,
+          "id": "kilo/kilo/clang-O0/104880",
+          "name": "editor_find"
+        },
+        {
+          "activation": 0.188,
+          "id": "kilo/kilo/clang-O2/104020",
+          "name": "editor_refresh_screen"
+        }
+      ],
+      "top_tokens": [
+        {
+          "base_rate": 0.3694,
+          "count": 10,
+          "precision": 0.9091,
+          "recall": 0.122,
+          "token": "editor"
+        },
+        {
+          "base_rate": 0.018,
+          "count": 3,
+          "precision": 0.2727,
+          "recall": 0.75,
+          "token": "find"
+        },
+        {
+          "base_rate": 0.018,
+          "count": 3,
+          "precision": 0.2727,
+          "recall": 0.75,
+          "token": "refresh"
+        },
+        {
+          "base_rate": 0.018,
+          "count": 3,
+          "precision": 0.2727,
+          "recall": 0.75,
+          "token": "save"
+        },
+        {
+          "base_rate": 0.018,
+          "count": 3,
+          "precision": 0.2727,
+          "recall": 0.75,
+          "token": "screen"
+        }
+      ]
+    },
+    {
+      "feature": 82,
+      "fires_on": 5,
+      "selection_score": 0.5621,
+      "top_functions": [
+        {
+          "activation": 0.484,
+          "id": "kilo/kilo/clang-O0/103950",
+          "name": "editor_insert_char"
+        },
+        {
+          "activation": 0.481,
+          "id": "kilo/kilo/gcc-O0/103dfe",
+          "name": "editor_insert_char"
+        },
+        {
+          "activation": 0.363,
+          "id": "kilo/kilo/gcc-O2/103cb0",
+          "name": "editor_insert_char"
+        },
+        {
+          "activation": 0.324,
+          "id": "parson/parson/gcc-O2/101b90",
+          "name": "json_object_get_cell_ix"
+        },
+        {
+          "activation": 0.244,
+          "id": "parson/parson/clang-O0/1018c0",
+          "name": "json_object_getn_value"
+        }
+      ],
+      "top_tokens": [
+        {
+          "base_rate": 0.0631,
+          "count": 3,
+          "precision": 0.6,
+          "recall": 0.2143,
+          "token": "char"
+        },
+        {
+          "base_rate": 0.3694,
+          "count": 3,
+          "precision": 0.6,
+          "recall": 0.0366,
+          "token": "editor"
+        },
+        {
+          "base_rate": 0.0676,
+          "count": 3,
+          "precision": 0.6,
+          "recall": 0.2,
+          "token": "insert"
+        }
+      ]
+    }
+  ],
+  "label": "preliminary",
+  "layer": 12,
+  "model": "Qwen/Qwen2.5-Coder-0.5B-Instruct + LoRA (smoke run)",
+  "n_fit_functions": 102,
+  "n_heldout_functions": 120,
+  "position": "last prompt token",
+  "sae": {
+    "dead_feature_fraction": 0.4375,
+    "epochs": 30,
+    "fit": {
+      "fraction_variance_explained": 0.8587,
+      "l0_mean": 16.0,
+      "mean_cosine": 0.9996,
+      "n": 102,
+      "normalized_mse": 0.00079
+    },
+    "heldout": {
+      "fraction_variance_explained": 0.5596,
+      "l0_mean": 16.0,
+      "mean_cosine": 0.9986,
+      "n": 120,
+      "normalized_mse": 0.002798
+    },
+    "k": 16,
+    "width": 512
+  },
+  "splice_in": {
+    "clean": {
+      "exact_match": 0.0,
+      "f1": 0.052646,
+      "n": 60,
+      "precision": 0.059722,
+      "recall": 0.0475
+    },
+    "exact_match_drop": 0.0,
+    "f1_drop": 0.000596,
+    "mean_ablation_control": {
+      "exact_match": 0.0,
+      "f1": 0.047288,
+      "n": 60,
+      "precision": 0.052778,
+      "recall": 0.043333
+    },
+    "n": 60,
+    "sae_reconstruction": {
+      "exact_match": 0.0,
+      "f1": 0.05205,
+      "n": 60,
+      "precision": 0.058333,
+      "recall": 0.0475
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "purpose": "does 4-bit 1.5B inference at eval_batch_size 16 fit the local 6 GB GPU for make eval CONFIG=configs/kaggle_1p5b_large.yaml",
+  "model": "base model without adapter (a LoRA adds ~1% parameters)",
+  "config": "configs/kaggle_1p5b_large.yaml",
+  "functions": {
+    "longest": "the 64 test_masked functions with the longest pseudocode",
+    "random": "256 random test_masked functions (seed 0)"
+  },
+  "base": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+  "eval_batch_size": 16,
+  "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "dtype": "torch.bfloat16",
+  "peak_alloc_gb_64_longest": 3.209,
+  "peak_reserved_gb": 4.385,
+  "s_per_function_longest": 0.38,
+  "s_per_function_random256": 0.208,
+  "generation_config_repetition_penalty": 1.1,
+  "gpu_memory_used_by_other_processes_gb": 0.856,
+  "expected_local_eval_minutes_raw_plus_masked": 70.3,
+  "script": "scratch measurement on 2026-12-15 (Predictor.predict_records, transformers generate)"
+}

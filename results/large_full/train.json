@@ -1,0 +1,68 @@
+{
+  "base_model": "Qwen/Qwen2.5-Coder-0.5B-Instruct",
+  "batch_size": 2,
+  "compute_dtype": "bfloat16",
+  "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "epoch_history": [
+    {
+      "epoch": 1.0,
+      "peak_vram_train_gb": 1.411,
+      "saved_as_best": true,
+      "step": 5503,
+      "train_loss_mean_epoch": 2.9881,
+      "val_loss": 4.7181,
+      "val_masked_em": 0.000183,
+      "val_masked_f1": 0.055619,
+      "val_raw_em": 0.052477,
+      "val_raw_f1": 0.124352
+    },
+    {
+      "epoch": 2.0,
+      "peak_vram_train_gb": 1.835,
+      "step": 11006,
+      "train_loss_mean_epoch": 1.8733,
+      "val_loss": 4.9568,
+      "val_masked_em": 0.00055,
+      "val_masked_f1": 0.055526,
+      "val_raw_em": 0.054495,
+      "val_raw_f1": 0.124295
+    }
+  ],
+  "epochs_completed": 2.0,
+  "epochs_planned": 2,
+  "final_loss_mean20": 2.0485,
+  "first_loss": 2.1714,
+  "grad_accum": 4,
+  "label": "large corpus run (RTX 4050 6 GB, 2 epochs, best epoch by val masked F1)",
+  "lora_r": 16,
+  "lora_targets": [
+    "q_proj",
+    "k_proj",
+    "v_proj",
+    "o_proj"
+  ],
+  "max_code_tokens": 1024,
+  "n_train": 44022,
+  "peak_vram_gb": 1.836,
+  "peak_vram_reserved_gb": 2.454,
+  "planned_steps": 11006,
+  "quantization": "4-bit nf4",
+  "resumed_from_steps": [],
+  "selected": {
+    "by": "val_masked_f1",
+    "epoch": 1.0,
+    "peak_vram_train_gb": 1.411,
+    "step": 5503,
+    "train_loss_mean_epoch": 2.9881,
+    "val_loss": 4.7181,
+    "val_masked_em": 0.000183,
+    "val_masked_f1": 0.055619,
+    "val_raw_em": 0.052477,
+    "val_raw_f1": 0.124352
+  },
+  "steps": 11006,
+  "stopped_by": "max_steps",
+  "train_minutes": 544.24,
+  "trainable_params": 2162688,
+  "val_loss": 4.7181
+}

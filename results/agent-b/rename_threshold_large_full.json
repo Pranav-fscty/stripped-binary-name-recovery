@@ -1,0 +1,969 @@
+{
+  "adapter": "/home/pranav/stripped-name-recovery/models/large_full/adapter",
+  "base": "Qwen/Qwen2.5-Coder-0.5B-Instruct",
+  "export_config": "configs/export.yaml",
+  "llama_cpp_tag": "b12651",
+  "pipeline_config": "configs/mvp.yaml",
+  "quant": "Q8_0",
+  "reference_eval": "/home/pranav/stripped-name-recovery/results/large_full/eval_mvp_test.json",
+  "rule": {
+    "min_coverage": 0.05,
+    "precision": "mean subtoken precision of renamed functions",
+    "select": "lowest threshold meeting the target on val, else best precision at min coverage",
+    "target_precision": 0.5
+  },
+  "tag": "large_full",
+  "target_met": true,
+  "test": {
+    "all": {
+      "coverage": 1.0,
+      "exact_match": 0.186503,
+      "exact_match_ci95": [
+        0.160736,
+        0.213497
+      ],
+      "f1": 0.274614,
+      "f1_ci95": [
+        0.248378,
+        0.301089
+      ],
+      "n": 815,
+      "n_renamed": 815,
+      "precision": 0.28085,
+      "precision_ci95": [
+        0.254007,
+        0.307725
+      ],
+      "threshold": -1000000000.0
+    },
+    "chosen": {
+      "coverage": 0.206135,
+      "exact_match": 0.857143,
+      "exact_match_ci95": [
+        0.803571,
+        0.910714
+      ],
+      "f1": 0.897851,
+      "f1_ci95": [
+        0.854259,
+        0.938459
+      ],
+      "n": 815,
+      "n_renamed": 168,
+      "precision": 0.895437,
+      "precision_ci95": [
+        0.849792,
+        0.936508
+      ],
+      "threshold": -0.778
+    },
+    "chosen_by_visibility": {
+      "name_not_visible": {
+        "coverage": 0.033283,
+        "exact_match": 0.227273,
+        "exact_match_ci95": [
+          0.090909,
+          0.409091
+        ],
+        "f1": 0.350253,
+        "f1_ci95": [
+          0.188131,
+          0.513144
+        ],
+        "n": 661,
+        "n_renamed": 22,
+        "precision": 0.348485,
+        "precision_ci95": [
+          0.189394,
+          0.515152
+        ],
+        "threshold": -0.778
+      },
+      "name_visible": {
+        "coverage": 0.948052,
+        "exact_match": 0.952055,
+        "exact_match_ci95": [
+          0.917808,
+          0.979452
+        ],
+        "f1": 0.980365,
+        "f1_ci95": [
+          0.9621,
+          0.994064
+        ],
+        "n": 154,
+        "n_renamed": 146,
+        "precision": 0.977854,
+        "precision_ci95": [
+          0.957295,
+          0.993836
+        ],
+        "threshold": -0.778
+      }
+    },
+    "dataset": "/home/pranav/stripped-name-recovery/data/mvp/dataset/test.jsonl",
+    "old_threshold": {
+      "coverage": 0.239264,
+      "exact_match": 0.738462,
+      "exact_match_ci95": [
+        0.676923,
+        0.794872
+      ],
+      "f1": 0.79963,
+      "f1_ci95": [
+        0.746323,
+        0.84765
+      ],
+      "n": 815,
+      "n_renamed": 195,
+      "precision": 0.797827,
+      "precision_ci95": [
+        0.743004,
+        0.84701
+      ],
+      "threshold": -1.0
+    }
+  },
+  "test_masked": {
+    "all": {
+      "coverage": 1.0,
+      "exact_match": 0.018405,
+      "exact_match_ci95": [
+        0.009816,
+        0.028221
+      ],
+      "f1": 0.091992,
+      "f1_ci95": [
+        0.077875,
+        0.106091
+      ],
+      "n": 815,
+      "n_renamed": 815,
+      "precision": 0.101382,
+      "precision_ci95": [
+        0.085908,
+        0.117223
+      ],
+      "threshold": -1000000000.0
+    },
+    "chosen": {
+      "coverage": 0.047853,
+      "exact_match": 0.076923,
+      "exact_match_ci95": [
+        0.0,
+        0.179487
+      ],
+      "f1": 0.132051,
+      "f1_ci95": [
+        0.051282,
+        0.228675
+      ],
+      "n": 815,
+      "n_renamed": 39,
+      "precision": 0.136752,
+      "precision_ci95": [
+        0.051282,
+        0.239316
+      ],
+      "threshold": -0.778
+    },
+    "dataset": "/home/pranav/stripped-name-recovery/data/mvp/dataset/test_masked.jsonl",
+    "old_threshold": {
+      "coverage": 0.10184,
+      "exact_match": 0.036145,
+      "exact_match_ci95": [
+        0.0,
+        0.084337
+      ],
+      "f1": 0.091633,
+      "f1_ci95": [
+        0.046988,
+        0.142974
+      ],
+      "n": 815,
+      "n_renamed": 83,
+      "precision": 0.100115,
+      "precision_ci95": [
+        0.049312,
+        0.158656
+      ],
+      "threshold": -1.0
+    }
+  },
+  "threshold": -0.778,
+  "val": {
+    "all": {
+      "coverage": 1.0,
+      "exact_match": 0.051009,
+      "exact_match_ci95": [
+        0.045138,
+        0.057064
+      ],
+      "f1": 0.124243,
+      "f1_ci95": [
+        0.117311,
+        0.131311
+      ],
+      "n": 5450,
+      "n_renamed": 5450,
+      "precision": 0.133982,
+      "precision_ci95": [
+        0.12644,
+        0.141508
+      ],
+      "threshold": -1000000000.0
+    },
+    "chosen": {
+      "coverage": 0.119083,
+      "exact_match": 0.409861,
+      "exact_match_ci95": [
+        0.3698,
+        0.44688
+      ],
+      "f1": 0.492703,
+      "f1_ci95": [
+        0.455694,
+        0.52815
+      ],
+      "n": 5450,
+      "n_renamed": 649,
+      "precision": 0.500231,
+      "precision_ci95": [
+        0.463247,
+        0.537468
+      ],
+      "threshold": -0.778
+    },
+    "chosen_by_visibility": {
+      "name_not_visible": {
+        "coverage": 0.072385,
+        "exact_match": 0.02681,
+        "exact_match_ci95": [
+          0.013405,
+          0.045576
+        ],
+        "f1": 0.147804,
+        "f1_ci95": [
+          0.120833,
+          0.177212
+        ],
+        "n": 5153,
+        "n_renamed": 373,
+        "precision": 0.162154,
+        "precision_ci95": [
+          0.133377,
+          0.195443
+        ],
+        "threshold": -0.778
+      },
+      "name_visible": {
+        "coverage": 0.929293,
+        "exact_match": 0.927536,
+        "exact_match_ci95": [
+          0.894928,
+          0.956522
+        ],
+        "f1": 0.958816,
+        "f1_ci95": [
+          0.939484,
+          0.976458
+        ],
+        "n": 297,
+        "n_renamed": 276,
+        "precision": 0.957126,
+        "precision_ci95": [
+          0.937198,
+          0.975242
+        ],
+        "threshold": -0.778
+      }
+    },
+    "dataset": "/home/pranav/stripped-name-recovery/data_large/large/dataset/val.jsonl",
+    "old_threshold": {
+      "coverage": 0.216881,
+      "exact_match": 0.229272,
+      "exact_match_ci95": [
+        0.20643,
+        0.252961
+      ],
+      "f1": 0.321232,
+      "f1_ci95": [
+        0.297432,
+        0.346466
+      ],
+      "n": 5450,
+      "n_renamed": 1182,
+      "precision": 0.331966,
+      "precision_ci95": [
+        0.308064,
+        0.357178
+      ],
+      "threshold": -1.0
+    },
+    "sweep": [
+      {
+        "coverage": 0.99156,
+        "exact_match": 0.051443,
+        "exact_match_ci95": [
+          0.045707,
+          0.05718
+        ],
+        "f1": 0.124612,
+        "f1_ci95": [
+          0.117588,
+          0.131798
+        ],
+        "n": 5450,
+        "n_renamed": 5404,
+        "precision": 0.134197,
+        "precision_ci95": [
+          0.126718,
+          0.141744
+        ],
+        "threshold": -3.0
+      },
+      {
+        "coverage": 0.986422,
+        "exact_match": 0.051711,
+        "exact_match_ci95": [
+          0.045759,
+          0.057664
+        ],
+        "f1": 0.124891,
+        "f1_ci95": [
+          0.117931,
+          0.132019
+        ],
+        "n": 5450,
+        "n_renamed": 5376,
+        "precision": 0.134431,
+        "precision_ci95": [
+          0.12703,
+          0.14194
+        ],
+        "threshold": -2.9
+      },
+      {
+        "coverage": 0.978716,
+        "exact_match": 0.052118,
+        "exact_match_ci95": [
+          0.046307,
+          0.058493
+        ],
+        "f1": 0.124915,
+        "f1_ci95": [
+          0.117984,
+          0.132202
+        ],
+        "n": 5450,
+        "n_renamed": 5334,
+        "precision": 0.134302,
+        "precision_ci95": [
+          0.126877,
+          0.142051
+        ],
+        "threshold": -2.8
+      },
+      {
+        "coverage": 0.971927,
+        "exact_match": 0.052483,
+        "exact_match_ci95": [
+          0.046819,
+          0.058524
+        ],
+        "f1": 0.125488,
+        "f1_ci95": [
+          0.118383,
+          0.132953
+        ],
+        "n": 5450,
+        "n_renamed": 5297,
+        "precision": 0.134894,
+        "precision_ci95": [
+          0.127506,
+          0.14282
+        ],
+        "threshold": -2.7
+      },
+      {
+        "coverage": 0.962569,
+        "exact_match": 0.052993,
+        "exact_match_ci95": [
+          0.046893,
+          0.059474
+        ],
+        "f1": 0.126215,
+        "f1_ci95": [
+          0.119135,
+          0.133814
+        ],
+        "n": 5450,
+        "n_renamed": 5246,
+        "precision": 0.135602,
+        "precision_ci95": [
+          0.128125,
+          0.143558
+        ],
+        "threshold": -2.6
+      },
+      {
+        "coverage": 0.952661,
+        "exact_match": 0.053544,
+        "exact_match_ci95": [
+          0.047381,
+          0.059707
+        ],
+        "f1": 0.12647,
+        "f1_ci95": [
+          0.119249,
+          0.133891
+        ],
+        "n": 5450,
+        "n_renamed": 5192,
+        "precision": 0.135792,
+        "precision_ci95": [
+          0.128244,
+          0.143709
+        ],
+        "threshold": -2.5
+      },
+      {
+        "coverage": 0.937248,
+        "exact_match": 0.054424,
+        "exact_match_ci95": [
+          0.048356,
+          0.060885
+        ],
+        "f1": 0.127926,
+        "f1_ci95": [
+          0.120726,
+          0.135819
+        ],
+        "n": 5450,
+        "n_renamed": 5108,
+        "precision": 0.137242,
+        "precision_ci95": [
+          0.129626,
+          0.14523
+        ],
+        "threshold": -2.4
+      },
+      {
+        "coverage": 0.917982,
+        "exact_match": 0.055567,
+        "exact_match_ci95": [
+          0.049565,
+          0.061963
+        ],
+        "f1": 0.129444,
+        "f1_ci95": [
+          0.122033,
+          0.136614
+        ],
+        "n": 5450,
+        "n_renamed": 5003,
+        "precision": 0.138557,
+        "precision_ci95": [
+          0.130836,
+          0.146289
+        ],
+        "threshold": -2.3
+      },
+      {
+        "coverage": 0.890459,
+        "exact_match": 0.057284,
+        "exact_match_ci95": [
+          0.050891,
+          0.063677
+        ],
+        "f1": 0.132214,
+        "f1_ci95": [
+          0.124821,
+          0.139936
+        ],
+        "n": 5450,
+        "n_renamed": 4853,
+        "precision": 0.141225,
+        "precision_ci95": [
+          0.13322,
+          0.149265
+        ],
+        "threshold": -2.2
+      },
+      {
+        "coverage": 0.858349,
+        "exact_match": 0.059427,
+        "exact_match_ci95": [
+          0.053014,
+          0.066054
+        ],
+        "f1": 0.135038,
+        "f1_ci95": [
+          0.127059,
+          0.143194
+        ],
+        "n": 5450,
+        "n_renamed": 4678,
+        "precision": 0.143676,
+        "precision_ci95": [
+          0.135313,
+          0.152163
+        ],
+        "threshold": -2.1
+      },
+      {
+        "coverage": 0.818716,
+        "exact_match": 0.06208,
+        "exact_match_ci95": [
+          0.055132,
+          0.0697
+        ],
+        "f1": 0.138098,
+        "f1_ci95": [
+          0.129701,
+          0.146871
+        ],
+        "n": 5450,
+        "n_renamed": 4462,
+        "precision": 0.146522,
+        "precision_ci95": [
+          0.138013,
+          0.155801
+        ],
+        "threshold": -2.0
+      },
+      {
+        "coverage": 0.773761,
+        "exact_match": 0.065687,
+        "exact_match_ci95": [
+          0.058335,
+          0.073275
+        ],
+        "f1": 0.141542,
+        "f1_ci95": [
+          0.132976,
+          0.150449
+        ],
+        "n": 5450,
+        "n_renamed": 4217,
+        "precision": 0.149621,
+        "precision_ci95": [
+          0.140682,
+          0.158752
+        ],
+        "threshold": -1.9
+      },
+      {
+        "coverage": 0.719633,
+        "exact_match": 0.070627,
+        "exact_match_ci95": [
+          0.062723,
+          0.078283
+        ],
+        "f1": 0.148683,
+        "f1_ci95": [
+          0.139748,
+          0.158034
+        ],
+        "n": 5450,
+        "n_renamed": 3922,
+        "precision": 0.156774,
+        "precision_ci95": [
+          0.147335,
+          0.166498
+        ],
+        "threshold": -1.8
+      },
+      {
+        "coverage": 0.655596,
+        "exact_match": 0.077526,
+        "exact_match_ci95": [
+          0.06913,
+          0.085922
+        ],
+        "f1": 0.15748,
+        "f1_ci95": [
+          0.147526,
+          0.168164
+        ],
+        "n": 5450,
+        "n_renamed": 3573,
+        "precision": 0.165463,
+        "precision_ci95": [
+          0.155019,
+          0.176715
+        ],
+        "threshold": -1.7
+      },
+      {
+        "coverage": 0.587339,
+        "exact_match": 0.086535,
+        "exact_match_ci95": [
+          0.077163,
+          0.095908
+        ],
+        "f1": 0.168339,
+        "f1_ci95": [
+          0.157573,
+          0.179437
+        ],
+        "n": 5450,
+        "n_renamed": 3201,
+        "precision": 0.176799,
+        "precision_ci95": [
+          0.165755,
+          0.188135
+        ],
+        "threshold": -1.6
+      },
+      {
+        "coverage": 0.530459,
+        "exact_match": 0.095815,
+        "exact_match_ci95": [
+          0.085438,
+          0.106538
+        ],
+        "f1": 0.178898,
+        "f1_ci95": [
+          0.167146,
+          0.190661
+        ],
+        "n": 5450,
+        "n_renamed": 2891,
+        "precision": 0.187098,
+        "precision_ci95": [
+          0.174811,
+          0.199493
+        ],
+        "threshold": -1.5
+      },
+      {
+        "coverage": 0.46055,
+        "exact_match": 0.110359,
+        "exact_match_ci95": [
+          0.098008,
+          0.123516
+        ],
+        "f1": 0.196507,
+        "f1_ci95": [
+          0.183783,
+          0.210022
+        ],
+        "n": 5450,
+        "n_renamed": 2510,
+        "precision": 0.20494,
+        "precision_ci95": [
+          0.191791,
+          0.218674
+        ],
+        "threshold": -1.4
+      },
+      {
+        "coverage": 0.39578,
+        "exact_match": 0.127492,
+        "exact_match_ci95": [
+          0.11312,
+          0.141864
+        ],
+        "f1": 0.213183,
+        "f1_ci95": [
+          0.198088,
+          0.227723
+        ],
+        "n": 5450,
+        "n_renamed": 2157,
+        "precision": 0.221558,
+        "precision_ci95": [
+          0.206071,
+          0.236695
+        ],
+        "threshold": -1.3
+      },
+      {
+        "coverage": 0.328991,
+        "exact_match": 0.152259,
+        "exact_match_ci95": [
+          0.134969,
+          0.168433
+        ],
+        "f1": 0.239426,
+        "f1_ci95": [
+          0.222118,
+          0.256343
+        ],
+        "n": 5450,
+        "n_renamed": 1793,
+        "precision": 0.248494,
+        "precision_ci95": [
+          0.23046,
+          0.266549
+        ],
+        "threshold": -1.2
+      },
+      {
+        "coverage": 0.269541,
+        "exact_match": 0.184479,
+        "exact_match_ci95": [
+          0.164057,
+          0.20354
+        ],
+        "f1": 0.272547,
+        "f1_ci95": [
+          0.251963,
+          0.292142
+        ],
+        "n": 5450,
+        "n_renamed": 1469,
+        "precision": 0.281337,
+        "precision_ci95": [
+          0.260629,
+          0.301228
+        ],
+        "threshold": -1.1
+      },
+      {
+        "coverage": 0.216881,
+        "exact_match": 0.229272,
+        "exact_match_ci95": [
+          0.20643,
+          0.252961
+        ],
+        "f1": 0.321232,
+        "f1_ci95": [
+          0.297432,
+          0.346466
+        ],
+        "n": 5450,
+        "n_renamed": 1182,
+        "precision": 0.331966,
+        "precision_ci95": [
+          0.308064,
+          0.357178
+        ],
+        "threshold": -1.0
+      },
+      {
+        "coverage": 0.167156,
+        "exact_match": 0.296378,
+        "exact_match_ci95": [
+          0.264544,
+          0.327113
+        ],
+        "f1": 0.388607,
+        "f1_ci95": [
+          0.359835,
+          0.418347
+        ],
+        "n": 5450,
+        "n_renamed": 911,
+        "precision": 0.398445,
+        "precision_ci95": [
+          0.368583,
+          0.428963
+        ],
+        "threshold": -0.9
+      },
+      {
+        "coverage": 0.126606,
+        "exact_match": 0.385507,
+        "exact_match_ci95": [
+          0.347826,
+          0.42029
+        ],
+        "f1": 0.467847,
+        "f1_ci95": [
+          0.433016,
+          0.50257
+        ],
+        "n": 5450,
+        "n_renamed": 690,
+        "precision": 0.475097,
+        "precision_ci95": [
+          0.439606,
+          0.510491
+        ],
+        "threshold": -0.8
+      },
+      {
+        "coverage": 0.119083,
+        "exact_match": 0.409861,
+        "exact_match_ci95": [
+          0.3698,
+          0.44688
+        ],
+        "f1": 0.492703,
+        "f1_ci95": [
+          0.455694,
+          0.52815
+        ],
+        "n": 5450,
+        "n_renamed": 649,
+        "precision": 0.500231,
+        "precision_ci95": [
+          0.463247,
+          0.537468
+        ],
+        "threshold": -0.778
+      },
+      {
+        "coverage": 0.095046,
+        "exact_match": 0.509653,
+        "exact_match_ci95": [
+          0.465251,
+          0.552124
+        ],
+        "f1": 0.587185,
+        "f1_ci95": [
+          0.545236,
+          0.625425
+        ],
+        "n": 5450,
+        "n_renamed": 518,
+        "precision": 0.593919,
+        "precision_ci95": [
+          0.552219,
+          0.633172
+        ],
+        "threshold": -0.7
+      },
+      {
+        "coverage": 0.07578,
+        "exact_match": 0.639225,
+        "exact_match_ci95": [
+          0.595642,
+          0.68523
+        ],
+        "f1": 0.702479,
+        "f1_ci95": [
+          0.661817,
+          0.74316
+        ],
+        "n": 5450,
+        "n_renamed": 413,
+        "precision": 0.707829,
+        "precision_ci95": [
+          0.666662,
+          0.748588
+        ],
+        "threshold": -0.6
+      },
+      {
+        "coverage": 0.062202,
+        "exact_match": 0.772861,
+        "exact_match_ci95": [
+          0.728614,
+          0.814159
+        ],
+        "f1": 0.837828,
+        "f1_ci95": [
+          0.802212,
+          0.870842
+        ],
+        "n": 5450,
+        "n_renamed": 339,
+        "precision": 0.843658,
+        "precision_ci95": [
+          0.808481,
+          0.87685
+        ],
+        "threshold": -0.5
+      },
+      {
+        "coverage": 0.056514,
+        "exact_match": 0.844156,
+        "exact_match_ci95": [
+          0.801948,
+          0.883117
+        ],
+        "f1": 0.908519,
+        "f1_ci95": [
+          0.880325,
+          0.93512
+        ],
+        "n": 5450,
+        "n_renamed": 308,
+        "precision": 0.915584,
+        "precision_ci95": [
+          0.888528,
+          0.941295
+        ],
+        "threshold": -0.4
+      },
+      {
+        "coverage": 0.051927,
+        "exact_match": 0.890459,
+        "exact_match_ci95": [
+          0.855124,
+          0.925795
+        ],
+        "f1": 0.941427,
+        "f1_ci95": [
+          0.917903,
+          0.962076
+        ],
+        "n": 5450,
+        "n_renamed": 283,
+        "precision": 0.948174,
+        "precision_ci95": [
+          0.925206,
+          0.968787
+        ],
+        "threshold": -0.3
+      },
+      {
+        "coverage": 0.049725,
+        "exact_match": 0.915129,
+        "exact_match_ci95": [
+          0.881919,
+          0.948339
+        ],
+        "f1": 0.959128,
+        "f1_ci95": [
+          0.939188,
+          0.976964
+        ],
+        "n": 5450,
+        "n_renamed": 271,
+        "precision": 0.964945,
+        "precision_ci95": [
+          0.945264,
+          0.982165
+        ],
+        "threshold": -0.2
+      },
+      {
+        "coverage": 0.041101,
+        "exact_match": 0.955357,
+        "exact_match_ci95": [
+          0.928571,
+          0.982143
+        ],
+        "f1": 0.98091,
+        "f1_ci95": [
+          0.965179,
+          0.993009
+        ],
+        "n": 5450,
+        "n_renamed": 224,
+        "precision": 0.985119,
+        "precision_ci95": [
+          0.970219,
+          0.997024
+        ],
+        "threshold": -0.1
+      },
+      {
+        "coverage": 0.0,
+        "exact_match": null,
+        "exact_match_ci95": null,
+        "f1": null,
+        "f1_ci95": null,
+        "n": 5450,
+        "n_renamed": 0,
+        "precision": null,
+        "precision_ci95": null,
+        "threshold": -0.0
+      }
+    ]
+  }
+}

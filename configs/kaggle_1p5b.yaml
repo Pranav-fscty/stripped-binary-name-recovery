@@ -1,0 +1,86 @@
+# Qwen2.5-Coder-1.5B QLoRA on one Kaggle T4 (16 GB, Turing: fp16 only, no bf16).
+# Run with notebooks/train_kaggle.ipynb (see docs/KAGGLE.md). Trains on the MVP dataset (data_from: mvp),
+# so the test set and its predictions are directly comparable with results/mvp and results/mvp_full.
+name: kaggle_1p5b
+data_from: mvp               # dataset uploaded with: make package-kaggle KAGGLE_CONFIG=configs/mvp.yaml
+catalog: projects.yaml
+seed: 1234
+write_sample: false
+projects: [kilo, cjson, parson, zlib, lua, linenoise, sds, libtommath, crypto-algorithms, btree, hashmap, http-parser, clox, chibicc, yyjson, genann, tinyexpr, qrcodegen, quirc, monocypher, lzfse, utf8proc, md4c, hoedown, tomlc99, rax, kissfft, chipmunk, mpack, wren]
+
+build:
+  compilers: [gcc, clang]
+  opt_levels: [O0, O2]
+  extra_opt_levels: []
+
+decompile:
+  workers: auto
+  jvm_heap_gb: 1
+  binary_timeout_s: 900
+  timeout_s: 30
+
+clean:
+  min_body_lines: 3
+
+split: {train: 0.70, val: 0.15, test: 0.15}
+
+model:
+  base: Qwen/Qwen2.5-Coder-1.5B-Instruct
+  revision: main
+  load_in_4bit: true         # nf4 base weights (~1.2 GB); compute dtype fp16 on a T4 (the notebook forces it)
+  max_code_tokens: 1024
+  max_imports: 20
+  max_strings: 10
+  max_string_chars: 80
+  max_new_tokens: 16
+  eval_batch_size: 16        # generation only; 16 GB leaves plenty of room for a 1.5B 4-bit model
+
+train:
+  label: kaggle T4 1.5B run (QLoRA, fp16, 3 epochs, best epoch by val masked F1)
+  seed: 1234
+  max_steps: 100000          # epochs bound the run
+  epochs: 3
+  batch_size: 4              # effective batch 8, same as the MVP runs
+  grad_accum: 2
+  lr: 2.0e-4
+  lora_r: 16
+  lora_alpha: 32
+  lora_dropout: 0.05
+  lora_targets: [q_proj, k_proj, v_proj, o_proj, gate_proj, up_proj, down_proj]
+  gradient_checkpointing: true
+  # Per-session training budget. Kaggle stops a GPU session at 12 h; 540 min leaves ~3 h for setup,
+  # model download, per-epoch validation generation, the test evaluation and zipping. The training code
+  # counts elapsed time across resumes, so the notebook adds the minutes already spent in earlier
+  # sessions to this value (each session gets its own 540 min).
+  time_cap_minutes: 540
+  checkpoint_every: 100      # optimiser steps; written under /kaggle/working, restored on the next session
+  resume: true
+  eval_each_epoch: true      # val loss + greedy generation on val (raw and masked); best epoch kept
+  val_eval_samples: null     # all validation functions
+  val_loss_samples: 200
+  max_train_samples: null
+
+eval:
+  max_test_samples: null     # full test set
+  compare_to: mvp            # paired bootstrap vs results/mvp (predictions are tracked in git)
+
+baselines:
+  zero_shot_samples: 300
+
+plugin:
+  confidence_threshold: -1.0
+  variant: [gcc, O2]
+
+interp:
+  label: preliminary
+  layer: 14
+  max_functions: 5000
+  sae_width: 4096
+  sae_k: 32
+  sae_epochs: 40
+  sae_lr: 1.0e-3
+  eval_functions: 200
+  top_features: 20
+  ablate_features: 5
+  min_feature_fires: 10
+  min_token_count: 5

@@ -1,0 +1,45 @@
+{
+  "adapter": "/home/pranav/stripped-name-recovery/models/large_full/adapter",
+  "base": "Qwen/Qwen2.5-Coder-0.5B-Instruct",
+  "export_config": "configs/export.yaml",
+  "files": {
+    "F16": {
+      "MiB": 948.1,
+      "bytes": 994156512,
+      "path": "models/agent-b/large_full/namerec-large_full-f16.gguf",
+      "ratio_vs_F16": 1.0,
+      "sha256": "9425b74f1c4593e077182b936f2a85d41243053cb66c83b86a1ef5740b3f054e"
+    },
+    "Q8_0": {
+      "MiB": 506.47,
+      "bits_per_weight": 8.5,
+      "bytes": 531067872,
+      "fallback_tensors": 0,
+      "n_tensors": 290,
+      "path": "models/agent-b/large_full/namerec-large_full-q8_0.gguf",
+      "ratio_vs_F16": 0.5342,
+      "sha256": "1e1efab4ebf77a094109f866ef38fa985baa7816ec4c41a86d6bc5c98227903a",
+      "tensor_types": {
+        "f32": 121,
+        "q8_0": 169
+      }
+    },
+    "merged_hf_fp16": {
+      "MiB": 953.22,
+      "bytes": 999524319,
+      "path": "models/agent-b/large_full/merged-fp16",
+      "ratio_vs_F16": 1.0054
+    }
+  },
+  "llama_cpp_tag": "b12651",
+  "llama_cpp_tag_checked": "b12651",
+  "note": "merged on CPU in fp32, saved fp16; GGUF converted with llama.cpp convert_hf_to_gguf.py (--outtype f16) and quantised with llama-quantize from the pinned tag.",
+  "pipeline_config": "configs/mvp.yaml",
+  "reference_eval": "/home/pranav/stripped-name-recovery/results/large_full/eval_mvp_test.json",
+  "tag": "large_full",
+  "timings": {
+    "convert_s": 14.4,
+    "merge_s": 25.8,
+    "quantize_Q8_0_s": 4.6
+  }
+}

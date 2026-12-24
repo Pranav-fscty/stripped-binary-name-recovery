@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "namerec"
+version = "1.0.0"
+description = "Function-name recovery for stripped x86-64 ELF binaries, with a sparse-autoencoder study"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+dependencies = [
+    "torch==2.15.0",
+    "transformers==5.22.2",
+    "peft==0.21.2",
+    "bitsandbytes==0.50.2",
+    "accelerate==1.15.0",
+    "safetensors==0.8.0",
+    "tokenizers==0.23.3",
+    "huggingface_hub==2.4.0",
+    "numpy==2.5.4",
+    "rank-bm25==0.2.2",
+    "pyelftools==0.33",
+    "PyYAML==6.0.3",
+    "fastapi==0.162.4",
+    "starlette==1.10.0",
+    "pydantic==2.14.3",
+    "uvicorn==0.54.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest==9.2.0", "httpx==0.28.1"]
+# CPU serving of the exported GGUF (server backend `llama_cpp`, `make serve-cpu`). Compiles llama.cpp at
+# install time; 0.3.38 vendors llama.cpp b12651, the tag configs/export.yaml pins for conversion.
+cpu = ["llama-cpp-python==0.3.38"]
+# `make gguf`: llama.cpp's convert_hf_to_gguf.py (gguf-py is taken from the pinned llama.cpp checkout)
+export = ["sentencepiece==0.2.3"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "src"]

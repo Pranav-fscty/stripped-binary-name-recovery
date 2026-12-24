@@ -1,0 +1,74 @@
+# MVP config: 30 projects from the catalog (the catalog has more, all verified to build). Same pipeline as smoke; only scale-related values differ.
+# To scale up further, add projects to configs/projects.yaml and list them here.
+name: mvp
+catalog: projects.yaml
+seed: 1234
+write_sample: false
+projects: [kilo, cjson, parson, zlib, lua, linenoise, sds, libtommath, crypto-algorithms, btree, hashmap, http-parser, clox, chibicc, yyjson, genann, tinyexpr, qrcodegen, quirc, monocypher, lzfse, utf8proc, md4c, hoedown, tomlc99, rax, kissfft, chipmunk, mpack, wren]
+
+build:
+  compilers: [gcc, clang]
+  opt_levels: [O0, O2]
+  extra_opt_levels: []       # set to [O1, O3] to enable the larger matrix
+
+decompile:
+  workers: auto
+  jvm_heap_gb: 1
+  binary_timeout_s: 900      # wall-clock limit per binary (whole Ghidra process is killed)
+  timeout_s: 30              # per-function decompiler timeout; functions over it are dropped
+
+clean:
+  min_body_lines: 3
+
+split: {train: 0.70, val: 0.15, test: 0.15}
+
+model:
+  base: Qwen/Qwen2.5-Coder-0.5B-Instruct
+  revision: main
+  load_in_4bit: true
+  max_code_tokens: 1024
+  max_imports: 20
+  max_strings: 10
+  max_string_chars: 80
+  max_new_tokens: 16
+  eval_batch_size: 8
+
+train:
+  label: mvp run (single 6 GB laptop GPU, time-capped)
+  seed: 1234
+  max_steps: 100000
+  epochs: 2
+  batch_size: 4
+  grad_accum: 2
+  lr: 2.0e-4
+  lora_r: 16
+  lora_alpha: 32
+  lora_dropout: 0.05
+  lora_targets: [q_proj, k_proj, v_proj, o_proj]   # attention only: fastest on a small GPU
+  gradient_checkpointing: true
+  time_cap_minutes: 30
+  max_train_samples: null
+
+eval:
+  max_test_samples: null     # full test set
+
+baselines:
+  zero_shot_samples: 300
+
+plugin:
+  confidence_threshold: -1.0
+  variant: [gcc, O2]
+
+interp:
+  label: preliminary
+  layer: 12
+  max_functions: 5000
+  sae_width: 4096
+  sae_k: 32
+  sae_epochs: 40
+  sae_lr: 1.0e-3
+  eval_functions: 200
+  top_features: 20
+  ablate_features: 5
+  min_feature_fires: 10
+  min_token_count: 5

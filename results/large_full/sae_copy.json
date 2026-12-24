@@ -1,0 +1,2377 @@
+{
+  "ablation": {
+    "results": {
+      "masked": {
+        "not_visible": {
+          "clean": {
+            "exact_match": 0.002,
+            "exact_match_ci95": [
+              0.0,
+              0.005
+            ],
+            "exact_match_ci95_projects": [
+              0.0,
+              0.008458
+            ],
+            "f1": 0.057468,
+            "f1_ci95": [
+              0.048856,
+              0.066573
+            ],
+            "f1_ci95_projects": [
+              0.034109,
+              0.080861
+            ],
+            "n": 1000
+          },
+          "clean_matches_stored_eval_predictions": 0.911,
+          "control5_every_step": {
+            "exact_match": 0.001,
+            "exact_match_ci95": [
+              0.0,
+              0.004
+            ],
+            "exact_match_ci95_projects": [
+              0.0,
+              0.004229
+            ],
+            "f1": 0.056468,
+            "f1_ci95": [
+              0.048108,
+              0.06525
+            ],
+            "f1_ci95_projects": [
+              0.033859,
+              0.077842
+            ],
+            "minus_clean": {
+              "exact_match": {
+                "ci95": [
+                  -0.004,
+                  0.0
+                ],
+                "ci95_projects": [
+                  -0.004229,
+                  0.0
+                ],
+                "diff": -0.001
+              },
+              "f1": {
+                "ci95": [
+                  -0.0028,
+                  0.0
+                ],
+                "ci95_projects": [
+                  -0.004229,
+                  0.0
+                ],
+                "diff": -0.001
+              },
+              "predictions_changed": 0.027
+            },
+            "n": 1000
+          },
+          "control5_last_prompt_token": {
+            "exact_match": 0.001,
+            "exact_match_ci95": [
+              0.0,
+              0.004
+            ],
+            "exact_match_ci95_projects": [
+              0.0,
+              0.004229
+            ],
+            "f1": 0.056868,
+            "f1_ci95": [
+              0.048507,
+              0.065696
+            ],
+            "f1_ci95_projects": [
+              0.033975,
+              0.07927
+            ],
+            "minus_clean": {
+              "exact_match": {
+                "ci95": [
+                  -0.004,
+                  0.0
+                ],
+                "ci95_projects": [
+                  -0.004229,
+                  0.0
+                ],
+                "diff": -0.001
+              },
+              "f1": {
+                "ci95": [
+                  -0.0024,
+                  0.0
+                ],
+                "ci95_projects": [
+                  -0.002537,
+                  0.0
+                ],
+                "diff": -0.0006
+              },
+              "predictions_changed": 0.018
+            },
+            "n": 1000
+          },
+          "top5_every_step": {
+            "exact_match": 0.002,
+            "exact_match_ci95": [
+              0.0,
+              0.005
+            ],
+            "exact_match_ci95_projects": [
+              0.0,
+              0.008458
+            ],
+            "f1": 0.056969,
+            "f1_ci95": [
+              0.048346,
+              0.065969
+            ],
+            "f1_ci95_projects": [
+              0.034215,
+              0.079196
+            ],
+            "minus_clean": {
+              "exact_match": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "ci95_projects": [
+                  0.0,
+                  0.0
+                ],
+                "diff": 0.0
+              },
+              "f1": {
+                "ci95": [
+                  -0.002194,
+                  0.001144
+                ],
+                "ci95_projects": [
+                  -0.002138,
+                  0.001025
+                ],
+                "diff": -0.000498
+              },
+              "predictions_changed": 0.085
+            },
+            "n": 1000
+          },
+          "top5_last_prompt_token": {
+            "exact_match": 0.002,
+            "exact_match_ci95": [
+              0.0,
+              0.005
+            ],
+            "exact_match_ci95_projects": [
+              0.0,
+              0.008458
+            ],
+            "f1": 0.05744,
+            "f1_ci95": [
+              0.048828,
+              0.066572
+            ],
+            "f1_ci95_projects": [
+              0.034105,
+              0.080861
+            ],
+            "minus_clean": {
+              "exact_match": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "ci95_projects": [
+                  0.0,
+                  0.0
+                ],
+                "diff": 0.0
+              },
+              "f1": {
+                "ci95": [
+                  -8.3e-05,
+                  0.0
+                ],
+                "ci95_projects": [
+                  -7.6e-05,
+                  0.0
+                ],
+                "diff": -2.8e-05
+              },
+              "predictions_changed": 0.005
+            },
+            "n": 1000
+          }
+        },
+        "visible": {
+          "clean": {
+            "exact_match": 0.001,
+            "exact_match_ci95": [
+              0.0,
+              0.003
+            ],
+            "exact_match_ci95_projects": [
+              0.0,
+              0.008586
+            ],
+            "f1": 0.04154,
+            "f1_ci95": [
+              0.034421,
+              0.049319
+            ],
+            "f1_ci95_projects": [
+              0.021735,
+              0.059788
+            ],
+            "n": 1000
+          },
+          "clean_matches_stored_eval_predictions": 0.921,
+          "control5_every_step": {
+            "exact_match": 0.001,
+            "exact_match_ci95": [
+              0.0,
+              0.003
+            ],
+            "exact_match_ci95_projects": [
+              0.0,
+              0.008586
+            ],
+            "f1": 0.041606,
+            "f1_ci95": [
+              0.034488,
+              0.04938
+            ],
+            "f1_ci95_projects": [
+              0.021735,
+              0.059788
+            ],
+            "minus_clean": {
+              "exact_match": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "ci95_projects": [
+                  0.0,
+                  0.0
+                ],
+                "diff": 0.0
+              },
+              "f1": {
+                "ci95": [
+                  0.0,
+                  0.0002
+                ],
+                "ci95_projects": [
+                  0.0,
+                  9e-05
+                ],
+                "diff": 6.7e-05
+              },
+              "predictions_changed": 0.028
+            },
+            "n": 1000
+          },
+          "control5_last_prompt_token": {
+            "exact_match": 0.001,
+            "exact_match_ci95": [
+              0.0,
+              0.003
+            ],
+            "exact_match_ci95_projects": [
+              0.0,
+              0.008586
+            ],
+            "f1": 0.041606,
+            "f1_ci95": [
+              0.034488,
+              0.04938
+            ],
+            "f1_ci95_projects": [
+              0.021735,
+              0.059788
+            ],
+            "minus_clean": {
+              "exact_match": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "ci95_projects": [
+                  0.0,
+                  0.0
+                ],
+                "diff": 0.0
+              },
+              "f1": {
+                "ci95": [
+                  0.0,
+                  0.0002
+                ],
+                "ci95_projects": [
+                  0.0,
+                  9e-05
+                ],
+                "diff": 6.7e-05
+              },
+              "predictions_changed": 0.025
+            },
+            "n": 1000
+          },
+          "top5_every_step": {
+            "exact_match": 0.001,
+            "exact_match_ci95": [
+              0.0,
+              0.003
+            ],
+            "exact_match_ci95_projects": [
+              0.0,
+              0.008586
+            ],
+            "f1": 0.042564,
+            "f1_ci95": [
+              0.035156,
+              0.050219
+            ],
+            "f1_ci95_projects": [
+              0.027939,
+              0.066969
+            ],
+            "minus_clean": {
+              "exact_match": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "ci95_projects": [
+                  0.0,
+                  0.0
+                ],
+                "diff": 0.0
+              },
+              "f1": {
+                "ci95": [
+                  -0.001637,
+                  0.003902
+                ],
+                "ci95_projects": [
+                  -0.000868,
+                  0.011113
+                ],
+                "diff": 0.001025
+              },
+              "predictions_changed": 0.143
+            },
+            "n": 1000
+          },
+          "top5_last_prompt_token": {
+            "exact_match": 0.001,
+            "exact_match_ci95": [
+              0.0,
+              0.003
+            ],
+            "exact_match_ci95_projects": [
+              0.0,
+              0.008586
+            ],
+            "f1": 0.039865,
+            "f1_ci95": [
+              0.032775,
+              0.047078
+            ],
+            "f1_ci95_projects": [
+              0.023039,
+              0.060849
+            ],
+            "minus_clean": {
+              "exact_match": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "ci95_projects": [
+                  0.0,
+                  0.0
+                ],
+                "diff": 0.0
+              },
+              "f1": {
+                "ci95": [
+                  -0.003563,
+                  0.0
+                ],
+                "ci95_projects": [
+                  -0.002708,
+                  0.003306
+                ],
+                "diff": -0.001675
+              },
+              "predictions_changed": 0.041
+            },
+            "n": 1000
+          }
+        }
+      },
+      "raw": {
+        "not_visible": {
+          "clean": {
+            "exact_match": 0.002,
+            "exact_match_ci95": [
+              0.0,
+              0.005
+            ],
+            "exact_match_ci95_projects": [
+              0.0,
+              0.008458
+            ],
+            "f1": 0.075831,
+            "f1_ci95": [
+              0.065245,
+              0.086307
+            ],
+            "f1_ci95_projects": [
+              0.043538,
+              0.102472
+            ],
+            "n": 1000
+          },
+          "clean_matches_stored_eval_predictions": 0.903,
+          "control5_every_step": {
+            "exact_match": 0.001,
+            "exact_match_ci95": [
+              0.0,
+              0.004
+            ],
+            "exact_match_ci95_projects": [
+              0.0,
+              0.004229
+            ],
+            "f1": 0.075631,
+            "f1_ci95": [
+              0.065439,
+              0.08582
+            ],
+            "f1_ci95_projects": [
+              0.043182,
+              0.101779
+            ],
+            "minus_clean": {
+              "exact_match": {
+                "ci95": [
+                  -0.004,
+                  0.0
+                ],
+                "ci95_projects": [
+                  -0.004229,
+                  0.0
+                ],
+                "diff": -0.001
+              },
+              "f1": {
+                "ci95": [
+                  -0.0018,
+                  0.0012
+                ],
+                "ci95_projects": [
+                  -0.002378,
+                  0.000965
+                ],
+                "diff": -0.0002
+              },
+              "predictions_changed": 0.023
+            },
+            "n": 1000
+          },
+          "control5_last_prompt_token": {
+            "exact_match": 0.001,
+            "exact_match_ci95": [
+              0.0,
+              0.004
+            ],
+            "exact_match_ci95_projects": [
+              0.0,
+              0.004229
+            ],
+            "f1": 0.075231,
+            "f1_ci95": [
+              0.065037,
+              0.085357
+            ],
+            "f1_ci95_projects": [
+              0.04318,
+              0.101266
+            ],
+            "minus_clean": {
+              "exact_match": {
+                "ci95": [
+                  -0.004,
+                  0.0
+                ],
+                "ci95_projects": [
+                  -0.004229,
+                  0.0
+                ],
+                "diff": -0.001
+              },
+              "f1": {
+                "ci95": [
+                  -0.0024,
+                  0.0
+                ],
+                "ci95_projects": [
+                  -0.002537,
+                  0.0
+                ],
+                "diff": -0.0006
+              },
+              "predictions_changed": 0.017
+            },
+            "n": 1000
+          },
+          "top5_every_step": {
+            "exact_match": 0.002,
+            "exact_match_ci95": [
+              0.0,
+              0.005
+            ],
+            "exact_match_ci95_projects": [
+              0.0,
+              0.008458
+            ],
+            "f1": 0.0741,
+            "f1_ci95": [
+              0.063818,
+              0.084609
+            ],
+            "f1_ci95_projects": [
+              0.042978,
+              0.099885
+            ],
+            "minus_clean": {
+              "exact_match": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "ci95_projects": [
+                  0.0,
+                  0.0
+                ],
+                "diff": 0.0
+              },
+              "f1": {
+                "ci95": [
+                  -0.004163,
+                  0.000662
+                ],
+                "ci95_projects": [
+                  -0.003224,
+                  8.4e-05
+                ],
+                "diff": -0.001731
+              },
+              "predictions_changed": 0.082
+            },
+            "n": 1000
+          },
+          "top5_last_prompt_token": {
+            "exact_match": 0.002,
+            "exact_match_ci95": [
+              0.0,
+              0.005
+            ],
+            "exact_match_ci95_projects": [
+              0.0,
+              0.008458
+            ],
+            "f1": 0.074665,
+            "f1_ci95": [
+              0.064527,
+              0.085013
+            ],
+            "f1_ci95_projects": [
+              0.043034,
+              0.10092
+            ],
+            "minus_clean": {
+              "exact_match": {
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "ci95_projects": [
+                  0.0,
+                  0.0
+                ],
+                "diff": 0.0
+              },
+              "f1": {
+                "ci95": [
+                  -0.002667,
+                  0.0
+                ],
+                "ci95_projects": [
+                  -0.00225,
+                  0.0
+                ],
+                "diff": -0.001167
+              },
+              "predictions_changed": 0.006
+            },
+            "n": 1000
+          }
+        },
+        "visible": {
+          "clean": {
+            "exact_match": 0.71,
+            "exact_match_ci95": [
+              0.683,
+              0.737
+            ],
+            "exact_match_ci95_projects": [
+              0.659104,
+              0.895265
+            ],
+            "f1": 0.836455,
+            "f1_ci95": [
+              0.817441,
+              0.856205
+            ],
+            "f1_ci95_projects": [
+              0.808427,
+              0.939399
+            ],
+            "n": 1000
+          },
+          "clean_matches_stored_eval_predictions": 0.966,
+          "control5_every_step": {
+            "exact_match": 0.711,
+            "exact_match_ci95": [
+              0.684,
+              0.739
+            ],
+            "exact_match_ci95_projects": [
+              0.65961,
+              0.898746
+            ],
+            "f1": 0.836142,
+            "f1_ci95": [
+              0.816783,
+              0.85587
+            ],
+            "f1_ci95_projects": [
+              0.807711,
+              0.941959
+            ],
+            "minus_clean": {
+              "exact_match": {
+                "ci95": [
+                  -0.002,
+                  0.004025
+                ],
+                "ci95_projects": [
+                  0.0,
+                  0.008266
+                ],
+                "diff": 0.001
+              },
+              "f1": {
+                "ci95": [
+                  -0.002258,
+                  0.001361
+                ],
+                "ci95_projects": [
+                  -0.001054,
+                  0.004133
+                ],
+                "diff": -0.000313
+              },
+              "predictions_changed": 0.006
+            },
+            "n": 1000
+          },
+          "control5_last_prompt_token": {
+            "exact_match": 0.71,
+            "exact_match_ci95": [
+              0.683,
+              0.738
+            ],
+            "exact_match_ci95_projects": [
+              0.659104,
+              0.895265
+            ],
+            "f1": 0.835642,
+            "f1_ci95": [
+              0.816423,
+              0.855224
+            ],
+            "f1_ci95_projects": [
+              0.807301,
+              0.939399
+            ],
+            "minus_clean": {
+              "exact_match": {
+                "ci95": [
+                  -0.003,
+                  0.003
+                ],
+                "ci95_projects": [
+                  0.0,
+                  0.0
+                ],
+                "diff": 0.0
+              },
+              "f1": {
+                "ci95": [
+                  -0.002556,
+                  0.000222
+                ],
+                "ci95_projects": [
+                  -0.0011,
+                  0.0
+                ],
+                "diff": -0.000813
+              },
+              "predictions_changed": 0.005
+            },
+            "n": 1000
+          },
+          "top5_every_step": {
+            "exact_match": 0.679,
+            "exact_match_ci95": [
+              0.652,
+              0.707
+            ],
+            "exact_match_ci95_projects": [
+              0.621892,
+              0.886494
+            ],
+            "f1": 0.814991,
+            "f1_ci95": [
+              0.795027,
+              0.835263
+            ],
+            "f1_ci95_projects": [
+              0.783632,
+              0.933429
+            ],
+            "minus_clean": {
+              "exact_match": {
+                "ci95": [
+                  -0.043,
+                  -0.02
+                ],
+                "ci95_projects": [
+                  -0.037964,
+                  -0.002538
+                ],
+                "diff": -0.031
+              },
+              "f1": {
+                "ci95": [
+                  -0.029444,
+                  -0.014222
+                ],
+                "ci95_projects": [
+                  -0.025149,
+                  -0.004404
+                ],
+                "diff": -0.021464
+              },
+              "predictions_changed": 0.086
+            },
+            "n": 1000
+          },
+          "top5_last_prompt_token": {
+            "exact_match": 0.693,
+            "exact_match_ci95": [
+              0.665975,
+              0.721
+            ],
+            "exact_match_ci95_projects": [
+              0.638605,
+              0.892024
+            ],
+            "f1": 0.821895,
+            "f1_ci95": [
+              0.8021,
+              0.841519
+            ],
+            "f1_ci95_projects": [
+              0.792039,
+              0.936823
+            ],
+            "minus_clean": {
+              "exact_match": {
+                "ci95": [
+                  -0.026,
+                  -0.009
+                ],
+                "ci95_projects": [
+                  -0.021057,
+                  0.002794
+                ],
+                "diff": -0.017
+              },
+              "f1": {
+                "ci95": [
+                  -0.021301,
+                  -0.008433
+                ],
+                "ci95_projects": [
+                  -0.018372,
+                  -0.002135
+                ],
+                "diff": -0.01456
+              },
+              "predictions_changed": 0.046
+            },
+            "n": 1000
+          }
+        }
+      }
+    },
+    "sample_per_group": {
+      "not_visible": 1000,
+      "visible": 1000
+    }
+  },
+  "ablation_method": "decoder contributions of the listed features subtracted from the block output (SAE error term kept); last_prompt_token = prompt pass only, every_step = also at each generated token. Control = 5 random alive features with matching val firing counts. CIs: 95% percentile bootstrap, 2000 resamples, functions or whole projects.",
+  "features": {
+    "control": [
+      3816,
+      2153,
+      493,
+      9,
+      728
+    ],
+    "control_val": {
+      "2153": {
+        "auroc_activation": 0.4704,
+        "f1": 0.003,
+        "fire_rate": 0.0583,
+        "fire_rate_not_visible": 0.0621,
+        "fire_rate_visible": 0.0029,
+        "mcc": -0.0612,
+        "mean_activation_not_visible": 0.0258,
+        "mean_activation_visible": 0.0012,
+        "mean_activation_when_firing": 0.416,
+        "precision": 0.0031,
+        "recall": 0.0029
+      },
+      "3816": {
+        "auroc_activation": 0.4716,
+        "f1": 0.0189,
+        "fire_rate": 0.0734,
+        "fire_rate_not_visible": 0.0769,
+        "fire_rate_visible": 0.0205,
+        "mcc": -0.0525,
+        "mean_activation_not_visible": 0.0391,
+        "mean_activation_visible": 0.0074,
+        "mean_activation_when_firing": 0.505,
+        "precision": 0.0175,
+        "recall": 0.0205
+      },
+      "493": {
+        "auroc_activation": 0.5013,
+        "f1": 0.0589,
+        "fire_rate": 0.0494,
+        "fire_rate_not_visible": 0.0491,
+        "fire_rate_visible": 0.0526,
+        "mcc": 0.0039,
+        "mean_activation_not_visible": 0.0321,
+        "mean_activation_visible": 0.0213,
+        "mean_activation_when_firing": 0.6371,
+        "precision": 0.0669,
+        "recall": 0.0526
+      },
+      "728": {
+        "auroc_activation": 0.5046,
+        "f1": 0.0378,
+        "fire_rate": 0.0149,
+        "fire_rate_not_visible": 0.0143,
+        "fire_rate_visible": 0.0234,
+        "mcc": 0.0182,
+        "mean_activation_not_visible": 0.0062,
+        "mean_activation_visible": 0.0106,
+        "mean_activation_when_firing": 0.4357,
+        "precision": 0.0988,
+        "recall": 0.0234
+      },
+      "9": {
+        "auroc_activation": 0.5102,
+        "f1": 0.0605,
+        "fire_rate": 0.0222,
+        "fire_rate_not_visible": 0.0209,
+        "fire_rate_visible": 0.0409,
+        "mcc": 0.0329,
+        "mean_activation_not_visible": 0.0107,
+        "mean_activation_visible": 0.0323,
+        "mean_activation_when_firing": 0.542,
+        "precision": 0.1157,
+        "recall": 0.0409
+      }
+    },
+    "examples_test_unseen_raw": {
+      "1281": [
+        {
+          "activation": 2.172,
+          "name": "mi_strnicmp",
+          "name_visible": true,
+          "project": "mimalloc"
+        },
+        {
+          "activation": 1.947,
+          "name": "mi_strnicmp",
+          "name_visible": true,
+          "project": "mimalloc"
+        },
+        {
+          "activation": 1.795,
+          "name": "str_find_notalnum",
+          "name_visible": true,
+          "project": "sxml"
+        },
+        {
+          "activation": 1.698,
+          "name": "str_findstr",
+          "name_visible": true,
+          "project": "sxml"
+        },
+        {
+          "activation": 1.695,
+          "name": "str_ltrim",
+          "name_visible": true,
+          "project": "sxml"
+        },
+        {
+          "activation": 1.688,
+          "name": "mi_fast_divide",
+          "name_visible": true,
+          "project": "mimalloc"
+        },
+        {
+          "activation": 1.637,
+          "name": "mi_strnicmp",
+          "name_visible": true,
+          "project": "mimalloc"
+        },
+        {
+          "activation": 1.584,
+          "name": "str_findchr",
+          "name_visible": true,
+          "project": "sxml"
+        }
+      ],
+      "144": [
+        {
+          "activation": 2.818,
+          "name": "qrcodegen_calc_segment_buffer_size",
+          "name_visible": true,
+          "project": "qrcodegen"
+        },
+        {
+          "activation": 2.797,
+          "name": "get_total_bits",
+          "name_visible": true,
+          "project": "qrcodegen"
+        },
+        {
+          "activation": 2.771,
+          "name": "qrcodegen_make_numeric",
+          "name_visible": true,
+          "project": "qrcodegen"
+        },
+        {
+          "activation": 2.723,
+          "name": "qrcodegen_make_alphanumeric",
+          "name_visible": true,
+          "project": "qrcodegen"
+        },
+        {
+          "activation": 2.626,
+          "name": "qrcodegen_encode_segments_advanced",
+          "name_visible": true,
+          "project": "qrcodegen"
+        },
+        {
+          "activation": 2.625,
+          "name": "qrcodegen_make_alphanumeric",
+          "name_visible": true,
+          "project": "qrcodegen"
+        },
+        {
+          "activation": 2.543,
+          "name": "qrcodegen_make_alphanumeric",
+          "name_visible": true,
+          "project": "qrcodegen"
+        },
+        {
+          "activation": 2.543,
+          "name": "qrcodegen_make_numeric",
+          "name_visible": true,
+          "project": "qrcodegen"
+        }
+      ],
+      "2146": [
+        {
+          "activation": 1.668,
+          "name": "vec_pop",
+          "name_visible": true,
+          "project": "8cc"
+        },
+        {
+          "activation": 1.528,
+          "name": "vec_get",
+          "name_visible": true,
+          "project": "8cc"
+        },
+        {
+          "activation": 1.123,
+          "name": "hoedown_stack_push",
+          "name_visible": true,
+          "project": "hoedown"
+        },
+        {
+          "activation": 1.111,
+          "name": "str_ltrim",
+          "name_visible": true,
+          "project": "sxml"
+        },
+        {
+          "activation": 1.11,
+          "name": "hoedown_buffer_set",
+          "name_visible": true,
+          "project": "hoedown"
+        },
+        {
+          "activation": 1.084,
+          "name": "hoedown_buffer_put_utf8",
+          "name_visible": true,
+          "project": "hoedown"
+        },
+        {
+          "activation": 1.072,
+          "name": "str_startswith",
+          "name_visible": true,
+          "project": "sxml"
+        },
+        {
+          "activation": 1.07,
+          "name": "str_rtrim",
+          "name_visible": true,
+          "project": "sxml"
+        }
+      ],
+      "247": [
+        {
+          "activation": 2.832,
+          "name": "qrcodegen_is_alphanumeric",
+          "name_visible": true,
+          "project": "qrcodegen"
+        },
+        {
+          "activation": 2.724,
+          "name": "qrcodegen_is_numeric",
+          "name_visible": true,
+          "project": "qrcodegen"
+        },
+        {
+          "activation": 2.698,
+          "name": "qrcodegen_is_numeric",
+          "name_visible": true,
+          "project": "qrcodegen"
+        },
+        {
+          "activation": 2.657,
+          "name": "qrcodegen_get_size",
+          "name_visible": true,
+          "project": "qrcodegen"
+        },
+        {
+          "activation": 2.598,
+          "name": "num_char_count_bits",
+          "name_visible": true,
+          "project": "qrcodegen"
+        },
+        {
+          "activation": 2.592,
+          "name": "qrcodegen_is_alphanumeric",
+          "name_visible": true,
+          "project": "qrcodegen"
+        },
+        {
+          "activation": 2.496,
+          "name": "qrcodegen_is_alphanumeric",
+          "name_visible": true,
+          "project": "qrcodegen"
+        },
+        {
+          "activation": 2.479,
+          "name": "mi_heap_init_theap",
+          "name_visible": true,
+          "project": "mimalloc"
+        }
+      ],
+      "3744": [
+        {
+          "activation": 1.029,
+          "name": "mi_abandoned_page_try_reclaim",
+          "name_visible": true,
+          "project": "mimalloc"
+        },
+        {
+          "activation": 1.023,
+          "name": "mi_abandoned_page_try_reabandon_to_mapped",
+          "name_visible": true,
+          "project": "mimalloc"
+        },
+        {
+          "activation": 0.893,
+          "name": "mi_malloc_generic_admin",
+          "name_visible": true,
+          "project": "mimalloc"
+        },
+        {
+          "activation": 0.842,
+          "name": "mi_bchunkmap_try_clear",
+          "name_visible": false,
+          "project": "mimalloc"
+        },
+        {
+          "activation": 0.809,
+          "name": "mi_arenas_page_try_find_abandoned",
+          "name_visible": true,
+          "project": "mimalloc"
+        },
+        {
+          "activation": 0.799,
+          "name": "mi_bbitmap_chunkmap_set",
+          "name_visible": true,
+          "project": "mimalloc"
+        },
+        {
+          "activation": 0.761,
+          "name": "parse_start",
+          "name_visible": true,
+          "project": "sxml"
+        },
+        {
+          "activation": 0.745,
+          "name": "mi_thread_id_of",
+          "name_visible": true,
+          "project": "mimalloc"
+        }
+      ]
+    },
+    "n_alive_on_val": 977,
+    "selection": "alive on val (fires on >= 20 of 5450 val functions), ranked by val MCC of 'fires' for name_visible (raw prompts)",
+    "top": [
+      247,
+      144,
+      1281,
+      3744,
+      2146
+    ],
+    "top20_by_val_mcc": [
+      {
+        "feature": 247,
+        "test_unseen_raw": {
+          "auroc_activation": 0.9473,
+          "f1": 0.8634,
+          "fire_rate": 0.2099,
+          "fire_rate_not_visible": 0.048,
+          "fire_rate_visible": 0.9196,
+          "mcc": 0.8322,
+          "mean_activation_not_visible": 0.0359,
+          "mean_activation_visible": 1.0975,
+          "mean_activation_when_firing": 1.1103,
+          "precision": 0.8136,
+          "recall": 0.9196
+        },
+        "val": {
+          "auroc_activation": 0.9143,
+          "f1": 0.7458,
+          "fire_rate": 0.0794,
+          "fire_rate_not_visible": 0.0282,
+          "fire_rate_visible": 0.845,
+          "mcc": 0.7325,
+          "mean_activation_not_visible": 0.0262,
+          "mean_activation_visible": 1.3135,
+          "mean_activation_when_firing": 1.347,
+          "precision": 0.6674,
+          "recall": 0.845
+        }
+      },
+      {
+        "feature": 144,
+        "test_unseen_raw": {
+          "auroc_activation": 0.8585,
+          "f1": 0.7642,
+          "fire_rate": 0.1771,
+          "fire_rate_not_visible": 0.0472,
+          "fire_rate_visible": 0.7465,
+          "mcc": 0.7123,
+          "mean_activation_not_visible": 0.0242,
+          "mean_activation_visible": 0.6376,
+          "mean_activation_when_firing": 0.7801,
+          "precision": 0.7828,
+          "recall": 0.7465
+        },
+        "val": {
+          "auroc_activation": 0.8276,
+          "f1": 0.6796,
+          "fire_rate": 0.0604,
+          "fire_rate_not_visible": 0.0198,
+          "fire_rate_visible": 0.6667,
+          "mcc": 0.6587,
+          "mean_activation_not_visible": 0.0093,
+          "mean_activation_visible": 0.6401,
+          "mean_activation_when_firing": 0.8101,
+          "precision": 0.693,
+          "recall": 0.6667
+        }
+      },
+      {
+        "feature": 1281,
+        "test_unseen_raw": {
+          "auroc_activation": 0.6837,
+          "f1": 0.5305,
+          "fire_rate": 0.0768,
+          "fire_rate_not_visible": 0.0088,
+          "fire_rate_visible": 0.375,
+          "mcc": 0.5347,
+          "mean_activation_not_visible": 0.0037,
+          "mean_activation_visible": 0.2242,
+          "mean_activation_when_firing": 0.5813,
+          "precision": 0.9064,
+          "recall": 0.375
+        },
+        "val": {
+          "auroc_activation": 0.7651,
+          "f1": 0.6466,
+          "fire_rate": 0.0411,
+          "fire_rate_not_visible": 0.008,
+          "fire_rate_visible": 0.5351,
+          "mcc": 0.6439,
+          "mean_activation_not_visible": 0.0027,
+          "mean_activation_visible": 0.3989,
+          "mean_activation_when_firing": 0.6708,
+          "precision": 0.817,
+          "recall": 0.5351
+        }
+      },
+      {
+        "feature": 3744,
+        "test_unseen_raw": {
+          "auroc_activation": 0.5561,
+          "f1": 0.2071,
+          "fire_rate": 0.0279,
+          "fire_rate_not_visible": 0.0071,
+          "fire_rate_visible": 0.1191,
+          "mcc": 0.2646,
+          "mean_activation_not_visible": 0.0027,
+          "mean_activation_visible": 0.0483,
+          "mean_activation_when_firing": 0.3994,
+          "precision": 0.793,
+          "recall": 0.1191
+        },
+        "val": {
+          "auroc_activation": 0.6658,
+          "f1": 0.4893,
+          "fire_rate": 0.0228,
+          "fire_rate_not_visible": 0.002,
+          "fire_rate_visible": 0.3333,
+          "mcc": 0.5389,
+          "mean_activation_not_visible": 0.0009,
+          "mean_activation_visible": 0.1746,
+          "mean_activation_when_firing": 0.5171,
+          "precision": 0.9194,
+          "recall": 0.3333
+        }
+      },
+      {
+        "feature": 2146,
+        "test_unseen_raw": {
+          "auroc_activation": 0.5669,
+          "f1": 0.2366,
+          "fire_rate": 0.0262,
+          "fire_rate_not_visible": 0.0013,
+          "fire_rate_visible": 0.135,
+          "mcc": 0.3256,
+          "mean_activation_not_visible": 0.0004,
+          "mean_activation_visible": 0.0651,
+          "mean_activation_when_firing": 0.4741,
+          "precision": 0.9583,
+          "recall": 0.135
+        },
+        "val": {
+          "auroc_activation": 0.63,
+          "f1": 0.4111,
+          "fire_rate": 0.0167,
+          "fire_rate_not_visible": 0.0004,
+          "fire_rate_visible": 0.2602,
+          "mcc": 0.4918,
+          "mean_activation_not_visible": 0.0001,
+          "mean_activation_visible": 0.1174,
+          "mean_activation_when_firing": 0.447,
+          "precision": 0.978,
+          "recall": 0.2602
+        }
+      },
+      {
+        "feature": 1019,
+        "test_unseen_raw": {
+          "auroc_activation": 0.8703,
+          "f1": 0.7402,
+          "fire_rate": 0.2044,
+          "fire_rate_not_visible": 0.0737,
+          "fire_rate_visible": 0.7776,
+          "mcc": 0.6787,
+          "mean_activation_not_visible": 0.0406,
+          "mean_activation_visible": 0.8438,
+          "mean_activation_when_firing": 0.9281,
+          "precision": 0.7063,
+          "recall": 0.7776
+        },
+        "val": {
+          "auroc_activation": 0.7482,
+          "f1": 0.5183,
+          "fire_rate": 0.0626,
+          "fire_rate_not_visible": 0.0321,
+          "fire_rate_visible": 0.5175,
+          "mcc": 0.4861,
+          "mean_activation_not_visible": 0.0131,
+          "mean_activation_visible": 0.4318,
+          "mean_activation_when_firing": 0.6287,
+          "precision": 0.5191,
+          "recall": 0.5175
+        }
+      },
+      {
+        "feature": 2715,
+        "test_unseen_raw": {
+          "auroc_activation": 0.8893,
+          "f1": 0.7852,
+          "fire_rate": 0.1979,
+          "fire_rate_not_visible": 0.0581,
+          "fire_rate_visible": 0.811,
+          "mcc": 0.7349,
+          "mean_activation_not_visible": 0.0365,
+          "mean_activation_visible": 0.8421,
+          "mean_activation_when_firing": 0.9402,
+          "precision": 0.761,
+          "recall": 0.811
+        },
+        "val": {
+          "auroc_activation": 0.827,
+          "f1": 0.4893,
+          "fire_rate": 0.1165,
+          "fire_rate_not_visible": 0.0775,
+          "fire_rate_visible": 0.6988,
+          "mcc": 0.4696,
+          "mean_activation_not_visible": 0.0386,
+          "mean_activation_visible": 0.6074,
+          "mean_activation_when_firing": 0.6375,
+          "precision": 0.3764,
+          "recall": 0.6988
+        }
+      },
+      {
+        "feature": 648,
+        "test_unseen_raw": {
+          "auroc_activation": 0.6523,
+          "f1": 0.4606,
+          "fire_rate": 0.0699,
+          "fire_rate_not_visible": 0.0135,
+          "fire_rate_visible": 0.3169,
+          "mcc": 0.4628,
+          "mean_activation_not_visible": 0.0057,
+          "mean_activation_visible": 0.1747,
+          "mean_activation_when_firing": 0.5311,
+          "precision": 0.8424,
+          "recall": 0.3169
+        },
+        "val": {
+          "auroc_activation": 0.6672,
+          "f1": 0.4606,
+          "fire_rate": 0.0305,
+          "fire_rate_not_visible": 0.0096,
+          "fire_rate_visible": 0.3421,
+          "mcc": 0.4693,
+          "mean_activation_not_visible": 0.0036,
+          "mean_activation_visible": 0.2206,
+          "mean_activation_when_firing": 0.5647,
+          "precision": 0.7048,
+          "recall": 0.3421
+        }
+      },
+      {
+        "feature": 3572,
+        "test_unseen_raw": {
+          "auroc_activation": 0.6429,
+          "f1": 0.4357,
+          "fire_rate": 0.0729,
+          "fire_rate_not_visible": 0.0203,
+          "fire_rate_visible": 0.3034,
+          "mcc": 0.4234,
+          "mean_activation_not_visible": 0.0078,
+          "mean_activation_visible": 0.1727,
+          "mean_activation_when_firing": 0.5265,
+          "precision": 0.7728,
+          "recall": 0.3034
+        },
+        "val": {
+          "auroc_activation": 0.635,
+          "f1": 0.3942,
+          "fire_rate": 0.0257,
+          "fire_rate_not_visible": 0.0088,
+          "fire_rate_visible": 0.2778,
+          "mcc": 0.4123,
+          "mean_activation_not_visible": 0.0034,
+          "mean_activation_visible": 0.1596,
+          "mean_activation_when_firing": 0.5132,
+          "precision": 0.6786,
+          "recall": 0.2778
+        }
+      },
+      {
+        "feature": 3350,
+        "test_unseen_raw": {
+          "auroc_activation": 0.6811,
+          "f1": 0.4929,
+          "fire_rate": 0.1274,
+          "fire_rate_not_visible": 0.0617,
+          "fire_rate_visible": 0.4155,
+          "mcc": 0.4126,
+          "mean_activation_not_visible": 0.0335,
+          "mean_activation_visible": 0.3149,
+          "mean_activation_when_firing": 0.673,
+          "precision": 0.6056,
+          "recall": 0.4155
+        },
+        "val": {
+          "auroc_activation": 0.7091,
+          "f1": 0.4351,
+          "fire_rate": 0.0688,
+          "fire_rate_not_visible": 0.0429,
+          "fire_rate_visible": 0.4561,
+          "mcc": 0.3959,
+          "mean_activation_not_visible": 0.0203,
+          "mean_activation_visible": 0.2806,
+          "mean_activation_when_firing": 0.5325,
+          "precision": 0.416,
+          "recall": 0.4561
+        }
+      },
+      {
+        "feature": 226,
+        "test_unseen_raw": {
+          "auroc_activation": 0.5783,
+          "f1": 0.2718,
+          "fire_rate": 0.0316,
+          "fire_rate_not_visible": 0.0025,
+          "fire_rate_visible": 0.159,
+          "mcc": 0.3479,
+          "mean_activation_not_visible": 0.0009,
+          "mean_activation_visible": 0.0778,
+          "mean_activation_when_firing": 0.4804,
+          "precision": 0.9345,
+          "recall": 0.159
+        },
+        "val": {
+          "auroc_activation": 0.5899,
+          "f1": 0.3002,
+          "fire_rate": 0.013,
+          "fire_rate_not_visible": 0.0018,
+          "fire_rate_visible": 0.1813,
+          "mcc": 0.384,
+          "mean_activation_not_visible": 0.0006,
+          "mean_activation_visible": 0.0879,
+          "mean_activation_when_firing": 0.4645,
+          "precision": 0.8732,
+          "recall": 0.1813
+        }
+      },
+      {
+        "feature": 83,
+        "test_unseen_raw": {
+          "auroc_activation": 0.5458,
+          "f1": 0.17,
+          "fire_rate": 0.0194,
+          "fire_rate_not_visible": 0.0024,
+          "fire_rate_visible": 0.0939,
+          "mcc": 0.2579,
+          "mean_activation_not_visible": 0.0007,
+          "mean_activation_visible": 0.0544,
+          "mean_activation_when_firing": 0.552,
+          "precision": 0.8989,
+          "recall": 0.0939
+        },
+        "val": {
+          "auroc_activation": 0.5941,
+          "f1": 0.3034,
+          "fire_rate": 0.0171,
+          "fire_rate_not_visible": 0.0053,
+          "fire_rate_visible": 0.193,
+          "mcc": 0.3515,
+          "mean_activation_not_visible": 0.002,
+          "mean_activation_visible": 0.0988,
+          "mean_activation_when_firing": 0.4751,
+          "precision": 0.7097,
+          "recall": 0.193
+        }
+      },
+      {
+        "feature": 13,
+        "test_unseen_raw": {
+          "auroc_activation": 0.6,
+          "f1": 0.3341,
+          "fire_rate": 0.0459,
+          "fire_rate_not_visible": 0.0088,
+          "fire_rate_visible": 0.2083,
+          "mcc": 0.3708,
+          "mean_activation_not_visible": 0.0033,
+          "mean_activation_visible": 0.0959,
+          "mean_activation_when_firing": 0.4466,
+          "precision": 0.8432,
+          "recall": 0.2083
+        },
+        "val": {
+          "auroc_activation": 0.6189,
+          "f1": 0.3433,
+          "fire_rate": 0.0292,
+          "fire_rate_not_visible": 0.0143,
+          "fire_rate_visible": 0.2515,
+          "mcc": 0.3418,
+          "mean_activation_not_visible": 0.0057,
+          "mean_activation_visible": 0.1172,
+          "mean_activation_when_firing": 0.4346,
+          "precision": 0.5409,
+          "recall": 0.2515
+        }
+      },
+      {
+        "feature": 2656,
+        "test_unseen_raw": {
+          "auroc_activation": 0.5624,
+          "f1": 0.224,
+          "fire_rate": 0.0264,
+          "fire_rate_not_visible": 0.0032,
+          "fire_rate_visible": 0.1279,
+          "mcc": 0.3027,
+          "mean_activation_not_visible": 0.0011,
+          "mean_activation_visible": 0.0636,
+          "mean_activation_when_firing": 0.4809,
+          "precision": 0.9008,
+          "recall": 0.1279
+        },
+        "val": {
+          "auroc_activation": 0.5695,
+          "f1": 0.2418,
+          "fire_rate": 0.0101,
+          "fire_rate_not_visible": 0.0014,
+          "fire_rate_visible": 0.1404,
+          "mcc": 0.3372,
+          "mean_activation_not_visible": 0.0005,
+          "mean_activation_visible": 0.0833,
+          "mean_activation_when_firing": 0.5658,
+          "precision": 0.8727,
+          "recall": 0.1404
+        }
+      },
+      {
+        "feature": 3766,
+        "test_unseen_raw": {
+          "auroc_activation": 0.5127,
+          "f1": 0.0513,
+          "fire_rate": 0.0057,
+          "fire_rate_not_visible": 0.0009,
+          "fire_rate_visible": 0.0264,
+          "mcc": 0.132,
+          "mean_activation_not_visible": 0.0004,
+          "mean_activation_visible": 0.0088,
+          "mean_activation_when_firing": 0.3416,
+          "precision": 0.8654,
+          "recall": 0.0264
+        },
+        "val": {
+          "auroc_activation": 0.5607,
+          "f1": 0.2148,
+          "fire_rate": 0.009,
+          "fire_rate_not_visible": 0.0014,
+          "fire_rate_visible": 0.1228,
+          "mcc": 0.312,
+          "mean_activation_not_visible": 0.0005,
+          "mean_activation_visible": 0.0511,
+          "mean_activation_when_firing": 0.4062,
+          "precision": 0.8571,
+          "recall": 0.1228
+        }
+      },
+      {
+        "feature": 3723,
+        "test_unseen_raw": {
+          "auroc_activation": 0.5073,
+          "f1": 0.0289,
+          "fire_rate": 0.0028,
+          "fire_rate_not_visible": 0.0001,
+          "fire_rate_visible": 0.0147,
+          "mcc": 0.1064,
+          "mean_activation_not_visible": 0.0001,
+          "mean_activation_visible": 0.0051,
+          "mean_activation_when_firing": 0.3516,
+          "precision": 0.9615,
+          "recall": 0.0147
+        },
+        "val": {
+          "auroc_activation": 0.5453,
+          "f1": 0.1662,
+          "fire_rate": 0.0057,
+          "fire_rate_not_visible": 0.0,
+          "fire_rate_visible": 0.0906,
+          "mcc": 0.2923,
+          "mean_activation_not_visible": 0.0,
+          "mean_activation_visible": 0.0397,
+          "mean_activation_when_firing": 0.4379,
+          "precision": 1.0,
+          "recall": 0.0906
+        }
+      },
+      {
+        "feature": 2537,
+        "test_unseen_raw": {
+          "auroc_activation": 0.773,
+          "f1": 0.5795,
+          "fire_rate": 0.2446,
+          "fire_rate_not_visible": 0.1472,
+          "fire_rate_visible": 0.6714,
+          "mcc": 0.4742,
+          "mean_activation_not_visible": 0.1048,
+          "mean_activation_visible": 0.5742,
+          "mean_activation_when_firing": 0.785,
+          "precision": 0.5098,
+          "recall": 0.6714
+        },
+        "val": {
+          "auroc_activation": 0.6961,
+          "f1": 0.3344,
+          "fire_rate": 0.115,
+          "fire_rate_not_visible": 0.091,
+          "fire_rate_visible": 0.4737,
+          "mcc": 0.2908,
+          "mean_activation_not_visible": 0.0497,
+          "mean_activation_visible": 0.3116,
+          "mean_activation_when_firing": 0.575,
+          "precision": 0.2584,
+          "recall": 0.4737
+        }
+      },
+      {
+        "feature": 3447,
+        "test_unseen_raw": {
+          "auroc_activation": 0.5194,
+          "f1": 0.0782,
+          "fire_rate": 0.0095,
+          "fire_rate_not_visible": 0.0023,
+          "fire_rate_visible": 0.0411,
+          "mcc": 0.1557,
+          "mean_activation_not_visible": 0.0008,
+          "mean_activation_visible": 0.0181,
+          "mean_activation_when_firing": 0.4196,
+          "precision": 0.8046,
+          "recall": 0.0411
+        },
+        "val": {
+          "auroc_activation": 0.5674,
+          "f1": 0.2297,
+          "fire_rate": 0.0139,
+          "fire_rate_not_visible": 0.0055,
+          "fire_rate_visible": 0.1404,
+          "mcc": 0.2789,
+          "mean_activation_not_visible": 0.0025,
+          "mean_activation_visible": 0.0558,
+          "mean_activation_when_firing": 0.4186,
+          "precision": 0.6316,
+          "recall": 0.1404
+        }
+      },
+      {
+        "feature": 3823,
+        "test_unseen_raw": {
+          "auroc_activation": 0.5842,
+          "f1": 0.2898,
+          "fire_rate": 0.0354,
+          "fire_rate_not_visible": 0.0041,
+          "fire_rate_visible": 0.1725,
+          "mcc": 0.3543,
+          "mean_activation_not_visible": 0.0015,
+          "mean_activation_visible": 0.067,
+          "mean_activation_when_firing": 0.3848,
+          "precision": 0.9046,
+          "recall": 0.1725
+        },
+        "val": {
+          "auroc_activation": 0.5675,
+          "f1": 0.2291,
+          "fire_rate": 0.0141,
+          "fire_rate_not_visible": 0.0057,
+          "fire_rate_visible": 0.1404,
+          "mcc": 0.2767,
+          "mean_activation_not_visible": 0.0016,
+          "mean_activation_visible": 0.0526,
+          "mean_activation_when_firing": 0.3388,
+          "precision": 0.6234,
+          "recall": 0.1404
+        }
+      },
+      {
+        "feature": 1943,
+        "test_unseen_raw": {
+          "auroc_activation": 0.6503,
+          "f1": 0.4405,
+          "fire_rate": 0.1246,
+          "fire_rate_not_visible": 0.0691,
+          "fire_rate_visible": 0.368,
+          "mcc": 0.352,
+          "mean_activation_not_visible": 0.04,
+          "mean_activation_visible": 0.2197,
+          "mean_activation_when_firing": 0.5891,
+          "precision": 0.5486,
+          "recall": 0.368
+        },
+        "val": {
+          "auroc_activation": 0.6751,
+          "f1": 0.3169,
+          "fire_rate": 0.1086,
+          "fire_rate_not_visible": 0.0869,
+          "fire_rate_visible": 0.4327,
+          "mcc": 0.2695,
+          "mean_activation_not_visible": 0.049,
+          "mean_activation_visible": 0.2623,
+          "mean_activation_when_firing": 0.5742,
+          "precision": 0.25,
+          "recall": 0.4327
+        }
+      }
+    ]
+  },
+  "label": "preliminary",
+  "labels": {
+    "definition": "all normalised name subtokens occur among the subtokens of the words of the raw pseudocode or strings; contiguous = the whole normalised name occurs inside one word",
+    "test_unseen": {
+      "n": 9176,
+      "name_visible": 0.1857,
+      "name_visible_contiguous": 0.1808,
+      "still_visible_after_string_masking_among_visible": 0.0023
+    },
+    "val": {
+      "n": 5450,
+      "name_visible": 0.0628,
+      "name_visible_contiguous": 0.0582
+    }
+  },
+  "large_dropout": {
+    "note": "large_dropout activations encoded with the large_full SAE and normalisation (same base model and layer, different LoRA); reconstruction quality shows how well the dictionary transfers",
+    "reconstruction": {
+      "test_masked": {
+        "fraction_variance_explained": -0.0676,
+        "l0_mean": 32.0,
+        "mean_cosine": 0.9763,
+        "n": 10135,
+        "normalized_mse": 0.047171
+      },
+      "test_raw": {
+        "fraction_variance_explained": -0.0184,
+        "l0_mean": 32.0,
+        "mean_cosine": 0.9759,
+        "n": 10135,
+        "normalized_mse": 0.047829
+      }
+    },
+    "unseen_test": {
+      "large_dropout": {
+        "masked": {
+          "1281": {
+            "auroc_activation": 0.5011,
+            "f1": 0.0047,
+            "fire_rate": 0.0005,
+            "fire_rate_not_visible": 0.0001,
+            "fire_rate_visible": 0.0023,
+            "mcc": 0.0369,
+            "mean_activation_not_visible": 0.0001,
+            "mean_activation_visible": 0.0012,
+            "mean_activation_when_firing": 0.4753,
+            "precision": 0.8,
+            "recall": 0.0023
+          },
+          "144": {
+            "auroc_activation": 0.4979,
+            "f1": 0.0,
+            "fire_rate": 0.0034,
+            "fire_rate_not_visible": 0.0041,
+            "fire_rate_visible": 0.0,
+            "mcc": -0.0278,
+            "mean_activation_not_visible": 0.0019,
+            "mean_activation_visible": 0.0,
+            "mean_activation_when_firing": 0.4595,
+            "precision": 0.0,
+            "recall": 0.0
+          },
+          "2146": {
+            "auroc_activation": 0.5,
+            "f1": 0.0,
+            "fire_rate": 0.0,
+            "fire_rate_not_visible": 0.0,
+            "fire_rate_visible": 0.0,
+            "mcc": 0.0,
+            "mean_activation_not_visible": 0.0,
+            "mean_activation_visible": 0.0,
+            "mean_activation_when_firing": 0.0,
+            "precision": 0.0,
+            "recall": 0.0
+          },
+          "2153": {
+            "auroc_activation": 0.4997,
+            "f1": 0.0,
+            "fire_rate": 0.0004,
+            "fire_rate_not_visible": 0.0005,
+            "fire_rate_visible": 0.0,
+            "mcc": -0.01,
+            "mean_activation_not_visible": 0.0002,
+            "mean_activation_visible": 0.0,
+            "mean_activation_when_firing": 0.421,
+            "precision": 0.0,
+            "recall": 0.0
+          },
+          "247": {
+            "auroc_activation": 0.6906,
+            "f1": 0.4703,
+            "fire_rate": 0.1799,
+            "fire_rate_not_visible": 0.1154,
+            "fire_rate_visible": 0.463,
+            "mcc": 0.352,
+            "mean_activation_not_visible": 0.0611,
+            "mean_activation_visible": 0.4302,
+            "mean_activation_when_firing": 0.7206,
+            "precision": 0.4779,
+            "recall": 0.463
+          },
+          "3744": {
+            "auroc_activation": 0.5022,
+            "f1": 0.0093,
+            "fire_rate": 0.0011,
+            "fire_rate_not_visible": 0.0003,
+            "fire_rate_visible": 0.0047,
+            "mcc": 0.0522,
+            "mean_activation_not_visible": 0.0001,
+            "mean_activation_visible": 0.0025,
+            "mean_activation_when_firing": 0.5169,
+            "precision": 0.8,
+            "recall": 0.0047
+          },
+          "3816": {
+            "auroc_activation": 0.4479,
+            "f1": 0.0228,
+            "fire_rate": 0.1015,
+            "fire_rate_not_visible": 0.1206,
+            "fire_rate_visible": 0.0176,
+            "mcc": -0.1326,
+            "mean_activation_not_visible": 0.0986,
+            "mean_activation_visible": 0.0089,
+            "mean_activation_when_firing": 0.8076,
+            "precision": 0.0322,
+            "recall": 0.0176
+          },
+          "493": {
+            "auroc_activation": 0.5103,
+            "f1": 0.1056,
+            "fire_rate": 0.0496,
+            "fire_rate_not_visible": 0.0456,
+            "fire_rate_visible": 0.0669,
+            "mcc": 0.0381,
+            "mean_activation_not_visible": 0.0322,
+            "mean_activation_visible": 0.0382,
+            "mean_activation_when_firing": 0.6711,
+            "precision": 0.2505,
+            "recall": 0.0669
+          },
+          "728": {
+            "auroc_activation": 0.4999,
+            "f1": 0.0,
+            "fire_rate": 0.0002,
+            "fire_rate_not_visible": 0.0003,
+            "fire_rate_visible": 0.0,
+            "mcc": -0.0071,
+            "mean_activation_not_visible": 0.0001,
+            "mean_activation_visible": 0.0,
+            "mean_activation_when_firing": 0.3543,
+            "precision": 0.0,
+            "recall": 0.0
+          },
+          "9": {
+            "auroc_activation": 0.5,
+            "f1": 0.0,
+            "fire_rate": 0.0,
+            "fire_rate_not_visible": 0.0,
+            "fire_rate_visible": 0.0,
+            "mcc": 0.0,
+            "mean_activation_not_visible": 0.0,
+            "mean_activation_visible": 0.0,
+            "mean_activation_when_firing": 0.0,
+            "precision": 0.0,
+            "recall": 0.0
+          }
+        },
+        "raw": {
+          "1281": {
+            "auroc_activation": 0.5111,
+            "f1": 0.0436,
+            "fire_rate": 0.0043,
+            "fire_rate_not_visible": 0.0001,
+            "fire_rate_visible": 0.0223,
+            "mcc": 0.1325,
+            "mean_activation_not_visible": 0.0001,
+            "mean_activation_visible": 0.0129,
+            "mean_activation_when_firing": 0.5728,
+            "precision": 0.9744,
+            "recall": 0.0223
+          },
+          "144": {
+            "auroc_activation": 0.5447,
+            "f1": 0.1701,
+            "fire_rate": 0.0231,
+            "fire_rate_not_visible": 0.0066,
+            "fire_rate_visible": 0.0957,
+            "mcc": 0.2306,
+            "mean_activation_not_visible": 0.0032,
+            "mean_activation_visible": 0.0645,
+            "mean_activation_when_firing": 0.632,
+            "precision": 0.7689,
+            "recall": 0.0957
+          },
+          "2146": {
+            "auroc_activation": 0.5,
+            "f1": 0.0,
+            "fire_rate": 0.0,
+            "fire_rate_not_visible": 0.0,
+            "fire_rate_visible": 0.0,
+            "mcc": 0.0,
+            "mean_activation_not_visible": 0.0,
+            "mean_activation_visible": 0.0,
+            "mean_activation_when_firing": 0.0,
+            "precision": 0.0,
+            "recall": 0.0
+          },
+          "2153": {
+            "auroc_activation": 0.4999,
+            "f1": 0.0,
+            "fire_rate": 0.0002,
+            "fire_rate_not_visible": 0.0003,
+            "fire_rate_visible": 0.0,
+            "mcc": -0.0071,
+            "mean_activation_not_visible": 0.0001,
+            "mean_activation_visible": 0.0,
+            "mean_activation_when_firing": 0.4799,
+            "precision": 0.0,
+            "recall": 0.0
+          },
+          "247": {
+            "auroc_activation": 0.9312,
+            "f1": 0.7251,
+            "fire_rate": 0.2784,
+            "fire_rate_not_visible": 0.1353,
+            "fire_rate_visible": 0.9061,
+            "mcc": 0.6687,
+            "mean_activation_not_visible": 0.0805,
+            "mean_activation_visible": 1.0635,
+            "mean_activation_when_firing": 0.9448,
+            "precision": 0.6043,
+            "recall": 0.9061
+          },
+          "3744": {
+            "auroc_activation": 0.5019,
+            "f1": 0.0082,
+            "fire_rate": 0.0011,
+            "fire_rate_not_visible": 0.0004,
+            "fire_rate_visible": 0.0041,
+            "mcc": 0.0437,
+            "mean_activation_not_visible": 0.0002,
+            "mean_activation_visible": 0.0018,
+            "mean_activation_when_firing": 0.4488,
+            "precision": 0.7,
+            "recall": 0.0041
+          },
+          "3816": {
+            "auroc_activation": 0.4434,
+            "f1": 0.0099,
+            "fire_rate": 0.0994,
+            "fire_rate_not_visible": 0.1203,
+            "fire_rate_visible": 0.0076,
+            "mcc": -0.1465,
+            "mean_activation_not_visible": 0.0985,
+            "mean_activation_visible": 0.0038,
+            "mean_activation_when_firing": 0.814,
+            "precision": 0.0143,
+            "recall": 0.0076
+          },
+          "493": {
+            "auroc_activation": 0.5164,
+            "f1": 0.1162,
+            "fire_rate": 0.045,
+            "fire_rate_not_visible": 0.0388,
+            "fire_rate_visible": 0.0722,
+            "mcc": 0.0626,
+            "mean_activation_not_visible": 0.0272,
+            "mean_activation_visible": 0.0416,
+            "mean_activation_when_firing": 0.6645,
+            "precision": 0.2978,
+            "recall": 0.0722
+          },
+          "728": {
+            "auroc_activation": 0.5005,
+            "f1": 0.0023,
+            "fire_rate": 0.0004,
+            "fire_rate_not_visible": 0.0003,
+            "fire_rate_visible": 0.0012,
+            "mcc": 0.0169,
+            "mean_activation_not_visible": 0.0001,
+            "mean_activation_visible": 0.0004,
+            "mean_activation_when_firing": 0.3542,
+            "precision": 0.5,
+            "recall": 0.0012
+          },
+          "9": {
+            "auroc_activation": 0.5,
+            "f1": 0.0,
+            "fire_rate": 0.0,
+            "fire_rate_not_visible": 0.0,
+            "fire_rate_visible": 0.0,
+            "mcc": 0.0,
+            "mean_activation_not_visible": 0.0,
+            "mean_activation_visible": 0.0,
+            "mean_activation_when_firing": 0.0,
+            "precision": 0.0,
+            "recall": 0.0
+          }
+        }
+      },
+      "large_full": {
+        "masked": {
+          "1281": {
+            "auroc_activation": 0.5924,
+            "f1": 0.3133,
+            "fire_rate": 0.0425,
+            "fire_rate_not_visible": 0.0083,
+            "fire_rate_visible": 0.1925,
+            "mcc": 0.3551,
+            "mean_activation_not_visible": 0.0027,
+            "mean_activation_visible": 0.0939,
+            "mean_activation_when_firing": 0.4628,
+            "precision": 0.841,
+            "recall": 0.1925
+          },
+          "144": {
+            "auroc_activation": 0.524,
+            "f1": 0.1302,
+            "fire_rate": 0.0402,
+            "fire_rate_not_visible": 0.0313,
+            "fire_rate_visible": 0.0792,
+            "mcc": 0.0948,
+            "mean_activation_not_visible": 0.0135,
+            "mean_activation_visible": 0.0352,
+            "mean_activation_when_firing": 0.4348,
+            "precision": 0.3659,
+            "recall": 0.0792
+          },
+          "2146": {
+            "auroc_activation": 0.5254,
+            "f1": 0.0978,
+            "fire_rate": 0.0104,
+            "fire_rate_not_visible": 0.0009,
+            "fire_rate_visible": 0.0516,
+            "mcc": 0.1948,
+            "mean_activation_not_visible": 0.0002,
+            "mean_activation_visible": 0.0202,
+            "mean_activation_when_firing": 0.3794,
+            "precision": 0.9263,
+            "recall": 0.0516
+          },
+          "2153": {
+            "auroc_activation": 0.4833,
+            "f1": 0.0212,
+            "fire_rate": 0.0402,
+            "fire_rate_not_visible": 0.0464,
+            "fire_rate_visible": 0.0129,
+            "mcc": -0.0664,
+            "mean_activation_not_visible": 0.0207,
+            "mean_activation_visible": 0.0061,
+            "mean_activation_when_firing": 0.4473,
+            "precision": 0.0596,
+            "recall": 0.0129
+          },
+          "247": {
+            "auroc_activation": 0.6886,
+            "f1": 0.521,
+            "fire_rate": 0.1,
+            "fire_rate_not_visible": 0.0315,
+            "fire_rate_visible": 0.4008,
+            "mcc": 0.4787,
+            "mean_activation_not_visible": 0.0184,
+            "mean_activation_visible": 0.4509,
+            "mean_activation_when_firing": 0.9869,
+            "precision": 0.744,
+            "recall": 0.4008
+          },
+          "3744": {
+            "auroc_activation": 0.5398,
+            "f1": 0.1546,
+            "fire_rate": 0.0216,
+            "fire_rate_not_visible": 0.0068,
+            "fire_rate_visible": 0.0863,
+            "mcc": 0.2126,
+            "mean_activation_not_visible": 0.0023,
+            "mean_activation_visible": 0.0331,
+            "mean_activation_when_firing": 0.3727,
+            "precision": 0.7424,
+            "recall": 0.0863
+          },
+          "3816": {
+            "auroc_activation": 0.4651,
+            "f1": 0.0911,
+            "fire_rate": 0.1301,
+            "fire_rate_not_visible": 0.1421,
+            "fire_rate_visible": 0.0775,
+            "mcc": -0.0747,
+            "mean_activation_not_visible": 0.0985,
+            "mean_activation_visible": 0.0331,
+            "mean_activation_when_firing": 0.6635,
+            "precision": 0.1106,
+            "recall": 0.0775
+          },
+          "493": {
+            "auroc_activation": 0.5788,
+            "f1": 0.2915,
+            "fire_rate": 0.076,
+            "fire_rate_not_visible": 0.0464,
+            "fire_rate_visible": 0.2054,
+            "mcc": 0.2333,
+            "mean_activation_not_visible": 0.0323,
+            "mean_activation_visible": 0.1184,
+            "mean_activation_when_firing": 0.6354,
+            "precision": 0.5022,
+            "recall": 0.2054
+          },
+          "728": {
+            "auroc_activation": 0.5029,
+            "f1": 0.0339,
+            "fire_rate": 0.0134,
+            "fire_rate_not_visible": 0.0123,
+            "fire_rate_visible": 0.0182,
+            "mcc": 0.0199,
+            "mean_activation_not_visible": 0.0041,
+            "mean_activation_visible": 0.0059,
+            "mean_activation_when_firing": 0.3322,
+            "precision": 0.252,
+            "recall": 0.0182
+          },
+          "9": {
+            "auroc_activation": 0.4925,
+            "f1": 0.0128,
+            "fire_rate": 0.0192,
+            "fire_rate_not_visible": 0.0219,
+            "fire_rate_visible": 0.007,
+            "mcc": -0.0423,
+            "mean_activation_not_visible": 0.01,
+            "mean_activation_visible": 0.0026,
+            "mean_activation_when_firing": 0.451,
+            "precision": 0.0682,
+            "recall": 0.007
+          }
+        },
+        "raw": {
+          "1281": {
+            "auroc_activation": 0.6837,
+            "f1": 0.5305,
+            "fire_rate": 0.0768,
+            "fire_rate_not_visible": 0.0088,
+            "fire_rate_visible": 0.375,
+            "mcc": 0.5347,
+            "mean_activation_not_visible": 0.0037,
+            "mean_activation_visible": 0.2242,
+            "mean_activation_when_firing": 0.5813,
+            "precision": 0.9064,
+            "recall": 0.375
+          },
+          "144": {
+            "auroc_activation": 0.8585,
+            "f1": 0.7642,
+            "fire_rate": 0.1771,
+            "fire_rate_not_visible": 0.0472,
+            "fire_rate_visible": 0.7465,
+            "mcc": 0.7123,
+            "mean_activation_not_visible": 0.0242,
+            "mean_activation_visible": 0.6376,
+            "mean_activation_when_firing": 0.7801,
+            "precision": 0.7828,
+            "recall": 0.7465
+          },
+          "2146": {
+            "auroc_activation": 0.5669,
+            "f1": 0.2366,
+            "fire_rate": 0.0262,
+            "fire_rate_not_visible": 0.0013,
+            "fire_rate_visible": 0.135,
+            "mcc": 0.3256,
+            "mean_activation_not_visible": 0.0004,
+            "mean_activation_visible": 0.0651,
+            "mean_activation_when_firing": 0.4741,
+            "precision": 0.9583,
+            "recall": 0.135
+          },
+          "2153": {
+            "auroc_activation": 0.4806,
+            "f1": 0.0117,
+            "fire_rate": 0.0386,
+            "fire_rate_not_visible": 0.0458,
+            "fire_rate_visible": 0.007,
+            "mcc": -0.0782,
+            "mean_activation_not_visible": 0.0204,
+            "mean_activation_visible": 0.0023,
+            "mean_activation_when_firing": 0.4429,
+            "precision": 0.0339,
+            "recall": 0.007
+          },
+          "247": {
+            "auroc_activation": 0.9473,
+            "f1": 0.8634,
+            "fire_rate": 0.2099,
+            "fire_rate_not_visible": 0.048,
+            "fire_rate_visible": 0.9196,
+            "mcc": 0.8322,
+            "mean_activation_not_visible": 0.0359,
+            "mean_activation_visible": 1.0975,
+            "mean_activation_when_firing": 1.1103,
+            "precision": 0.8136,
+            "recall": 0.9196
+          },
+          "3744": {
+            "auroc_activation": 0.5561,
+            "f1": 0.2071,
+            "fire_rate": 0.0279,
+            "fire_rate_not_visible": 0.0071,
+            "fire_rate_visible": 0.1191,
+            "mcc": 0.2646,
+            "mean_activation_not_visible": 0.0027,
+            "mean_activation_visible": 0.0483,
+            "mean_activation_when_firing": 0.3994,
+            "precision": 0.793,
+            "recall": 0.1191
+          },
+          "3816": {
+            "auroc_activation": 0.4388,
+            "f1": 0.023,
+            "fire_rate": 0.1174,
+            "fire_rate_not_visible": 0.1399,
+            "fire_rate_visible": 0.0188,
+            "mcc": -0.1463,
+            "mean_activation_not_visible": 0.0973,
+            "mean_activation_visible": 0.0077,
+            "mean_activation_when_firing": 0.6872,
+            "precision": 0.0297,
+            "recall": 0.0188
+          },
+          "493": {
+            "auroc_activation": 0.5045,
+            "f1": 0.0696,
+            "fire_rate": 0.0335,
+            "fire_rate_not_visible": 0.0317,
+            "fire_rate_visible": 0.0411,
+            "mcc": 0.0202,
+            "mean_activation_not_visible": 0.0236,
+            "mean_activation_visible": 0.0219,
+            "mean_activation_when_firing": 0.6971,
+            "precision": 0.228,
+            "recall": 0.0411
+          },
+          "728": {
+            "auroc_activation": 0.5089,
+            "f1": 0.058,
+            "fire_rate": 0.0172,
+            "fire_rate_not_visible": 0.0139,
+            "fire_rate_visible": 0.0317,
+            "mcc": 0.0531,
+            "mean_activation_not_visible": 0.0047,
+            "mean_activation_visible": 0.0117,
+            "mean_activation_when_firing": 0.3466,
+            "precision": 0.3418,
+            "recall": 0.0317
+          },
+          "9": {
+            "auroc_activation": 0.4975,
+            "f1": 0.0334,
+            "fire_rate": 0.0229,
+            "fire_rate_not_visible": 0.0238,
+            "fire_rate_visible": 0.0188,
+            "mcc": -0.0131,
+            "mean_activation_not_visible": 0.0108,
+            "mean_activation_visible": 0.0072,
+            "mean_activation_when_firing": 0.4434,
+            "precision": 0.1524,
+            "recall": 0.0188
+          }
+        }
+      }
+    }
+  },
+  "model": "Qwen/Qwen2.5-Coder-0.5B-Instruct + LoRA (large corpus run (RTX 4050 6 GB, 2 epochs, best epoch by val masked F1))",
+  "sae": {
+    "dead_feature_fraction": 0.4868,
+    "epochs": 40,
+    "fit_functions": 16000,
+    "fit_functions_string_masked": 8013,
+    "k": 32,
+    "layer": 12,
+    "lr": 0.001,
+    "position": "last prompt token",
+    "reconstruction": {
+      "fit": {
+        "fraction_variance_explained": 0.9142,
+        "l0_mean": 32.0,
+        "mean_cosine": 0.9979,
+        "n": 16000,
+        "normalized_mse": 0.004141
+      },
+      "test_masked": {
+        "fraction_variance_explained": 0.8225,
+        "l0_mean": 32.0,
+        "mean_cosine": 0.9959,
+        "n": 10135,
+        "normalized_mse": 0.008156
+      },
+      "test_raw": {
+        "fraction_variance_explained": 0.8249,
+        "l0_mean": 32.0,
+        "mean_cosine": 0.9957,
+        "n": 10135,
+        "normalized_mse": 0.008627
+      },
+      "val_raw": {
+        "fraction_variance_explained": 0.8259,
+        "l0_mean": 32.0,
+        "mean_cosine": 0.996,
+        "n": 5450,
+        "normalized_mse": 0.00797
+      }
+    },
+    "width": 4096
+  },
+  "test_set": "unseen projects of the large test set (9176 functions; projects in the MVP train/val split excluded: ['libtommath', 'monocypher', 'yyjson'])"
+}

@@ -1,0 +1,277 @@
+{
+  "adapter": "/home/pranav/stripped-name-recovery/models/large_full/adapter",
+  "bootstrap": {
+    "interval": "percentile 95%",
+    "resamples": 2000,
+    "seed": 0
+  },
+  "config": "configs/large_full.yaml",
+  "dataset": "/home/pranav/stripped-name-recovery/data_large/large/dataset",
+  "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "generation_seconds": {
+    "masked": 1663.9,
+    "raw": 1691.3
+  },
+  "load_seconds": 9.9,
+  "masked": {
+    "by_variant": {
+      "clang-O0": {
+        "ci95": {
+          "exact_match": [
+            0.000298,
+            0.002679
+          ],
+          "f1": [
+            0.044619,
+            0.05353
+          ],
+          "precision": [
+            0.051064,
+            0.061919
+          ],
+          "recall": [
+            0.042747,
+            0.051639
+          ]
+        },
+        "exact_match": 0.001191,
+        "f1": 0.048904,
+        "n": 3359,
+        "precision": 0.056286,
+        "recall": 0.047069
+      },
+      "clang-O2": {
+        "ci95": {
+          "exact_match": [
+            0.0,
+            0.0
+          ],
+          "f1": [
+            0.050934,
+            0.064232
+          ],
+          "precision": [
+            0.057597,
+            0.073485
+          ],
+          "recall": [
+            0.049411,
+            0.062887
+          ]
+        },
+        "exact_match": 0.0,
+        "f1": 0.057609,
+        "n": 1513,
+        "precision": 0.065466,
+        "recall": 0.05614
+      },
+      "gcc-O0": {
+        "ci95": {
+          "exact_match": [
+            0.001695,
+            0.005932
+          ],
+          "f1": [
+            0.043639,
+            0.052581
+          ],
+          "precision": [
+            0.050592,
+            0.06097
+          ],
+          "recall": [
+            0.041056,
+            0.049567
+          ]
+        },
+        "exact_match": 0.003672,
+        "f1": 0.048131,
+        "n": 3540,
+        "precision": 0.055915,
+        "recall": 0.0454
+      },
+      "gcc-O2": {
+        "ci95": {
+          "exact_match": [
+            0.0,
+            0.002902
+          ],
+          "f1": [
+            0.043969,
+            0.056045
+          ],
+          "precision": [
+            0.049721,
+            0.063494
+          ],
+          "recall": [
+            0.042084,
+            0.05403
+          ]
+        },
+        "exact_match": 0.001161,
+        "f1": 0.049998,
+        "n": 1723,
+        "precision": 0.056704,
+        "recall": 0.047941
+      }
+    },
+    "overall": {
+      "ci95": {
+        "exact_match": [
+          0.001085,
+          0.002763
+        ],
+        "f1": [
+          0.047385,
+          0.052715
+        ],
+        "precision": [
+          0.054485,
+          0.060614
+        ],
+        "recall": [
+          0.0452,
+          0.050511
+        ]
+      },
+      "exact_match": 0.001875,
+      "f1": 0.050119,
+      "n": 10135,
+      "precision": 0.057598,
+      "recall": 0.047988
+    }
+  },
+  "precision": "4-bit nf4 base + LoRA",
+  "predictions_dir": "results/large_full/large_test",
+  "raw": {
+    "by_variant": {
+      "clang-O0": {
+        "ci95": {
+          "exact_match": [
+            0.1039,
+            0.12474
+          ],
+          "f1": [
+            0.176247,
+            0.19874
+          ],
+          "precision": [
+            0.185907,
+            0.209465
+          ],
+          "recall": [
+            0.173046,
+            0.195672
+          ]
+        },
+        "exact_match": 0.114022,
+        "f1": 0.186761,
+        "n": 3359,
+        "precision": 0.197033,
+        "recall": 0.183607
+      },
+      "clang-O2": {
+        "ci95": {
+          "exact_match": [
+            0.107072,
+            0.139458
+          ],
+          "f1": [
+            0.198049,
+            0.232406
+          ],
+          "precision": [
+            0.206699,
+            0.242095
+          ],
+          "recall": [
+            0.195933,
+            0.230327
+          ]
+        },
+        "exact_match": 0.122935,
+        "f1": 0.214847,
+        "n": 1513,
+        "precision": 0.223955,
+        "recall": 0.212783
+      },
+      "gcc-O0": {
+        "ci95": {
+          "exact_match": [
+            0.113277,
+            0.135028
+          ],
+          "f1": [
+            0.18018,
+            0.20372
+          ],
+          "precision": [
+            0.189886,
+            0.213761
+          ],
+          "recall": [
+            0.177002,
+            0.200044
+          ]
+        },
+        "exact_match": 0.124294,
+        "f1": 0.192213,
+        "n": 3540,
+        "precision": 0.202061,
+        "recall": 0.188738
+      },
+      "gcc-O2": {
+        "ci95": {
+          "exact_match": [
+            0.118398,
+            0.149739
+          ],
+          "f1": [
+            0.201652,
+            0.235153
+          ],
+          "precision": [
+            0.210366,
+            0.244541
+          ],
+          "recall": [
+            0.19863,
+            0.231998
+          ]
+        },
+        "exact_match": 0.134068,
+        "f1": 0.21818,
+        "n": 1723,
+        "precision": 0.22725,
+        "recall": 0.215232
+      }
+    },
+    "overall": {
+      "ci95": {
+        "exact_match": [
+          0.11633,
+          0.128959
+        ],
+        "f1": [
+          0.191475,
+          0.204899
+        ],
+        "precision": [
+          0.201243,
+          0.214981
+        ],
+        "recall": [
+          0.188317,
+          0.201845
+        ]
+      },
+      "exact_match": 0.122348,
+      "f1": 0.1982,
+      "n": 10135,
+      "precision": 0.207945,
+      "recall": 0.195131
+    }
+  },
+  "tag": "large_test"
+}

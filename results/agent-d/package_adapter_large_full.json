@@ -1,0 +1,23 @@
+{
+  "adapter_dir": "models/large_full/adapter",
+  "base_model": "Qwen/Qwen2.5-Coder-0.5B-Instruct",
+  "code_commit": "d2803f39f1a0f177692171f2dd3023304988bfed",
+  "files": {
+    "models/large_full/adapter/README.md": {
+      "bytes": 5218,
+      "sha256": "e517d5ec060a632ef02e0d08f2d320946cf7820b5e179844acbf3d840b95dd3e"
+    },
+    "models/large_full/adapter/adapter_config.json": {
+      "bytes": 1139,
+      "sha256": "7a15b8a7643088e22211b0feac1d9cda2160266ef6e018848113eb04b2cd4cfa"
+    },
+    "models/large_full/adapter/adapter_model.safetensors": {
+      "bytes": 8676008,
+      "sha256": "d6d72c771c706d84b4a33dc787c320a353c90bed67f39b33830ab22f2ad33749"
+    }
+  },
+  "tag": "large_full",
+  "zip": "data/kaggle_upload/snr-adapter-large-full.zip",
+  "zip_bytes": 8036469,
+  "zip_sha256": "c32ab869b9e5cbf471eb0723d7320edff13b70163240cc920e5c4621897a2a3c"
+}

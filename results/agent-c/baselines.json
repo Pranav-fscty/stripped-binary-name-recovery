@@ -1,0 +1,394 @@
+{
+  "bm25": {
+    "masked": {
+      "by_variant": {
+        "clang-O0": {
+          "exact_match": 0.000893,
+          "f1": 0.014841,
+          "n": 3359,
+          "precision": 0.016442,
+          "recall": 0.014774
+        },
+        "clang-O2": {
+          "exact_match": 0.001322,
+          "f1": 0.01616,
+          "n": 1513,
+          "precision": 0.019476,
+          "recall": 0.015309
+        },
+        "gcc-O0": {
+          "exact_match": 0.001412,
+          "f1": 0.013578,
+          "n": 3540,
+          "precision": 0.015419,
+          "recall": 0.013367
+        },
+        "gcc-O2": {
+          "exact_match": 0.002322,
+          "f1": 0.017535,
+          "n": 1723,
+          "precision": 0.018563,
+          "recall": 0.01809
+        }
+      },
+      "overall": {
+        "exact_match": 0.001381,
+        "exact_match_ci95": [
+          0.000691,
+          0.002171
+        ],
+        "f1": 0.015055,
+        "f1_ci95": [
+          0.013592,
+          0.016575
+        ],
+        "n": 10135,
+        "precision": 0.016898,
+        "recall": 0.014926
+      }
+    },
+    "raw": {
+      "by_variant": {
+        "clang-O0": {
+          "exact_match": 0.001191,
+          "f1": 0.016487,
+          "n": 3359,
+          "precision": 0.01798,
+          "recall": 0.016662
+        },
+        "clang-O2": {
+          "exact_match": 0.001322,
+          "f1": 0.016521,
+          "n": 1513,
+          "precision": 0.01952,
+          "recall": 0.016195
+        },
+        "gcc-O0": {
+          "exact_match": 0.001695,
+          "f1": 0.014697,
+          "n": 3540,
+          "precision": 0.01661,
+          "recall": 0.014653
+        },
+        "gcc-O2": {
+          "exact_match": 0.002322,
+          "f1": 0.016787,
+          "n": 1723,
+          "precision": 0.017673,
+          "recall": 0.017742
+        }
+      },
+      "overall": {
+        "exact_match": 0.001579,
+        "exact_match_ci95": [
+          0.000888,
+          0.002368
+        ],
+        "f1": 0.015918,
+        "f1_ci95": [
+          0.014398,
+          0.017473
+        ],
+        "n": 10135,
+        "precision": 0.017679,
+        "recall": 0.016074
+      }
+    }
+  },
+  "config": "large",
+  "most_frequent": {
+    "masked": {
+      "by_variant": {
+        "clang-O0": {
+          "exact_match": 0.000298,
+          "f1": 0.001574,
+          "n": 3359,
+          "precision": 0.003572,
+          "recall": 0.001097
+        },
+        "clang-O2": {
+          "exact_match": 0.0,
+          "f1": 0.001048,
+          "n": 1513,
+          "precision": 0.002644,
+          "recall": 0.000661
+        },
+        "gcc-O0": {
+          "exact_match": 0.002825,
+          "f1": 0.004196,
+          "n": 3540,
+          "precision": 0.006215,
+          "recall": 0.003701
+        },
+        "gcc-O2": {
+          "exact_match": 0.0,
+          "f1": 0.001346,
+          "n": 1723,
+          "precision": 0.003482,
+          "recall": 0.000842
+        }
+      },
+      "overall": {
+        "exact_match": 0.001085,
+        "exact_match_ci95": [
+          0.000493,
+          0.001776
+        ],
+        "f1": 0.002372,
+        "f1_ci95": [
+          0.001597,
+          0.00315
+        ],
+        "n": 10135,
+        "precision": 0.004341,
+        "recall": 0.001898
+      }
+    },
+    "name": "main",
+    "raw": {
+      "by_variant": {
+        "clang-O0": {
+          "exact_match": 0.000298,
+          "f1": 0.001574,
+          "n": 3359,
+          "precision": 0.003572,
+          "recall": 0.001097
+        },
+        "clang-O2": {
+          "exact_match": 0.0,
+          "f1": 0.001048,
+          "n": 1513,
+          "precision": 0.002644,
+          "recall": 0.000661
+        },
+        "gcc-O0": {
+          "exact_match": 0.002825,
+          "f1": 0.004196,
+          "n": 3540,
+          "precision": 0.006215,
+          "recall": 0.003701
+        },
+        "gcc-O2": {
+          "exact_match": 0.0,
+          "f1": 0.001346,
+          "n": 1723,
+          "precision": 0.003482,
+          "recall": 0.000842
+        }
+      },
+      "overall": {
+        "exact_match": 0.001085,
+        "exact_match_ci95": [
+          0.000493,
+          0.001776
+        ],
+        "f1": 0.002372,
+        "f1_ci95": [
+          0.001597,
+          0.00315
+        ],
+        "n": 10135,
+        "precision": 0.004341,
+        "recall": 0.001898
+      }
+    }
+  },
+  "n_test": 10135,
+  "n_train": 44022,
+  "reference_test_subset": {
+    "bm25": {
+      "masked": {
+        "by_variant": {
+          "clang-O0": {
+            "exact_match": 0.003571,
+            "f1": 0.017993,
+            "n": 280,
+            "precision": 0.019405,
+            "recall": 0.018571
+          },
+          "clang-O2": {
+            "exact_match": 0.00813,
+            "f1": 0.015447,
+            "n": 123,
+            "precision": 0.01626,
+            "recall": 0.014905
+          },
+          "gcc-O0": {
+            "exact_match": 0.007435,
+            "f1": 0.018658,
+            "n": 269,
+            "precision": 0.017658,
+            "recall": 0.021375
+          },
+          "gcc-O2": {
+            "exact_match": 0.006993,
+            "f1": 0.026573,
+            "n": 143,
+            "precision": 0.024476,
+            "recall": 0.030303
+          }
+        },
+        "overall": {
+          "exact_match": 0.006135,
+          "exact_match_ci95": [
+            0.001227,
+            0.01227
+          ],
+          "f1": 0.019334,
+          "f1_ci95": [
+            0.012529,
+            0.027559
+          ],
+          "n": 815,
+          "precision": 0.019243,
+          "recall": 0.021002
+        }
+      },
+      "raw": {
+        "by_variant": {
+          "clang-O0": {
+            "exact_match": 0.003571,
+            "f1": 0.021395,
+            "n": 280,
+            "precision": 0.024345,
+            "recall": 0.020655
+          },
+          "clang-O2": {
+            "exact_match": 0.00813,
+            "f1": 0.026287,
+            "n": 123,
+            "precision": 0.028455,
+            "recall": 0.0271
+          },
+          "gcc-O0": {
+            "exact_match": 0.007435,
+            "f1": 0.019349,
+            "n": 269,
+            "precision": 0.018587,
+            "recall": 0.022305
+          },
+          "gcc-O2": {
+            "exact_match": 0.006993,
+            "f1": 0.031235,
+            "n": 143,
+            "precision": 0.031469,
+            "recall": 0.0338
+          }
+        },
+        "overall": {
+          "exact_match": 0.006135,
+          "exact_match_ci95": [
+            0.001227,
+            0.01227
+          ],
+          "f1": 0.023184,
+          "f1_ci95": [
+            0.015533,
+            0.032004
+          ],
+          "n": 815,
+          "precision": 0.024315,
+          "recall": 0.024479
+        }
+      }
+    },
+    "most_frequent": {
+      "masked": {
+        "by_variant": {
+          "clang-O0": {
+            "exact_match": 0.003571,
+            "f1": 0.003571,
+            "n": 280,
+            "precision": 0.003571,
+            "recall": 0.003571
+          },
+          "clang-O2": {
+            "exact_match": 0.0,
+            "f1": 0.0,
+            "n": 123,
+            "precision": 0.0,
+            "recall": 0.0
+          },
+          "gcc-O0": {
+            "exact_match": 0.011152,
+            "f1": 0.011152,
+            "n": 269,
+            "precision": 0.011152,
+            "recall": 0.011152
+          },
+          "gcc-O2": {
+            "exact_match": 0.0,
+            "f1": 0.0,
+            "n": 143,
+            "precision": 0.0,
+            "recall": 0.0
+          }
+        },
+        "overall": {
+          "exact_match": 0.004908,
+          "exact_match_ci95": [
+            0.001227,
+            0.009816
+          ],
+          "f1": 0.004908,
+          "f1_ci95": [
+            0.001227,
+            0.009816
+          ],
+          "n": 815,
+          "precision": 0.004908,
+          "recall": 0.004908
+        }
+      },
+      "raw": {
+        "by_variant": {
+          "clang-O0": {
+            "exact_match": 0.003571,
+            "f1": 0.003571,
+            "n": 280,
+            "precision": 0.003571,
+            "recall": 0.003571
+          },
+          "clang-O2": {
+            "exact_match": 0.0,
+            "f1": 0.0,
+            "n": 123,
+            "precision": 0.0,
+            "recall": 0.0
+          },
+          "gcc-O0": {
+            "exact_match": 0.011152,
+            "f1": 0.011152,
+            "n": 269,
+            "precision": 0.011152,
+            "recall": 0.011152
+          },
+          "gcc-O2": {
+            "exact_match": 0.0,
+            "f1": 0.0,
+            "n": 143,
+            "precision": 0.0,
+            "recall": 0.0
+          }
+        },
+        "overall": {
+          "exact_match": 0.004908,
+          "exact_match_ci95": [
+            0.001227,
+            0.009816
+          ],
+          "f1": 0.004908,
+          "f1_ci95": [
+            0.001227,
+            0.009816
+          ],
+          "n": 815,
+          "precision": 0.004908,
+          "recall": 0.004908
+        }
+      }
+    },
+    "path": "../stripped-name-recovery/data/mvp/dataset/test.jsonl"
+  },
+  "seconds": 2860.2
+}

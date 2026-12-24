@@ -1,0 +1,110 @@
+{
+  "after_dedupe": {
+    "test": 815,
+    "train": 8325,
+    "val": 581
+  },
+  "before_dedupe": {
+    "test": 906,
+    "train": 9729,
+    "val": 609
+  },
+  "by_variant": {
+    "test": {
+      "clang-O0": 280,
+      "clang-O2": 123,
+      "gcc-O0": 269,
+      "gcc-O2": 143
+    },
+    "train": {
+      "clang-O0": 2741,
+      "clang-O2": 1321,
+      "gcc-O0": 2800,
+      "gcc-O2": 1463
+    },
+    "val": {
+      "clang-O0": 171,
+      "clang-O2": 96,
+      "gcc-O0": 208,
+      "gcc-O2": 106
+    }
+  },
+  "counts": {
+    "dropped_not_FUN": 7,
+    "dropped_short": 1192,
+    "dropped_stub": 6667,
+    "ghidra_functions": 19121,
+    "kept": 11255,
+    "kept_labelled": 11244,
+    "kept_unlabelled": 11
+  },
+  "dedupe_removed": {
+    "test_in_train_or_val": 10,
+    "test_internal": 81,
+    "train_internal": 1404,
+    "val_in_train": 5,
+    "val_internal": 23
+  },
+  "label_coverage": 0.999023,
+  "leakage": {
+    "test": {
+      "functions_with_leak": 0.269939,
+      "mean_token_leak_rate": 0.233108,
+      "n": 815
+    },
+    "train": {
+      "functions_with_leak": 0.073874,
+      "mean_token_leak_rate": 0.040798,
+      "n": 8325
+    },
+    "val": {
+      "functions_with_leak": 0.173838,
+      "mean_token_leak_rate": 0.110212,
+      "n": 581
+    }
+  },
+  "leakage_test_masked": {
+    "functions_with_leak": 0.003681,
+    "mean_token_leak_rate": 0.00184,
+    "n": 815
+  },
+  "projects": {
+    "test": [
+      "clox",
+      "genann",
+      "hoedown",
+      "qrcodegen"
+    ],
+    "train": [
+      "btree",
+      "chibicc",
+      "chipmunk",
+      "cjson",
+      "crypto-algorithms",
+      "hashmap",
+      "http-parser",
+      "kilo",
+      "kissfft",
+      "libtommath",
+      "lua",
+      "md4c",
+      "monocypher",
+      "mpack",
+      "parson",
+      "quirc",
+      "rax",
+      "tinyexpr",
+      "tomlc99",
+      "utf8proc",
+      "wren",
+      "zlib"
+    ],
+    "val": [
+      "linenoise",
+      "lzfse",
+      "sds",
+      "yyjson"
+    ]
+  },
+  "test_masked_changed": 220
+}

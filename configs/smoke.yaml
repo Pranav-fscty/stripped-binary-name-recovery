@@ -1,0 +1,71 @@
+# Smoke config: 3 small projects, tiny training budget. Used by `make e2e`.
+name: smoke
+catalog: projects.yaml
+seed: 1234
+write_sample: true          # commit a tiny pseudocode sample (MIT/BSD/zlib projects only)
+projects: [cjson, parson, kilo]
+
+build:
+  compilers: [gcc, clang]
+  opt_levels: [O0, O2]
+  extra_opt_levels: []       # set to [O1, O3] to enable the larger matrix
+
+decompile:
+  workers: auto              # cores - 1, capped by available RAM
+  jvm_heap_gb: 1
+  binary_timeout_s: 900      # wall-clock limit per binary (whole Ghidra process is killed)
+  timeout_s: 120             # per-function decompiler timeout
+
+clean:
+  min_body_lines: 3
+
+split: {train: 0.70, val: 0.15, test: 0.15}
+
+model:
+  base: Qwen/Qwen2.5-Coder-0.5B-Instruct
+  revision: main
+  load_in_4bit: true
+  max_code_tokens: 384
+  max_imports: 20
+  max_strings: 10
+  max_string_chars: 80
+  max_new_tokens: 16
+  eval_batch_size: 8
+
+train:
+  label: smoke run
+  seed: 1234
+  max_steps: 80
+  epochs: 3
+  batch_size: 4
+  grad_accum: 1
+  lr: 2.0e-4
+  lora_r: 8
+  lora_alpha: 16
+  lora_dropout: 0.05
+  lora_targets: [q_proj, k_proj, v_proj, o_proj]   # attention only: fastest on a small GPU
+  gradient_checkpointing: true
+  time_cap_minutes: 10       # safety cap only; max_steps is what bounds a smoke run
+  max_train_samples: 400
+
+eval:
+  max_test_samples: 120      # fixed random sample of the test set (seeded)
+
+baselines:
+  zero_shot_samples: 120
+
+plugin:
+  confidence_threshold: -1.0 # mean token log-prob; rename only above this
+  variant: [gcc, O2]         # which held-out test binary to rename
+
+interp:
+  label: preliminary
+  layer: 12                  # middle of 24 blocks
+  max_functions: 600
+  sae_width: 512
+  sae_k: 16
+  sae_epochs: 30
+  sae_lr: 1.0e-3
+  eval_functions: 60
+  top_features: 10
+  ablate_features: 5

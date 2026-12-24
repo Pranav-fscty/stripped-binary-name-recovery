@@ -1,0 +1,318 @@
+# Candidate projects for the large corpus (Agent C). Probed by notes/agent-c/probe_catalog.py:
+# commit pinned via `git ls-remote HEAD`, licence from the GitHub API, target auto-detected, all four
+# gcc/clang x O0/O2 builds must succeed. Optional keys override auto-detection:
+#   sources, exclude, include_dirs, defines, libs, cflags, std, subdir (only search this folder),
+#   ref (pin this tag/branch instead of HEAD)
+# Deliberately absent: forks/ports of MVP test projects (clox, genann, hoedown/sundown, qrcodegen),
+# QR-code libraries, and header-only libraries (no functions of their own).
+candidates:
+  # --- data structures / containers / strings
+  - {name: smaz, repo: https://github.com/antirez/smaz}
+  - {name: listpack, repo: https://github.com/antirez/listpack}
+  - {name: aocla, repo: https://github.com/antirez/aocla}
+  - {name: gguf-tools, repo: https://github.com/antirez/gguf-tools}
+  - {name: tidwall-json, repo: https://github.com/tidwall/json.c}
+  - {name: tg, repo: https://github.com/tidwall/tg}
+  - {name: neco, repo: https://github.com/tidwall/neco}
+  - {name: rtree, repo: https://github.com/tidwall/rtree.c}
+  - {name: rxi-map, repo: https://github.com/rxi/map}
+  - {name: rxi-vec, repo: https://github.com/rxi/vec}
+  - {name: rxi-ini, repo: https://github.com/rxi/ini}
+  - {name: rxi-log, repo: https://github.com/rxi/log.c}
+  - {name: collections-c, repo: https://github.com/srdja/Collections-C}
+  - {name: libsrt, repo: https://github.com/faragon/libsrt}
+  - {name: tpl, repo: https://github.com/troydhanson/tpl}
+  - {name: klib, repo: https://github.com/attractivechaos/klib}
+  - {name: tezc-sc, repo: https://github.com/tezc/sc}
+  - {name: libbloom, repo: https://github.com/jvirkki/libbloom}
+  - {name: cello, repo: https://github.com/orangeduck/Cello}
+  - {name: tgc, repo: https://github.com/orangeduck/tgc}
+  - {name: mpc, repo: https://github.com/orangeduck/mpc}
+  - {name: str-maxim, repo: https://github.com/maxim2266/str}
+  - {name: lwrb, repo: https://github.com/MaJerle/lwrb}
+  - {name: lwjson, repo: https://github.com/MaJerle/lwjson}
+  - {name: lwprintf, repo: https://github.com/MaJerle/lwprintf}
+  - {name: lwshell, repo: https://github.com/MaJerle/lwshell}
+  - {name: lwgps, repo: https://github.com/MaJerle/lwgps}
+  - {name: lwdtc, repo: https://github.com/MaJerle/lwdtc}
+  - {name: c-thread-pool, repo: https://github.com/Pithikos/C-Thread-Pool}
+  - {name: mbrossard-threadpool, repo: https://github.com/mbrossard/threadpool}
+  - {name: cdb-tutorial, repo: https://github.com/cstack/db_tutorial}
+  - {name: streamvbyte, repo: https://github.com/lemire/streamvbyte}
+  - {name: croaring, repo: https://github.com/RoaringBitmap/CRoaring, include_dirs: [include, src], subdir: src}
+  # --- parsers / formats / serialization
+  - {name: inih, repo: https://github.com/benhoyt/inih}
+  - {name: iniparser, repo: https://github.com/ndevilla/iniparser}
+  - {name: pdjson, repo: https://github.com/skeeto/pdjson}
+  - {name: json-parser, repo: https://github.com/json-parser/json-parser}
+  - {name: libjson-vincenthz, repo: https://github.com/vincenthz/libjson}
+  - {name: tiny-json, repo: https://github.com/rafagafe/tiny-json}
+  - {name: jsonsl, repo: https://github.com/mnunberg/jsonsl}
+  - {name: frozen, repo: https://github.com/cesanta/frozen}
+  - {name: slre, repo: https://github.com/cesanta/slre}
+  - {name: libcsv, repo: https://github.com/rgamble/libcsv}
+  - {name: xml-ooxi, repo: https://github.com/ooxi/xml.c}
+  - {name: nanopb, repo: https://github.com/nanopb/nanopb, sources: [pb_common.c, pb_encode.c, pb_decode.c]}
+  - {name: tinycbor, repo: https://github.com/intel/tinycbor, subdir: src}
+  - {name: picohttpparser, repo: https://github.com/h2o/picohttpparser}
+  - {name: multipart-parser, repo: https://github.com/iafonov/multipart-parser-c}
+  - {name: llhttp, repo: https://github.com/nodejs/llhttp}
+  - {name: argtable3, repo: https://github.com/argtable/argtable3, subdir: src}
+  - {name: parg, repo: https://github.com/jibsen/parg}
+  - {name: c-timestamp, repo: https://github.com/chansen/c-timestamp}
+  - {name: c-dt, repo: https://github.com/chansen/c-dt}
+  - {name: mpaland-printf, repo: https://github.com/mpaland/printf}
+  - {name: eyalroz-printf, repo: https://github.com/eyalroz/printf}
+  - {name: upng, repo: https://github.com/elanthis/upng}
+  - {name: gifenc, repo: https://github.com/lecram/gifenc}
+  - {name: gifdec, repo: https://github.com/lecram/gifdec}
+  - {name: libfvad, repo: https://github.com/dpirch/libfvad}
+  - {name: discount, repo: https://github.com/Orc/discount}
+  - {name: mustach, repo: https://gitlab.com/jobol/mustach}
+  - {name: lexbor, repo: https://github.com/lexbor/lexbor}
+  # --- compression
+  - {name: libdeflate, repo: https://github.com/ebiggers/libdeflate}
+  - {name: heatshrink, repo: https://github.com/atomicobject/heatshrink}
+  - {name: brieflz, repo: https://github.com/jibsen/brieflz}
+  - {name: tinf, repo: https://github.com/jibsen/tinf}
+  - {name: miniz, repo: https://github.com/richgel999/miniz}
+  - {name: kuba-zip, repo: https://github.com/kuba--/zip}
+  - {name: snappy-c, repo: https://github.com/andikleen/snappy-c}
+  - {name: fastlz, repo: https://github.com/ariya/FastLZ}
+  - {name: fse, repo: https://github.com/Cyan4973/FiniteStateEntropy}
+  - {name: lizard, repo: https://github.com/inikep/lizard}
+  - {name: bzip2, repo: https://gitlab.com/bzip2/bzip2, ref: refs/tags/bzip2-1.0.8, sources: [blocksort.c, huffman.c, crctable.c, randtable.c, compress.c, decompress.c, bzlib.c, bzip2.c]}
+  - {name: infgen, repo: https://github.com/madler/infgen}
+  - {name: xxhash, repo: https://github.com/Cyan4973/xxHash}
+  - {name: zstd, repo: https://github.com/facebook/zstd, subdir: lib}
+  - {name: lzav, repo: https://github.com/avaneev/lzav}
+  - {name: xpack, repo: https://github.com/ebiggers/xpack}
+  - {name: lzma-sdk, repo: https://github.com/jljusten/LZMA-SDK, subdir: C}
+  # --- crypto / hashing
+  - {name: tiny-aes, repo: https://github.com/kokke/tiny-AES-c}
+  - {name: tiny-bignum, repo: https://github.com/kokke/tiny-bignum-c}
+  - {name: micro-ecc, repo: https://github.com/kmackay/micro-ecc}
+  - {name: tiny-sha3, repo: https://github.com/mjosaarinen/tiny_sha3}
+  - {name: sha-2-amosnier, repo: https://github.com/amosnier/sha-2}
+  - {name: blake2, repo: https://github.com/BLAKE2/BLAKE2, subdir: ref}
+  - {name: blake3, repo: https://github.com/BLAKE3-team/BLAKE3, subdir: c, sources: [blake3.c, blake3_dispatch.c, blake3_portable.c], defines: [BLAKE3_NO_SSE2, BLAKE3_NO_SSE41, BLAKE3_NO_AVX2, BLAKE3_NO_AVX512]}
+  - {name: libhydrogen, repo: https://github.com/jedisct1/libhydrogen}
+  - {name: tinycrypt, repo: https://github.com/intel/tinycrypt, subdir: lib}
+  - {name: cifra, repo: https://github.com/ctz/cifra, subdir: src}
+  - {name: argon2, repo: https://github.com/P-H-C/phc-winner-argon2, exclude: [src/bench.c, src/genkat.c, src/test.c, src/opt.c], libs: [pthread]}
+  - {name: libbcrypt, repo: https://github.com/rg3/libbcrypt}
+  - {name: orlp-ed25519, repo: https://github.com/orlp/ed25519}
+  - {name: murmur3, repo: https://github.com/PeterScott/murmur3}
+  - {name: siphash, repo: https://github.com/veorq/SipHash}
+  - {name: highwayhash-c, repo: https://github.com/google/highwayhash, subdir: c}
+  - {name: mbedtls, repo: https://github.com/Mbed-TLS/mbedtls, subdir: library, include_dirs: [include, library]}
+  - {name: bearssl-mirror, repo: https://github.com/yassineAbdellaoui/BearSSL}
+  - {name: rhash, repo: https://github.com/rhash/RHash, subdir: librhash}
+  - {name: sha1dc, repo: https://github.com/cr-marcstevens/sha1collisiondetection}
+  - {name: crc32c, repo: https://github.com/google/crc32c}
+  - {name: crcany, repo: https://github.com/madler/crcany}
+  # --- interpreters / compilers / VMs
+  - {name: fe, repo: https://github.com/rxi/fe}
+  - {name: partcl, repo: https://github.com/zserge/partcl}
+  - {name: ape, repo: https://github.com/kgabis/ape}
+  - {name: mjs, repo: https://github.com/cesanta/mjs, sources: [mjs.c], defines: [MJS_MAIN]}
+  - {name: elk, repo: https://github.com/cesanta/elk}
+  - {name: mujs, repo: https://github.com/ccxvii/mujs, sources: [one.c, main.c], exclude: []}
+  - {name: libforth, repo: https://github.com/howerj/libforth}
+  - {name: howerj-subleq, repo: https://github.com/howerj/subleq}
+  - {name: tinylisp, repo: https://github.com/Robert-van-Engelen/tinylisp}
+  - {name: c4, repo: https://github.com/rswier/c4}
+  - {name: write-a-c-interpreter, repo: https://github.com/lotabout/write-a-C-interpreter}
+  - {name: 8cc, repo: https://github.com/rui314/8cc}
+  - {name: smallerc, repo: https://github.com/alexfru/SmallerC}
+  - {name: gravity, repo: https://github.com/marcobambini/gravity}
+  - {name: umka, repo: https://github.com/vtereshkov/umka-lang, subdir: src}
+  - {name: my-basic, repo: https://github.com/paladin-t/my_basic}
+  - {name: ubasic, repo: https://github.com/adamdunkels/ubasic}
+  - {name: samurai, repo: https://github.com/michaelforney/samurai}
+  - {name: lcc, repo: https://github.com/drh/lcc}
+  - {name: mini-rv32ima, repo: https://github.com/cnlohr/mini-rv32ima}
+  - {name: i8080, repo: https://github.com/superzazu/8080}
+  - {name: z80-superzazu, repo: https://github.com/superzazu/z80}
+  - {name: 8086tiny, repo: https://github.com/adriancable/8086tiny, defines: [NO_GRAPHICS]}
+  - {name: kann, repo: https://github.com/attractivechaos/kann}
+  - {name: pocketpy, repo: https://github.com/pocketpy/pocketpy}
+  - {name: lily, repo: https://github.com/FascinatedBox/lily}
+  - {name: bas55, repo: https://github.com/jorgicor/bas55}
+  - {name: e4c, repo: https://github.com/guillermocalvo/exceptions4c}
+  - {name: shecc, repo: https://github.com/sysprog21/shecc}
+  - {name: rv32emu, repo: https://github.com/sysprog21/rv32emu}
+  - {name: brainfuck-kgabis, repo: https://github.com/kgabis/brainfuck-c}
+  - {name: awk-onetrue, repo: https://github.com/onetrueawk/awk}
+  # --- networking / protocols / servers
+  - {name: mongoose, repo: https://github.com/cesanta/mongoose, sources: [mongoose.c, examples/http-server/main.c], include_dirs: [.]}
+  - {name: civetweb, repo: https://github.com/civetweb/civetweb, sources: [src/civetweb.c, src/main.c], include_dirs: [include], defines: [NO_SSL, NO_CGI], libs: [pthread, dl]}
+  - {name: microsocks, repo: https://github.com/rofl0r/microsocks, libs: [pthread]}
+  - {name: paho-mqtt-embedded, repo: https://github.com/eclipse/paho.mqtt.embedded-c, subdir: MQTTPacket/src}
+  - {name: mqtt-c, repo: https://github.com/LiamBindle/MQTT-C, subdir: src, include_dirs: [include]}
+  - {name: enet, repo: https://github.com/lsalzman/enet, defines: [HAS_SOCKLEN_T=1, HAS_POLL=1, HAS_FCNTL=1, HAS_MSGHDR_FLAGS=1, HAS_GETADDRINFO=1, HAS_GETNAMEINFO=1, HAS_INET_PTON=1, HAS_INET_NTOP=1]}
+  - {name: libtelnet, repo: https://github.com/seanmiddleditch/libtelnet}
+  - {name: wsserver, repo: https://github.com/Theldus/wsServer, libs: [pthread]}
+  - {name: tinyhttpd, repo: https://github.com/EZLippi/Tinyhttpd, libs: [pthread]}
+  - {name: dht-jech, repo: https://github.com/jech/dht}
+  - {name: picoev, repo: https://github.com/kazuho/picoev}
+  - {name: dyad, repo: https://github.com/rxi/dyad}
+  - {name: smtp-client, repo: https://github.com/somnisoft/smtp-client, subdir: src}
+  - {name: http-client-c, repo: https://github.com/langhai/http-client-c}
+  - {name: microcoap, repo: https://github.com/1248/microcoap}
+  - {name: libnmea, repo: https://github.com/jacketizer/libnmea}
+  - {name: uip, repo: https://github.com/adamdunkels/uip}
+  - {name: vmtouch, repo: https://github.com/hoytech/vmtouch}
+  - {name: endlessh, repo: https://github.com/skeeto/endlessh}
+  - {name: enchive, repo: https://github.com/skeeto/enchive}
+  - {name: u-config, repo: https://github.com/skeeto/u-config, sources: [main_posix.c]}
+  # --- embedded-style / filesystems / allocators / RTOS-ish
+  - {name: littlefs, repo: https://github.com/littlefs-project/littlefs, sources: [lfs.c, lfs_util.c]}
+  - {name: dhara, repo: https://github.com/dlbeer/dhara, subdir: dhara}
+  - {name: fatfs, repo: https://github.com/abbrev/fatfs}
+  - {name: spiffs, repo: https://github.com/pellepl/spiffs, subdir: src}
+  - {name: easylogger, repo: https://github.com/armink/EasyLogger}
+  - {name: cmbacktrace, repo: https://github.com/armink/CmBacktrace}
+  - {name: flashdb, repo: https://github.com/armink/FlashDB}
+  - {name: unity-test, repo: https://github.com/ThrowTheSwitch/Unity, subdir: src}
+  - {name: munit, repo: https://github.com/nemequ/munit}
+  - {name: rpmalloc, repo: https://github.com/mjansson/rpmalloc, sources: [rpmalloc/rpmalloc.c], libs: [pthread]}
+  - {name: tlsf, repo: https://github.com/mattconte/tlsf}
+  - {name: o1heap, repo: https://github.com/pavel-kirienko/o1heap, subdir: o1heap}
+  - {name: umm-malloc, repo: https://github.com/rhempel/umm_malloc, subdir: src}
+  - {name: libfixmath, repo: https://github.com/PetteriAimonen/libfixmath, subdir: libfixmath}
+  - {name: cephes, repo: https://github.com/jeremybarnes/cephes}
+  - {name: imath, repo: https://github.com/creachadair/imath, sources: [imath.c, imrat.c, imdrover.c, rsamath.c]}
+  - {name: pcg-c, repo: https://github.com/imneme/pcg-c, subdir: src, include_dirs: [include]}
+  - {name: sfmt, repo: https://github.com/MersenneTwister-Lab/SFMT, defines: [SFMT_MEXP=19937]}
+  - {name: tulipindicators, repo: https://github.com/TulipCharts/tulipindicators}
+  - {name: libtess2, repo: https://github.com/memononen/libtess2, subdir: Source, include_dirs: [Include]}
+  - {name: plutovg, repo: https://github.com/sammycage/plutovg, subdir: source, include_dirs: [include]}
+  - {name: box2d, repo: https://github.com/erincatto/box2d, subdir: src, include_dirs: [include], std: gnu17}
+  - {name: cmixer, repo: https://github.com/rxi/cmixer}
+  - {name: microui, repo: https://github.com/rxi/microui}
+  - {name: termbox, repo: https://github.com/termbox/termbox}
+  - {name: isocline, repo: https://github.com/daanx/isocline, sources: [src/isocline.c]}
+  - {name: bestline, repo: https://github.com/jart/bestline}
+  - {name: crossline, repo: https://github.com/jcwangxp/Crossline}
+  - {name: zlog, repo: https://github.com/HardySimpson/zlog, subdir: src, libs: [pthread]}
+  - {name: mimalloc, repo: https://github.com/microsoft/mimalloc, sources: [src/static.c], include_dirs: [include], libs: [pthread]}
+  # --- games / emulation / misc programs
+  - {name: c2048, repo: https://github.com/mevdschee/2048.c}
+  - {name: bbc-chess, repo: https://github.com/maksimKorzh/bbc}
+  - {name: doomgeneric, repo: https://github.com/ozkl/doomgeneric, subdir: doomgeneric, exclude: ["doomgeneric/doomgeneric_*.c", "doomgeneric/i_sdlmusic.c", "doomgeneric/i_sdlsound.c"]}
+  - {name: zork-c, repo: https://github.com/devshane/zork}
+  - {name: lsh, repo: https://github.com/brenns10/lsh}
+  - {name: libstephen, repo: https://github.com/brenns10/libstephen}
+  - {name: strbuf, repo: https://github.com/noporpoise/StrBuf}
+  - {name: bit-array, repo: https://github.com/noporpoise/BitArray}
+  - {name: seq-align, repo: https://github.com/noporpoise/seq-align}
+  - {name: cbitset, repo: https://github.com/lemire/cbitset}
+  - {name: libdivide, repo: https://github.com/ridiculousfish/libdivide}
+  - {name: hashset-c, repo: https://github.com/avsej/hashset.c}
+  - {name: trie-c, repo: https://github.com/kamilsss655/trie}
+  - {name: avl-tree, repo: https://github.com/etherealvisage/avl}
+  - {name: cuckoo-filter, repo: https://github.com/jonahharris/libcuckoofilter}
+  - {name: libart, repo: https://github.com/armon/libart}
+  - {name: bstrlib, repo: https://github.com/websnarf/bstrlib}
+  - {name: c-vector, repo: https://github.com/eteran/c-vector}
+  - {name: libcperciva, repo: https://github.com/Tarsnap/libcperciva}
+  - {name: spsc-queue, repo: https://github.com/dbittman/waitfree-mpsc-queue}
+  - {name: ring-buffer, repo: https://github.com/AndersKaloer/Ring-Buffer}
+  - {name: minheap, repo: https://github.com/armon/c-minheap-array}
+  - {name: zhicheng-base64, repo: https://github.com/zhicheng/base64}
+  - {name: b64-c, repo: https://github.com/jwerle/b64.c}
+  - {name: commander, repo: https://github.com/clibs/commander}
+  - {name: clib-cli, repo: https://github.com/clibs/clib}
+  - {name: buffer-clibs, repo: https://github.com/clibs/buffer}
+  - {name: list-clibs, repo: https://github.com/clibs/list}
+  - {name: sha1-clibs, repo: https://github.com/clibs/sha1}
+  - {name: mkdirp-clibs, repo: https://github.com/clibs/mkdirp}
+  - {name: hash-clibs, repo: https://github.com/clibs/hash}
+  - {name: bfs, repo: https://github.com/tavianator/bfs}
+  - {name: pv, repo: https://github.com/a-j-wood/pv}
+  - {name: entr, repo: https://github.com/eradman/entr}
+  - {name: ii, repo: https://github.com/stfl/ii}
+  - {name: sic, repo: https://github.com/thehaven/sic}
+  - {name: tycho-cpuid, repo: https://github.com/tycho/cpuid}
+  - {name: libcpuid, repo: https://github.com/anrieff/libcpuid}
+  - {name: tre, repo: https://github.com/laurikari/tre}
+  - {name: hexedit0r, repo: https://github.com/rofl0r/hexedit0r}
+  - {name: libulz, repo: https://github.com/rofl0r/libulz}
+  - {name: sblist, repo: https://github.com/rofl0r/sblist}
+  - {name: yxml, repo: https://github.com/JulStrat/yxml}
+  - {name: sxml, repo: https://github.com/capmar/sxml}
+  - {name: ezxml, repo: https://github.com/lxfontes/ezxml}
+  - {name: msgpuck, repo: https://github.com/tarantool/msgpuck}
+  - {name: ubjsonc, repo: https://github.com/Steve132/ubj}
+  - {name: bson-mini, repo: https://github.com/kstenerud/c-bson}
+  - {name: base85, repo: https://github.com/kstenerud/base85}
+  # --- second batch (added after the first probe pass)
+  - {name: ttt-rl, repo: https://github.com/antirez/ttt-rl}
+  - {name: llama2-c, repo: https://github.com/karpathy/llama2.c, sources: [run.c]}
+  - {name: llm-c, repo: https://github.com/karpathy/llm.c, sources: [train_gpt2.c]}
+  - {name: hash-prospector, repo: https://github.com/skeeto/hash-prospector}
+  - {name: theft, repo: https://github.com/silentbicycle/theft, subdir: src, include_dirs: [inc, src]}
+  - {name: loom, repo: https://github.com/silentbicycle/loom}
+  - {name: guff, repo: https://github.com/silentbicycle/guff}
+  - {name: cglm, repo: https://github.com/recp/cglm, subdir: src, include_dirs: [include]}
+  - {name: mathc, repo: https://github.com/felselva/mathc}
+  - {name: wernsey-bitmap, repo: https://github.com/wernsey/bitmap}
+  - {name: semu, repo: https://github.com/sysprog21/semu}
+  - {name: mazucc, repo: https://github.com/jserv/MazuCC}
+  - {name: sfud, repo: https://github.com/armink/SFUD}
+  - {name: nanomodbus, repo: https://github.com/debevv/nanoMODBUS}
+  - {name: tinyprintf, repo: https://github.com/cjlano/tinyprintf}
+  - {name: ibara-yacc, repo: https://github.com/ibara/yacc}
+  - {name: ibara-m4, repo: https://github.com/ibara/m4}
+  - {name: centijson, repo: https://github.com/mity/centijson, subdir: src}
+  - {name: zopfli, repo: https://github.com/google/zopfli, subdir: src/zopfli}
+  - {name: tinyvm, repo: https://github.com/jakogut/tinyvm}
+  - {name: c-hashmap-petewarden, repo: https://github.com/petewarden/c_hashmap}
+  - {name: hashmap-davidleeds, repo: https://github.com/DavidLeeds/hashmap}
+  - {name: anholt-hash-table, repo: https://github.com/anholt/hash_table}
+  - {name: raft-willemt, repo: https://github.com/willemt/raft, subdir: src, include_dirs: [include]}
+  - {name: cbuffer-willemt, repo: https://github.com/willemt/cbuffer}
+  - {name: heap-willemt, repo: https://github.com/willemt/heap}
+  - {name: librope, repo: https://github.com/josephg/librope}
+  - {name: tiny-ecdh, repo: https://github.com/kokke/tiny-ECDH-c}
+  - {name: lightweight-crypto, repo: https://github.com/rweather/lightweight-crypto, subdir: src/combined}
+  - {name: poly1305-donna, repo: https://github.com/floodyberry/poly1305-donna}
+  - {name: ed25519-donna, repo: https://github.com/floodyberry/ed25519-donna, sources: [ed25519.c], defines: [ED25519_REFHASH, ED25519_CUSTOMRANDOM, ED25519_TEST]}
+  - {name: scrypt-jane, repo: https://github.com/floodyberry/scrypt-jane, sources: [scrypt-jane.c], defines: [SCRYPT_SALSA, SCRYPT_SHA256]}
+  - {name: sss-shamir, repo: https://github.com/dsprenkels/sss}
+  - {name: clhash, repo: https://github.com/lemire/clhash, cflags: [-msse4.2, -mpclmul], include_dirs: [include]}
+  - {name: maskedvbyte, repo: https://github.com/lemire/MaskedVByte, cflags: [-msse4.1, -mavx], include_dirs: [include]}
+  - {name: picojpeg, repo: https://github.com/richgel999/picojpeg}
+  - {name: tinywav, repo: https://github.com/mhroth/tinywav}
+  - {name: perfect6502, repo: https://github.com/mist64/perfect6502}
+  - {name: cbmbasic, repo: https://github.com/mist64/cbmbasic}
+  - {name: tinyemu, repo: https://github.com/fernandotcl/TinyEMU, defines: [CONFIG_VERSION="1"]}
+  - {name: lacc, repo: https://github.com/larmel/lacc}
+  - {name: mini-c, repo: https://github.com/Fedjmike/mini-c}
+  - {name: unqlite, repo: https://github.com/symisc/unqlite, sources: [unqlite.c]}
+  - {name: vedis, repo: https://github.com/symisc/vedis, sources: [vedis.c]}
+  - {name: usockets, repo: https://github.com/uNetworking/uSockets, subdir: src, defines: [LIBUS_NO_SSL]}
+  - {name: rxi-sfd, repo: https://github.com/rxi/sfd}
+  - {name: rxi-aria, repo: https://github.com/rxi/aria}
+  - {name: simple-vm, repo: https://github.com/skx/simple.vm}
+  - {name: libccd, repo: https://github.com/danfis/libccd, subdir: src, defines: [CCD_DOUBLE]}
+  - {name: libsais, repo: https://github.com/IlyaGrebnov/libsais, subdir: src}
+  - {name: divsufsort, repo: https://github.com/y-256/libdivsufsort}
+  - {name: sais-lite, repo: https://github.com/kurpicz/sais-lite-lcp}
+  - {name: pl-mpeg, repo: https://github.com/phoboslab/pl_mpeg}
+  - {name: minimp4, repo: https://github.com/lieff/minimp4}
+  - {name: cpuimage-resampler, repo: https://github.com/cpuimage/resampler}
+  - {name: cpuimage-fftresampler, repo: https://github.com/cpuimage/FFTResampler}
+  - {name: webrtc-agc, repo: https://github.com/cpuimage/WebRTC_AGC}
+  - {name: webrtc-ns, repo: https://github.com/cpuimage/WebRTC_NS}
+  - {name: lz77-cpuimage, repo: https://github.com/cpuimage/LZ77}
+  - {name: cpuimage-stackblur, repo: https://github.com/cpuimage/StackBlur}
+  - {name: hashdb, repo: https://github.com/codeplea/hashdb}
+  - {name: pluscodes, repo: https://github.com/codeplea/pluscodes}
+  - {name: bin2c, repo: https://github.com/gwilymk/bin2c}
+  - {name: getopt-port, repo: https://github.com/kimgr/getopt_port}
+  - {name: whereami, repo: https://github.com/gpakosz/whereami, subdir: src}
+  - {name: libco-higan, repo: https://github.com/higan-emu/libco, sources: [libco.c]}
+  - {name: cwalk, repo: https://github.com/likle/cwalk, subdir: src, include_dirs: [include]}
+  - {name: cargs, repo: https://github.com/likle/cargs, subdir: src, include_dirs: [include]}

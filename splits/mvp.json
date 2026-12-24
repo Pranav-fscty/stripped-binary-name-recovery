@@ -1,0 +1,39 @@
+{
+  "seed": 1234,
+  "test": [
+    "clox",
+    "genann",
+    "hoedown",
+    "qrcodegen"
+  ],
+  "train": [
+    "btree",
+    "chibicc",
+    "chipmunk",
+    "cjson",
+    "crypto-algorithms",
+    "hashmap",
+    "http-parser",
+    "kilo",
+    "kissfft",
+    "libtommath",
+    "lua",
+    "md4c",
+    "monocypher",
+    "mpack",
+    "parson",
+    "quirc",
+    "rax",
+    "tinyexpr",
+    "tomlc99",
+    "utf8proc",
+    "wren",
+    "zlib"
+  ],
+  "val": [
+    "linenoise",
+    "lzfse",
+    "sds",
+    "yyjson"
+  ]
+}

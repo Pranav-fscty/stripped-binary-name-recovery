@@ -1,0 +1,96 @@
+# Evaluation only, no training: the large_full adapter (models/large_full/adapter, Qwen2.5-Coder-0.5B, trained
+# locally) evaluated on a Kaggle T4 with the settings of the 1.5B's Kaggle evaluation (fp16 forced by the
+# notebook, eval_batch_size 16, full large test set raw + masked, same code path), so kaggle_1p5b_large and
+# large_full can be compared on the same hardware (DECISIONS #91, #93). Steps: docs/KAGGLE.md, "Same-hardware check".
+# Everything except name, eval_batch_size and eval_only is large_full.yaml unchanged.
+name: kaggle_large_full_t4
+data_from: large
+catalog: projects_large.yaml
+# Inputs of the `large` config; adapter copied to models/kaggle_large_full_t4/, results in results/kaggle_large_full_t4/.
+dirs: {data: data_large, builds: builds_large, split_file: splits/large/split.json}
+seed: 1234
+write_sample: false
+projects: [kilo, cjson, parson, zlib, lz4, lua, linenoise, sds, libtommath, crypto-algorithms, tiny-regex-c, btree, hashmap, brotli, http-parser, clox, chibicc, yyjson, genann, tinyexpr, qrcodegen, quirc, monocypher, lzfse, kcp, utf8proc, md4c, hoedown, tomlc99, rax, hiredis, minilisp, wasm3, kissfft, chipmunk, mpack, cmp, gumbo, lmdb, libyaml, argparse, wren, 8cc, anholt-hash-table, aocla, ape, argon2, argtable3, avl-tree, bestline, bit-array, blake2, box2d, brieflz, bstrlib, bzip2, c-dt, c-thread-pool, c2048, cargs, cbitset, cbmbasic, cdb-tutorial, cello, centijson, cglm, cifra, clhash, cmixer, cpuimage-fftresampler, cpuimage-resampler, crcany, croaring, crossline, cwalk, dyad, e4c, enchive, endlessh, enet, ezxml, fastlz, fe, frozen, fse, gguf-tools, gifdec, gravity, guff, hash-prospector, hashmap-davidleeds, heap-willemt, heatshrink, highwayhash-c, i8080, imath, isocline, jsonsl, kann, klib, kuba-zip, lexbor, libart, libbcrypt, libcperciva, libdeflate, libfixmath, libforth, libfvad, libnmea, librope, libsais, libsrt, libstephen, libtelnet, libtess2, lightweight-crypto, lily, listpack, littlefs, llama2-c, lwrb, maskedvbyte, mathc, mazucc, micro-ecc, microcoap, microsocks, microui, mimalloc, mini-c, mini-rv32ima, mpc, mqtt-c, msgpuck, munit, mustach, my-basic, nanomodbus, nanopb, neco, o1heap, orlp-ed25519, partcl, pcg-c, pdjson, perfect6502, plutovg, raft-willemt, rhash, rpmalloc, rtree, rxi-aria, sais-lite, samurai, seq-align, sfmt, smallerc, smtp-client, snappy-c, spiffs, str-maxim, streamvbyte, sxml, termbox, tezc-sc, tg, tgc, theft, tidwall-json, tinf, tiny-aes, tiny-bignum, tiny-ecdh, tiny-json, tinycrypt, tinyemu, tinyprintf, tinyvm, tlsf, tpl, ttt-rl, tycho-cpuid, u-config, ubasic, umka, unqlite, upng, vedis, vmtouch, webrtc-agc, webrtc-ns, wernsey-bitmap, xml-ooxi, xpack, xxhash, yxml, z80-superzazu, zlog, zopfli]
+
+build:
+  compilers: [gcc, clang]
+  opt_levels: [O0, O2]
+  extra_opt_levels: []       # set to [O1, O3] to enable the larger matrix
+
+decompile:
+  workers: auto
+  jvm_heap_gb: 1
+  binary_timeout_s: 900      # wall-clock limit per binary (whole Ghidra process is killed)
+  timeout_s: 30              # per-function decompiler timeout; functions over it are dropped
+
+clean:
+  min_body_lines: 3
+
+split:
+  train: 0.70
+  val: 0.15
+  test: 0.15
+  pin: {test: [clox, genann, hoedown, qrcodegen]}   # MVP test projects stay in test
+  protect_test: true         # cross-split dedupe drops from train/val, never from test
+
+model:
+  base: Qwen/Qwen2.5-Coder-0.5B-Instruct
+  revision: main
+  load_in_4bit: true
+  max_code_tokens: 1024
+  max_imports: 20
+  max_strings: 10
+  max_string_chars: 80
+  max_new_tokens: 16
+  eval_batch_size: 16        # as configs/kaggle_1p5b_large.yaml (large_full was evaluated locally at 8)
+
+train:
+  label: large corpus run (RTX 4050 6 GB, 2 epochs, best epoch by val masked F1)
+  seed: 1234
+  max_steps: 100000
+  epochs: 2
+  batch_size: 2              # small micro-batch + accumulation: effective batch 8, as in the 30-min run
+  grad_accum: 4
+  lr: 2.0e-4
+  lora_r: 16
+  lora_alpha: 32
+  lora_dropout: 0.05
+  lora_targets: [q_proj, k_proj, v_proj, o_proj]
+  gradient_checkpointing: true
+  time_cap_minutes: null     # no cap
+  checkpoint_every: 500      # optimiser steps; `train` resumes from models/large_full/checkpoint
+  resume: true
+  eval_each_epoch: true      # val loss + greedy generation on the val split (raw and string-masked)
+  val_eval_samples: null     # all validation functions
+  val_loss_samples: 200
+  max_train_samples: null
+
+eval:
+  max_test_samples: null     # full test set
+  # the comparison with mvp_full (two test sets, project-overlap-free subset) is scripts/eval_large.py
+
+baselines:
+  zero_shot_samples: 300
+
+plugin:
+  confidence_threshold: -1.0
+  variant: [gcc, O2]
+
+interp:
+  label: preliminary
+  layer: 12
+  max_functions: 5000
+  sae_width: 4096
+  sae_k: 32
+  sae_epochs: 40
+  sae_lr: 1.0e-3
+  eval_functions: 200
+  top_features: 20
+  ablate_features: 5
+  min_feature_fires: 10
+  min_token_count: 5
+
+# Read by notebooks/train_kaggle.ipynb: skip training, copy models/<adapter_from>/adapter from an attached
+# Kaggle input (make package-adapter) to models/kaggle_large_full_t4/adapter, then run the test evaluation.
+eval_only:
+  adapter_from: large_full

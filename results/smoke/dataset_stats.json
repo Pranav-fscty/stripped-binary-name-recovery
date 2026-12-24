@@ -1,0 +1,81 @@
+{
+  "after_dedupe": {
+    "test": 205,
+    "train": 102,
+    "val": 246
+  },
+  "before_dedupe": {
+    "test": 234,
+    "train": 107,
+    "val": 277
+  },
+  "by_variant": {
+    "test": {
+      "clang-O0": 65,
+      "clang-O2": 24,
+      "gcc-O0": 85,
+      "gcc-O2": 31
+    },
+    "train": {
+      "clang-O0": 31,
+      "clang-O2": 18,
+      "gcc-O0": 28,
+      "gcc-O2": 25
+    },
+    "val": {
+      "clang-O0": 78,
+      "clang-O2": 43,
+      "gcc-O0": 82,
+      "gcc-O2": 43
+    }
+  },
+  "counts": {
+    "dropped_short": 53,
+    "dropped_stub": 734,
+    "ghidra_functions": 1405,
+    "kept": 618,
+    "kept_labelled": 618
+  },
+  "dedupe_removed": {
+    "test_in_train_or_val": 2,
+    "test_internal": 27,
+    "train_internal": 5,
+    "val_in_train": 0,
+    "val_internal": 31
+  },
+  "label_coverage": 1.0,
+  "leakage": {
+    "test": {
+      "functions_with_leak": 0.004878,
+      "mean_token_leak_rate": 0.001626,
+      "n": 205
+    },
+    "train": {
+      "functions_with_leak": 0.107843,
+      "mean_token_leak_rate": 0.047386,
+      "n": 102
+    },
+    "val": {
+      "functions_with_leak": 0.0,
+      "mean_token_leak_rate": 0.0,
+      "n": 246
+    }
+  },
+  "leakage_test_masked": {
+    "functions_with_leak": 0.0,
+    "mean_token_leak_rate": 0.0,
+    "n": 205
+  },
+  "projects": {
+    "test": [
+      "parson"
+    ],
+    "train": [
+      "kilo"
+    ],
+    "val": [
+      "cjson"
+    ]
+  },
+  "test_masked_changed": 1
+}
