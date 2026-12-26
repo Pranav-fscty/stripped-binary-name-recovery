@@ -79,7 +79,7 @@ plugin:
 
 # Published files, fetched by `make download-model` (scripts/download_model.py) into the path `make serve-cpu` reads.
 release:
-  hf_repo: YOUR_HF_USERNAME/stripped-binary-name-recovery-0.5b   # placeholder until the model is published
+  hf_repo: Pranav-fscty/stripped-binary-name-recovery-0.5b   # placeholder until the model is published
   revision: main
   models:
     large_full:

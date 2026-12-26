@@ -39,7 +39,7 @@ and its names are not evidence of what a function does.
 In a clone of the GitHub repository:
 
 ```bash
-make download-model HF_REPO=YOUR_HF_USERNAME/stripped-binary-name-recovery-0.5b   # fetches the GGUF, checks sha256
+make download-model HF_REPO=Pranav-fscty/stripped-binary-name-recovery-0.5b   # fetches the GGUF, checks sha256
 make serve-cpu                                                                    # http://127.0.0.1:8000
 ```
 

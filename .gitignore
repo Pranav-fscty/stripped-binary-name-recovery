@@ -25,3 +25,4 @@ logs/
 .ipynb_checkpoints/
 data_large/
 builds_large/
+release/hf/upload/

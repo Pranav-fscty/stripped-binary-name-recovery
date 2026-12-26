@@ -140,11 +140,8 @@ and Q8_0). Speed is the mean over 100 functions on an AMD Ryzen 7 7735HS laptop
 
 ### Quick start without training
 
-> **Not published yet.** `YOUR_HF_USERNAME/stripped-binary-name-recovery-0.5b` is a placeholder. Until the model is on
-> Hugging Face, `make download-model` stops with a message.
-
 ```bash
-make download-model HF_REPO=YOUR_HF_USERNAME/stripped-binary-name-recovery-0.5b   # 506 MiB GGUF, sha256 checked
+make download-model HF_REPO=Pranav-fscty/stripped-binary-name-recovery-0.5b   # 506 MiB GGUF, sha256 checked
 make serve-cpu    # POST /predict {pseudocode, imports, strings} -> {name, confidence} on port 8000
 ```
 
